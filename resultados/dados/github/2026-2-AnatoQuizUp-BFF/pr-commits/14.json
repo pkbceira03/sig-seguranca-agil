@@ -1,0 +1,84 @@
+[
+  {
+    "sha": "d0de4f10573682bc4518b6614005c706cd5dbd33",
+    "node_id": "C_kwDOUnP0bdoAKGQwZGU0ZjEwNTczNjgyYmM0NTE4YjY2MTQwMDVjNzA2Y2Q1ZGJkMzM",
+    "commit": {
+      "author": {
+        "name": "João Paulo Lima",
+        "email": "jpaulo.on@gmail.com",
+        "date": "2026-10-26T04:45:50Z"
+      },
+      "committer": {
+        "name": "João Paulo Lima",
+        "email": "jpaulo.on@gmail.com",
+        "date": "2026-10-26T04:51:17Z"
+      },
+      "message": "feat: perder e recuperar elo por inatividade\n\nCo-Authored-By: Joao Lucas Araujo Siqueira <143570377+jlucasiqueira@users.noreply.github.com>",
+      "tree": {
+        "sha": "15447a8f5de6f7c0c92ab78d1e6d447e868ec7e6",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/git/trees/15447a8f5de6f7c0c92ab78d1e6d447e868ec7e6"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/git/commits/d0de4f10573682bc4518b6614005c706cd5dbd33",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commits/d0de4f10573682bc4518b6614005c706cd5dbd33",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commit/d0de4f10573682bc4518b6614005c706cd5dbd33",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commits/d0de4f10573682bc4518b6614005c706cd5dbd33/comments",
+    "author": {
+      "login": "jpaulohe4rt",
+      "id": 50640221,
+      "node_id": "MDQ6VXNlcjUwNjQwMjIx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/50640221?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jpaulohe4rt",
+      "html_url": "https://github.com/jpaulohe4rt",
+      "followers_url": "https://api.github.com/users/jpaulohe4rt/followers",
+      "following_url": "https://api.github.com/users/jpaulohe4rt/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jpaulohe4rt/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jpaulohe4rt/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jpaulohe4rt/subscriptions",
+      "organizations_url": "https://api.github.com/users/jpaulohe4rt/orgs",
+      "repos_url": "https://api.github.com/users/jpaulohe4rt/repos",
+      "events_url": "https://api.github.com/users/jpaulohe4rt/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jpaulohe4rt/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "jpaulohe4rt",
+      "id": 50640221,
+      "node_id": "MDQ6VXNlcjUwNjQwMjIx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/50640221?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jpaulohe4rt",
+      "html_url": "https://github.com/jpaulohe4rt",
+      "followers_url": "https://api.github.com/users/jpaulohe4rt/followers",
+      "following_url": "https://api.github.com/users/jpaulohe4rt/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jpaulohe4rt/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jpaulohe4rt/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jpaulohe4rt/subscriptions",
+      "organizations_url": "https://api.github.com/users/jpaulohe4rt/orgs",
+      "repos_url": "https://api.github.com/users/jpaulohe4rt/repos",
+      "events_url": "https://api.github.com/users/jpaulohe4rt/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jpaulohe4rt/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "d0fa4ffd97f120a4c2226db9732edbc669dad354",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commits/d0fa4ffd97f120a4c2226db9732edbc669dad354",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commit/d0fa4ffd97f120a4c2226db9732edbc669dad354"
+      }
+    ]
+  }
+]

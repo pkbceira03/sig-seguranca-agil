@@ -1,0 +1,22 @@
+{
+  "pullRequests": [
+    {
+      "key": "2",
+      "branch": "pr-2",
+      "title": null,
+      "analysisDate": "2026-11-10T17:21:11+0000",
+      "status": {
+        "qualityGateStatus": "OK"
+      }
+    },
+    {
+      "key": "1",
+      "branch": "pr-1",
+      "title": null,
+      "analysisDate": "2026-11-10T17:19:07+0000",
+      "status": {
+        "qualityGateStatus": "OK"
+      }
+    }
+  ]
+}

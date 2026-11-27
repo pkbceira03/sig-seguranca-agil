@@ -1,0 +1,499 @@
+[
+  {
+    "sha": "0927361e51cfbb7c0ad077699abb85ff8b7c6ecb",
+    "node_id": "C_kwDOUnPV-NoAKDA5MjczNjFlNTFjZmJiN2MwYWQwNzc2OTlhYmI4NWZmOGI3YzZlY2I",
+    "commit": {
+      "author": {
+        "name": "CaioHabibe",
+        "email": "caiofhc02@gmail.com",
+        "date": "2026-10-22T18:24:57Z"
+      },
+      "committer": {
+        "name": "CaioHabibe",
+        "email": "caiofhc02@gmail.com",
+        "date": "2026-10-22T18:24:57Z"
+      },
+      "message": "feat: apresenta missoes diarias e recompensas\n\nCo-authored-by: Leticia Torres <Leticiats02@gmail.com>",
+      "tree": {
+        "sha": "764fbf2bca8bbd792ab654a071df2293cfb008c9",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/764fbf2bca8bbd792ab654a071df2293cfb008c9"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/0927361e51cfbb7c0ad077699abb85ff8b7c6ecb",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/0927361e51cfbb7c0ad077699abb85ff8b7c6ecb",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/0927361e51cfbb7c0ad077699abb85ff8b7c6ecb",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/0927361e51cfbb7c0ad077699abb85ff8b7c6ecb/comments",
+    "author": {
+      "login": "CaioHabibe",
+      "id": 117680471,
+      "node_id": "U_kgDOBwOpVw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117680471?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CaioHabibe",
+      "html_url": "https://github.com/CaioHabibe",
+      "followers_url": "https://api.github.com/users/CaioHabibe/followers",
+      "following_url": "https://api.github.com/users/CaioHabibe/following{/other_user}",
+      "gists_url": "https://api.github.com/users/CaioHabibe/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/CaioHabibe/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/CaioHabibe/subscriptions",
+      "organizations_url": "https://api.github.com/users/CaioHabibe/orgs",
+      "repos_url": "https://api.github.com/users/CaioHabibe/repos",
+      "events_url": "https://api.github.com/users/CaioHabibe/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/CaioHabibe/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "CaioHabibe",
+      "id": 117680471,
+      "node_id": "U_kgDOBwOpVw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117680471?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CaioHabibe",
+      "html_url": "https://github.com/CaioHabibe",
+      "followers_url": "https://api.github.com/users/CaioHabibe/followers",
+      "following_url": "https://api.github.com/users/CaioHabibe/following{/other_user}",
+      "gists_url": "https://api.github.com/users/CaioHabibe/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/CaioHabibe/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/CaioHabibe/subscriptions",
+      "organizations_url": "https://api.github.com/users/CaioHabibe/orgs",
+      "repos_url": "https://api.github.com/users/CaioHabibe/repos",
+      "events_url": "https://api.github.com/users/CaioHabibe/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/CaioHabibe/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "b7a355a331e7d00d9ab23667a36d87f8295c4f94",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/b7a355a331e7d00d9ab23667a36d87f8295c4f94",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/b7a355a331e7d00d9ab23667a36d87f8295c4f94"
+      }
+    ]
+  },
+  {
+    "sha": "85ee05702b39b76152dc0d4025edae256de4275a",
+    "node_id": "C_kwDOUnPV-NoAKDg1ZWUwNTcwMmIzOWI3NjE1MmRjMGQ0MDI1ZWRhZTI1NmRlNDI3NWE",
+    "commit": {
+      "author": {
+        "name": "CaioHabibe",
+        "email": "caiofhc02@gmail.com",
+        "date": "2026-10-22T18:32:10Z"
+      },
+      "committer": {
+        "name": "CaioHabibe",
+        "email": "caiofhc02@gmail.com",
+        "date": "2026-10-22T18:32:10Z"
+      },
+      "message": "test: valida missoes entre os servicos\n\nCo-authored-by: Leticia Torres <Leticiats02@gmail.com>",
+      "tree": {
+        "sha": "8a875ae646d4dce903a7266bcce1e4a24455d616",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/8a875ae646d4dce903a7266bcce1e4a24455d616"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/85ee05702b39b76152dc0d4025edae256de4275a",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/85ee05702b39b76152dc0d4025edae256de4275a",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/85ee05702b39b76152dc0d4025edae256de4275a",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/85ee05702b39b76152dc0d4025edae256de4275a/comments",
+    "author": {
+      "login": "CaioHabibe",
+      "id": 117680471,
+      "node_id": "U_kgDOBwOpVw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117680471?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CaioHabibe",
+      "html_url": "https://github.com/CaioHabibe",
+      "followers_url": "https://api.github.com/users/CaioHabibe/followers",
+      "following_url": "https://api.github.com/users/CaioHabibe/following{/other_user}",
+      "gists_url": "https://api.github.com/users/CaioHabibe/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/CaioHabibe/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/CaioHabibe/subscriptions",
+      "organizations_url": "https://api.github.com/users/CaioHabibe/orgs",
+      "repos_url": "https://api.github.com/users/CaioHabibe/repos",
+      "events_url": "https://api.github.com/users/CaioHabibe/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/CaioHabibe/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "CaioHabibe",
+      "id": 117680471,
+      "node_id": "U_kgDOBwOpVw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117680471?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CaioHabibe",
+      "html_url": "https://github.com/CaioHabibe",
+      "followers_url": "https://api.github.com/users/CaioHabibe/followers",
+      "following_url": "https://api.github.com/users/CaioHabibe/following{/other_user}",
+      "gists_url": "https://api.github.com/users/CaioHabibe/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/CaioHabibe/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/CaioHabibe/subscriptions",
+      "organizations_url": "https://api.github.com/users/CaioHabibe/orgs",
+      "repos_url": "https://api.github.com/users/CaioHabibe/repos",
+      "events_url": "https://api.github.com/users/CaioHabibe/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/CaioHabibe/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "0927361e51cfbb7c0ad077699abb85ff8b7c6ecb",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/0927361e51cfbb7c0ad077699abb85ff8b7c6ecb",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/0927361e51cfbb7c0ad077699abb85ff8b7c6ecb"
+      }
+    ]
+  },
+  {
+    "sha": "d18c24f68198cb56a7847c857829bf6ecb649886",
+    "node_id": "C_kwDOUnPV-NoAKGQxOGMyNGY2ODE5OGNiNTZhNzg0N2M4NTc4MjliZjZlY2I2NDk4ODY",
+    "commit": {
+      "author": {
+        "name": "CaioHabibe",
+        "email": "caiofhc02@gmail.com",
+        "date": "2026-10-22T18:35:31Z"
+      },
+      "committer": {
+        "name": "CaioHabibe",
+        "email": "caiofhc02@gmail.com",
+        "date": "2026-10-22T18:35:31Z"
+      },
+      "message": "test: cobre renovacao e estados das missoes\n\nCo-authored-by: Leticia Torres <Leticiats02@gmail.com>",
+      "tree": {
+        "sha": "2622668b67aa98f71282de6bd9ce95900dee2ea7",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/2622668b67aa98f71282de6bd9ce95900dee2ea7"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/d18c24f68198cb56a7847c857829bf6ecb649886",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/d18c24f68198cb56a7847c857829bf6ecb649886",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/d18c24f68198cb56a7847c857829bf6ecb649886",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/d18c24f68198cb56a7847c857829bf6ecb649886/comments",
+    "author": {
+      "login": "CaioHabibe",
+      "id": 117680471,
+      "node_id": "U_kgDOBwOpVw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117680471?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CaioHabibe",
+      "html_url": "https://github.com/CaioHabibe",
+      "followers_url": "https://api.github.com/users/CaioHabibe/followers",
+      "following_url": "https://api.github.com/users/CaioHabibe/following{/other_user}",
+      "gists_url": "https://api.github.com/users/CaioHabibe/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/CaioHabibe/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/CaioHabibe/subscriptions",
+      "organizations_url": "https://api.github.com/users/CaioHabibe/orgs",
+      "repos_url": "https://api.github.com/users/CaioHabibe/repos",
+      "events_url": "https://api.github.com/users/CaioHabibe/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/CaioHabibe/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "CaioHabibe",
+      "id": 117680471,
+      "node_id": "U_kgDOBwOpVw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117680471?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CaioHabibe",
+      "html_url": "https://github.com/CaioHabibe",
+      "followers_url": "https://api.github.com/users/CaioHabibe/followers",
+      "following_url": "https://api.github.com/users/CaioHabibe/following{/other_user}",
+      "gists_url": "https://api.github.com/users/CaioHabibe/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/CaioHabibe/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/CaioHabibe/subscriptions",
+      "organizations_url": "https://api.github.com/users/CaioHabibe/orgs",
+      "repos_url": "https://api.github.com/users/CaioHabibe/repos",
+      "events_url": "https://api.github.com/users/CaioHabibe/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/CaioHabibe/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "85ee05702b39b76152dc0d4025edae256de4275a",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/85ee05702b39b76152dc0d4025edae256de4275a",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/85ee05702b39b76152dc0d4025edae256de4275a"
+      }
+    ]
+  },
+  {
+    "sha": "1da6a79eb61a0712116a26bcfd249ba767207d0d",
+    "node_id": "C_kwDOUnPV-NoAKDFkYTZhNzllYjYxYTA3MTIxMTZhMjZiY2ZkMjQ5YmE3NjcyMDdkMGQ",
+    "commit": {
+      "author": {
+        "name": "CaioHabibe",
+        "email": "caiofhc02@gmail.com",
+        "date": "2026-10-26T03:14:26Z"
+      },
+      "committer": {
+        "name": "CaioHabibe",
+        "email": "caiofhc02@gmail.com",
+        "date": "2026-10-26T03:14:26Z"
+      },
+      "message": "fix: aprimora acessibilidade das missões\n\nCo-authored-by: Leticia Torres <Leticiats02@gmail.com>",
+      "tree": {
+        "sha": "be60f0ef48d3a16d2b71c416ad154d3bdced5b0c",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/be60f0ef48d3a16d2b71c416ad154d3bdced5b0c"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/1da6a79eb61a0712116a26bcfd249ba767207d0d",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/1da6a79eb61a0712116a26bcfd249ba767207d0d",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/1da6a79eb61a0712116a26bcfd249ba767207d0d",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/1da6a79eb61a0712116a26bcfd249ba767207d0d/comments",
+    "author": {
+      "login": "CaioHabibe",
+      "id": 117680471,
+      "node_id": "U_kgDOBwOpVw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117680471?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CaioHabibe",
+      "html_url": "https://github.com/CaioHabibe",
+      "followers_url": "https://api.github.com/users/CaioHabibe/followers",
+      "following_url": "https://api.github.com/users/CaioHabibe/following{/other_user}",
+      "gists_url": "https://api.github.com/users/CaioHabibe/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/CaioHabibe/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/CaioHabibe/subscriptions",
+      "organizations_url": "https://api.github.com/users/CaioHabibe/orgs",
+      "repos_url": "https://api.github.com/users/CaioHabibe/repos",
+      "events_url": "https://api.github.com/users/CaioHabibe/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/CaioHabibe/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "CaioHabibe",
+      "id": 117680471,
+      "node_id": "U_kgDOBwOpVw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117680471?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CaioHabibe",
+      "html_url": "https://github.com/CaioHabibe",
+      "followers_url": "https://api.github.com/users/CaioHabibe/followers",
+      "following_url": "https://api.github.com/users/CaioHabibe/following{/other_user}",
+      "gists_url": "https://api.github.com/users/CaioHabibe/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/CaioHabibe/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/CaioHabibe/subscriptions",
+      "organizations_url": "https://api.github.com/users/CaioHabibe/orgs",
+      "repos_url": "https://api.github.com/users/CaioHabibe/repos",
+      "events_url": "https://api.github.com/users/CaioHabibe/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/CaioHabibe/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "d18c24f68198cb56a7847c857829bf6ecb649886",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/d18c24f68198cb56a7847c857829bf6ecb649886",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/d18c24f68198cb56a7847c857829bf6ecb649886"
+      }
+    ]
+  },
+  {
+    "sha": "9b6ff4e343bd7571fb1b0f7ce985eed3b636e272",
+    "node_id": "C_kwDOUnPV-NoAKDliNmZmNGUzNDNiZDc1NzFmYjFiMGY3Y2U5ODVlZWQzYjYzNmUyNzI",
+    "commit": {
+      "author": {
+        "name": "CaioHabibe",
+        "email": "caiofhc02@gmail.com",
+        "date": "2026-10-26T03:14:32Z"
+      },
+      "committer": {
+        "name": "CaioHabibe",
+        "email": "caiofhc02@gmail.com",
+        "date": "2026-10-26T03:14:32Z"
+      },
+      "message": "ci: atualiza actions para runtime atual\n\nCo-authored-by: Leticia Torres <Leticiats02@gmail.com>",
+      "tree": {
+        "sha": "e0366e8757c3f367fd16044edbacfec49e7b60a7",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/e0366e8757c3f367fd16044edbacfec49e7b60a7"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/9b6ff4e343bd7571fb1b0f7ce985eed3b636e272",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/9b6ff4e343bd7571fb1b0f7ce985eed3b636e272",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/9b6ff4e343bd7571fb1b0f7ce985eed3b636e272",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/9b6ff4e343bd7571fb1b0f7ce985eed3b636e272/comments",
+    "author": {
+      "login": "CaioHabibe",
+      "id": 117680471,
+      "node_id": "U_kgDOBwOpVw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117680471?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CaioHabibe",
+      "html_url": "https://github.com/CaioHabibe",
+      "followers_url": "https://api.github.com/users/CaioHabibe/followers",
+      "following_url": "https://api.github.com/users/CaioHabibe/following{/other_user}",
+      "gists_url": "https://api.github.com/users/CaioHabibe/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/CaioHabibe/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/CaioHabibe/subscriptions",
+      "organizations_url": "https://api.github.com/users/CaioHabibe/orgs",
+      "repos_url": "https://api.github.com/users/CaioHabibe/repos",
+      "events_url": "https://api.github.com/users/CaioHabibe/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/CaioHabibe/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "CaioHabibe",
+      "id": 117680471,
+      "node_id": "U_kgDOBwOpVw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117680471?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CaioHabibe",
+      "html_url": "https://github.com/CaioHabibe",
+      "followers_url": "https://api.github.com/users/CaioHabibe/followers",
+      "following_url": "https://api.github.com/users/CaioHabibe/following{/other_user}",
+      "gists_url": "https://api.github.com/users/CaioHabibe/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/CaioHabibe/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/CaioHabibe/subscriptions",
+      "organizations_url": "https://api.github.com/users/CaioHabibe/orgs",
+      "repos_url": "https://api.github.com/users/CaioHabibe/repos",
+      "events_url": "https://api.github.com/users/CaioHabibe/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/CaioHabibe/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "1da6a79eb61a0712116a26bcfd249ba767207d0d",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/1da6a79eb61a0712116a26bcfd249ba767207d0d",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/1da6a79eb61a0712116a26bcfd249ba767207d0d"
+      }
+    ]
+  },
+  {
+    "sha": "b14c66543edf8cda9e9cebf2ee00528ec8d2d7f3",
+    "node_id": "C_kwDOUnPV-NoAKGIxNGM2NjU0M2VkZjhjZGE5ZTljZWJmMmVlMDA1MjhlYzhkMmQ3ZjM",
+    "commit": {
+      "author": {
+        "name": "CaioHabibe",
+        "email": "caiofhc02@gmail.com",
+        "date": "2026-10-26T03:22:04Z"
+      },
+      "committer": {
+        "name": "CaioHabibe",
+        "email": "caiofhc02@gmail.com",
+        "date": "2026-10-26T03:22:04Z"
+      },
+      "message": "merge: atualiza missões com a main\n\nCo-authored-by: Leticia Torres <Leticiats02@gmail.com>",
+      "tree": {
+        "sha": "be08b0c4708029aeacb9ca82aef54c97a7c5d811",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/be08b0c4708029aeacb9ca82aef54c97a7c5d811"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/b14c66543edf8cda9e9cebf2ee00528ec8d2d7f3",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/b14c66543edf8cda9e9cebf2ee00528ec8d2d7f3",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/b14c66543edf8cda9e9cebf2ee00528ec8d2d7f3",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/b14c66543edf8cda9e9cebf2ee00528ec8d2d7f3/comments",
+    "author": {
+      "login": "CaioHabibe",
+      "id": 117680471,
+      "node_id": "U_kgDOBwOpVw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117680471?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CaioHabibe",
+      "html_url": "https://github.com/CaioHabibe",
+      "followers_url": "https://api.github.com/users/CaioHabibe/followers",
+      "following_url": "https://api.github.com/users/CaioHabibe/following{/other_user}",
+      "gists_url": "https://api.github.com/users/CaioHabibe/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/CaioHabibe/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/CaioHabibe/subscriptions",
+      "organizations_url": "https://api.github.com/users/CaioHabibe/orgs",
+      "repos_url": "https://api.github.com/users/CaioHabibe/repos",
+      "events_url": "https://api.github.com/users/CaioHabibe/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/CaioHabibe/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "CaioHabibe",
+      "id": 117680471,
+      "node_id": "U_kgDOBwOpVw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117680471?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CaioHabibe",
+      "html_url": "https://github.com/CaioHabibe",
+      "followers_url": "https://api.github.com/users/CaioHabibe/followers",
+      "following_url": "https://api.github.com/users/CaioHabibe/following{/other_user}",
+      "gists_url": "https://api.github.com/users/CaioHabibe/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/CaioHabibe/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/CaioHabibe/subscriptions",
+      "organizations_url": "https://api.github.com/users/CaioHabibe/orgs",
+      "repos_url": "https://api.github.com/users/CaioHabibe/repos",
+      "events_url": "https://api.github.com/users/CaioHabibe/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/CaioHabibe/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "9b6ff4e343bd7571fb1b0f7ce985eed3b636e272",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/9b6ff4e343bd7571fb1b0f7ce985eed3b636e272",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/9b6ff4e343bd7571fb1b0f7ce985eed3b636e272"
+      },
+      {
+        "sha": "768133050cd68bd34a188f8d6c528fdfae51ccdb",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/768133050cd68bd34a188f8d6c528fdfae51ccdb",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/768133050cd68bd34a188f8d6c528fdfae51ccdb"
+      }
+    ]
+  }
+]

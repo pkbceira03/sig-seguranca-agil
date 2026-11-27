@@ -1,0 +1,44 @@
+[
+  {
+    "sha": "075c0f7647b99664adfaec39d2a02975c1ac85d3",
+    "node_id": "C_kwDOUnP_bdoAKDA3NWMwZjc2NDdiOTk2NjRhZGZhZWMzOWQyYTAyOTc1YzFhYzg1ZDM",
+    "commit": {
+      "author": {
+        "name": "Leticia Torres Soares Martins",
+        "email": "leticia@Leticias-MacBook-Pro.local",
+        "date": "2026-10-27T00:49:27Z"
+      },
+      "committer": {
+        "name": "Leticia Torres Soares Martins",
+        "email": "leticia@Leticias-MacBook-Pro.local",
+        "date": "2026-10-27T00:49:27Z"
+      },
+      "message": "feat(quiz): agrega métricas de produto da R2",
+      "tree": {
+        "sha": "ad54de7a8f6dfc691b959d5a1f19bab4b4ae8aef",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/trees/ad54de7a8f6dfc691b959d5a1f19bab4b4ae8aef"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/commits/075c0f7647b99664adfaec39d2a02975c1ac85d3",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/075c0f7647b99664adfaec39d2a02975c1ac85d3",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/075c0f7647b99664adfaec39d2a02975c1ac85d3",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/075c0f7647b99664adfaec39d2a02975c1ac85d3/comments",
+    "author": null,
+    "committer": null,
+    "parents": [
+      {
+        "sha": "13f706a169593153c09f2f75ef4526ed9f787eeb",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/13f706a169593153c09f2f75ef4526ed9f787eeb",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/13f706a169593153c09f2f75ef4526ed9f787eeb"
+      }
+    ]
+  }
+]

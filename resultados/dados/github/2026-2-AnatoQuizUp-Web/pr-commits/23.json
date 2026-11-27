@@ -1,0 +1,84 @@
+[
+  {
+    "sha": "eb41f41080dfe13f87cb3e29b806280baf6bd2b2",
+    "node_id": "C_kwDOUnPV-NoAKGViNDFmNDEwODBkZmUxM2Y4N2NiM2UyOWI4MDYyODBiYWY2YmQyYjI",
+    "commit": {
+      "author": {
+        "name": "arthurfonsecaa",
+        "email": "arthurfonseca.vale@gmail.com",
+        "date": "2026-10-26T16:58:52Z"
+      },
+      "committer": {
+        "name": "arthurfonsecaa",
+        "email": "arthurfonseca.vale@gmail.com",
+        "date": "2026-10-26T17:10:25Z"
+      },
+      "message": "chore(docker): adiciona docker-compose e dockerignore do Web (#72)\n\nSobe o Web em container na porta 8080, com VITE_API_URL e VITE_USE_MOCKS como build args.",
+      "tree": {
+        "sha": "a643de7fa05c04a5c845eadf893314eee0287dfc",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/a643de7fa05c04a5c845eadf893314eee0287dfc"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/eb41f41080dfe13f87cb3e29b806280baf6bd2b2",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/eb41f41080dfe13f87cb3e29b806280baf6bd2b2",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/eb41f41080dfe13f87cb3e29b806280baf6bd2b2",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/eb41f41080dfe13f87cb3e29b806280baf6bd2b2/comments",
+    "author": {
+      "login": "arthurfonsecaa",
+      "id": 169956243,
+      "node_id": "U_kgDOCiFTkw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/169956243?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/arthurfonsecaa",
+      "html_url": "https://github.com/arthurfonsecaa",
+      "followers_url": "https://api.github.com/users/arthurfonsecaa/followers",
+      "following_url": "https://api.github.com/users/arthurfonsecaa/following{/other_user}",
+      "gists_url": "https://api.github.com/users/arthurfonsecaa/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/arthurfonsecaa/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/arthurfonsecaa/subscriptions",
+      "organizations_url": "https://api.github.com/users/arthurfonsecaa/orgs",
+      "repos_url": "https://api.github.com/users/arthurfonsecaa/repos",
+      "events_url": "https://api.github.com/users/arthurfonsecaa/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/arthurfonsecaa/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "arthurfonsecaa",
+      "id": 169956243,
+      "node_id": "U_kgDOCiFTkw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/169956243?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/arthurfonsecaa",
+      "html_url": "https://github.com/arthurfonsecaa",
+      "followers_url": "https://api.github.com/users/arthurfonsecaa/followers",
+      "following_url": "https://api.github.com/users/arthurfonsecaa/following{/other_user}",
+      "gists_url": "https://api.github.com/users/arthurfonsecaa/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/arthurfonsecaa/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/arthurfonsecaa/subscriptions",
+      "organizations_url": "https://api.github.com/users/arthurfonsecaa/orgs",
+      "repos_url": "https://api.github.com/users/arthurfonsecaa/repos",
+      "events_url": "https://api.github.com/users/arthurfonsecaa/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/arthurfonsecaa/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "2c6fe076cd4fd72351fd1b3d190a7824ccda07c3",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/2c6fe076cd4fd72351fd1b3d190a7824ccda07c3",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/2c6fe076cd4fd72351fd1b3d190a7824ccda07c3"
+      }
+    ]
+  }
+]

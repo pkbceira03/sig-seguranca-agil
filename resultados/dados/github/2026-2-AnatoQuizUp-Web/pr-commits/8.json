@@ -1,0 +1,84 @@
+[
+  {
+    "sha": "59b0aac29a60086c82dcab3bbfd00b6ea9cb104b",
+    "node_id": "C_kwDOUnPV-NoAKDU5YjBhYWMyOWE2MDA4NmM4MmRjYWIzYmJmZDAwYjZlYTljYjEwNGI",
+    "commit": {
+      "author": {
+        "name": "CaioHabibe",
+        "email": "caiofhc02@gmail.com",
+        "date": "2026-09-28T12:43:36Z"
+      },
+      "committer": {
+        "name": "CaioHabibe",
+        "email": "caiofhc02@gmail.com",
+        "date": "2026-09-28T12:43:36Z"
+      },
+      "message": "fix(avatar): abre personalizacao pela canetinha",
+      "tree": {
+        "sha": "1f3267e90d4eb56bafa6e90c8e263f7f46e7271e",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/1f3267e90d4eb56bafa6e90c8e263f7f46e7271e"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/59b0aac29a60086c82dcab3bbfd00b6ea9cb104b",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/59b0aac29a60086c82dcab3bbfd00b6ea9cb104b",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/59b0aac29a60086c82dcab3bbfd00b6ea9cb104b",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/59b0aac29a60086c82dcab3bbfd00b6ea9cb104b/comments",
+    "author": {
+      "login": "CaioHabibe",
+      "id": 117680471,
+      "node_id": "U_kgDOBwOpVw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117680471?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CaioHabibe",
+      "html_url": "https://github.com/CaioHabibe",
+      "followers_url": "https://api.github.com/users/CaioHabibe/followers",
+      "following_url": "https://api.github.com/users/CaioHabibe/following{/other_user}",
+      "gists_url": "https://api.github.com/users/CaioHabibe/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/CaioHabibe/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/CaioHabibe/subscriptions",
+      "organizations_url": "https://api.github.com/users/CaioHabibe/orgs",
+      "repos_url": "https://api.github.com/users/CaioHabibe/repos",
+      "events_url": "https://api.github.com/users/CaioHabibe/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/CaioHabibe/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "CaioHabibe",
+      "id": 117680471,
+      "node_id": "U_kgDOBwOpVw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117680471?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CaioHabibe",
+      "html_url": "https://github.com/CaioHabibe",
+      "followers_url": "https://api.github.com/users/CaioHabibe/followers",
+      "following_url": "https://api.github.com/users/CaioHabibe/following{/other_user}",
+      "gists_url": "https://api.github.com/users/CaioHabibe/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/CaioHabibe/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/CaioHabibe/subscriptions",
+      "organizations_url": "https://api.github.com/users/CaioHabibe/orgs",
+      "repos_url": "https://api.github.com/users/CaioHabibe/repos",
+      "events_url": "https://api.github.com/users/CaioHabibe/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/CaioHabibe/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "bfd00a2d47abe86e6fe647c8cefd667fd7724283",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/bfd00a2d47abe86e6fe647c8cefd667fd7724283",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/bfd00a2d47abe86e6fe647c8cefd667fd7724283"
+      }
+    ]
+  }
+]

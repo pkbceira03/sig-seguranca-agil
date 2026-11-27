@@ -1,0 +1,84 @@
+[
+  {
+    "sha": "6a8f1975d6d9ff06db08e652475379535690d032",
+    "node_id": "C_kwDOUnPV-NoAKDZhOGYxOTc1ZDZkOWZmMDZkYjA4ZTY1MjQ3NTM3OTUzNTY5MGQwMzI",
+    "commit": {
+      "author": {
+        "name": "arthurfonsecaa",
+        "email": "arthurfonseca.vale@gmail.com",
+        "date": "2026-09-27T20:22:33Z"
+      },
+      "committer": {
+        "name": "arthurfonsecaa",
+        "email": "arthurfonseca.vale@gmail.com",
+        "date": "2026-09-27T20:24:14Z"
+      },
+      "message": "feat(avatar): adiciona aba de acessorios na personalizacao do avatar (#34)\n\nLibera 3 acessorios como base (coroa, oculos e chapeu de formatura), sem\ndepender de compra/inventario. Escolha fica em rascunho e e salva junto\ncom cor do cerebro e cabelo (salvar/cancelar/restaurar), seguindo o\nmesmo padrao ja usado na aba Aparencia.\n\nEmpilhamento com o cabelo: oculos ficam atras, coroa/chapeu ficam por\ncima. Posicao de coroa/chapeu se ajusta conforme haja ou nao cabelo\nequipado, respeitando o limite do circulo de previa (overflow:hidden)\npara nao cortar a ponta do acessorio.",
+      "tree": {
+        "sha": "073cd91683aa6123da3d8b4056943c80529f6277",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/073cd91683aa6123da3d8b4056943c80529f6277"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/6a8f1975d6d9ff06db08e652475379535690d032",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/6a8f1975d6d9ff06db08e652475379535690d032",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/6a8f1975d6d9ff06db08e652475379535690d032",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/6a8f1975d6d9ff06db08e652475379535690d032/comments",
+    "author": {
+      "login": "arthurfonsecaa",
+      "id": 169956243,
+      "node_id": "U_kgDOCiFTkw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/169956243?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/arthurfonsecaa",
+      "html_url": "https://github.com/arthurfonsecaa",
+      "followers_url": "https://api.github.com/users/arthurfonsecaa/followers",
+      "following_url": "https://api.github.com/users/arthurfonsecaa/following{/other_user}",
+      "gists_url": "https://api.github.com/users/arthurfonsecaa/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/arthurfonsecaa/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/arthurfonsecaa/subscriptions",
+      "organizations_url": "https://api.github.com/users/arthurfonsecaa/orgs",
+      "repos_url": "https://api.github.com/users/arthurfonsecaa/repos",
+      "events_url": "https://api.github.com/users/arthurfonsecaa/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/arthurfonsecaa/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "arthurfonsecaa",
+      "id": 169956243,
+      "node_id": "U_kgDOCiFTkw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/169956243?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/arthurfonsecaa",
+      "html_url": "https://github.com/arthurfonsecaa",
+      "followers_url": "https://api.github.com/users/arthurfonsecaa/followers",
+      "following_url": "https://api.github.com/users/arthurfonsecaa/following{/other_user}",
+      "gists_url": "https://api.github.com/users/arthurfonsecaa/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/arthurfonsecaa/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/arthurfonsecaa/subscriptions",
+      "organizations_url": "https://api.github.com/users/arthurfonsecaa/orgs",
+      "repos_url": "https://api.github.com/users/arthurfonsecaa/repos",
+      "events_url": "https://api.github.com/users/arthurfonsecaa/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/arthurfonsecaa/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "a2631579a1f89558427880995a4d80f4d01f9e05",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/a2631579a1f89558427880995a4d80f4d01f9e05",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/a2631579a1f89558427880995a4d80f4d01f9e05"
+      }
+    ]
+  }
+]

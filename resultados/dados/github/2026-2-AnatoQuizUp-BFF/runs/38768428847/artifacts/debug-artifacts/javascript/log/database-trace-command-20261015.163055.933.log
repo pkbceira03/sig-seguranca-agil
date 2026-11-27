@@ -1,0 +1,362 @@
+[2026-10-15 16:30:55] This is codeql database trace-command --use-build-mode --working-dir /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF --verbosity=progress++ /home/runner/work/_temp/codeql_databases/javascript
+[2026-10-15 16:30:55] Log file was started late.
+[2026-10-15 16:30:55] [DETAILS] database trace-command> Processing /home/runner/work/_temp/codeql_databases/javascript using build mode "none".
+[2026-10-15 16:30:55] Using autobuild script /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/autobuild.sh.
+[2026-10-15 16:30:56] [PROGRESS] database trace-command> Running command in /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF: [/opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/autobuild.sh]
+[2026-10-15 16:30:56] [build-stdout] Parallel extraction with 4 threads.
+[2026-10-15 16:30:56] [build-stdout] package.json: Main file set to src/server.ts
+[2026-10-15 16:30:56] [build-stdout] Found Node.js at: node
+[2026-10-15 16:30:56] [build-stdout] Found Node.js version: v22.23.3
+[2026-10-15 16:30:56] [build-stdout] Memory for TypeScript process: 7287 MB, and 400 MB reserve
+[2026-10-15 16:30:56] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/modules/perfil-social/perfil-social.controller.ts
+[2026-10-15 16:30:56] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/modules/perfil-social/perfil-social.controller.ts (105 ms)
+[2026-10-15 16:30:56] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/modules/perfil-social/perfil-social.routes.ts
+[2026-10-15 16:30:56] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/modules/perfil-social/perfil-social.routes.ts (17 ms)
+[2026-10-15 16:30:56] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/modules/perfil-social/perfil-social.service.ts
+[2026-10-15 16:30:56] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/modules/perfil-social/perfil-social.service.ts (43 ms)
+[2026-10-15 16:30:56] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/modules/perfil-social/perfil-social.types.ts
+[2026-10-15 16:30:56] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/modules/perfil-social/perfil-social.types.ts (19 ms)
+[2026-10-15 16:30:56] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/modules/ranking/ranking.controller.ts
+[2026-10-15 16:30:56] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/modules/ranking/ranking.controller.ts (31 ms)
+[2026-10-15 16:30:56] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/modules/ranking/ranking.routes.ts
+[2026-10-15 16:30:56] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/modules/ranking/ranking.routes.ts (9 ms)
+[2026-10-15 16:30:56] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/modules/ranking/ranking.service.ts
+[2026-10-15 16:30:56] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/modules/ranking/ranking.service.ts (90 ms)
+[2026-10-15 16:30:56] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/modules/ranking/ranking.types.ts
+[2026-10-15 16:30:56] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/modules/ranking/ranking.types.ts (15 ms)
+[2026-10-15 16:30:56] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/shared/clients/ai.client.ts
+[2026-10-15 16:30:56] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/shared/clients/ai.client.ts (6 ms)
+[2026-10-15 16:30:56] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/shared/clients/backend.client.ts
+[2026-10-15 16:30:56] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/shared/clients/backend.client.ts (3 ms)
+[2026-10-15 16:30:56] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/shared/clients/quiz.client.ts
+[2026-10-15 16:30:56] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/shared/clients/quiz.client.ts (3 ms)
+[2026-10-15 16:30:56] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/shared/constants/mensagens.ts
+[2026-10-15 16:30:56] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/shared/constants/mensagens.ts (3 ms)
+[2026-10-15 16:30:56] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/shared/errors/codigos-de-erro.ts
+[2026-10-15 16:30:56] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/shared/errors/codigos-de-erro.ts (2 ms)
+[2026-10-15 16:30:56] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/shared/errors/erro-aplicacao.ts
+[2026-10-15 16:30:56] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/shared/errors/erro-aplicacao.ts (3 ms)
+[2026-10-15 16:30:56] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/shared/middlewares/autenticacao.middleware.ts
+[2026-10-15 16:30:56] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/shared/middlewares/autenticacao.middleware.ts (12 ms)
+[2026-10-15 16:30:56] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/shared/middlewares/proxy.middleware.ts
+[2026-10-15 16:30:56] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/shared/middlewares/proxy.middleware.ts (23 ms)
+[2026-10-15 16:30:56] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/shared/middlewares/tratamento-erros.middleware.ts
+[2026-10-15 16:30:56] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/shared/middlewares/tratamento-erros.middleware.ts (7 ms)
+[2026-10-15 16:30:56] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/shared/types/api.types.ts
+[2026-10-15 16:30:56] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/shared/types/api.types.ts (3 ms)
+[2026-10-15 16:30:56] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/shared/types/express.d.ts
+[2026-10-15 16:30:56] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/shared/types/express.d.ts (2 ms)
+[2026-10-15 16:30:56] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/shared/utils/headers.ts
+[2026-10-15 16:30:56] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/shared/utils/headers.ts (4 ms)
+[2026-10-15 16:30:56] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/config/app.ts
+[2026-10-15 16:30:56] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/config/app.ts (6 ms)
+[2026-10-15 16:30:56] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/config/cors.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/config/cors.ts (7 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/config/env.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/config/env.ts (9 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/config/logger.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/config/logger.ts (4 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/admin.routes.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/admin.routes.ts (4 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/amizade.routes.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/amizade.routes.ts (2 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/auth.routes.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/auth.routes.ts (3 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/dashboardAluno.routes.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/dashboardAluno.routes.ts (3 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/dashboardTurma.routes.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/dashboardTurma.routes.ts (2 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/exemplos.routes.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/exemplos.routes.ts (3 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/ia.routes.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/ia.routes.ts (6 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/index.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/index.ts (24 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/inventario.routes.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/inventario.routes.ts (2 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/lista.routes.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/lista.routes.ts (1 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/listasAlunos.routes.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/listasAlunos.routes.ts (4 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/questoes.routes.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/questoes.routes.ts (15 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/turmas.routes.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/turmas.routes.ts (3 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/usuarios.routes.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/routes/usuarios.routes.ts (2 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/integration/app.spec.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/integration/app.spec.ts (74 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/integration/ia-proxy.spec.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/integration/ia-proxy.spec.ts (10 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/auth.routes.test.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/auth.routes.test.ts (10 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/dashboardAluno.test.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/dashboardAluno.test.ts (11 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/dashboardTurma.test.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/dashboardTurma.test.ts (9 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/env.spec.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/env.spec.ts (9 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/inventario.routes.test.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/inventario.routes.test.ts (9 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/lista.routes.test.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/lista.routes.test.ts (7 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/listasAlunos.routes.test.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/listasAlunos.routes.test.ts (9 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/middlewares.spec.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/middlewares.spec.ts (15 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/perfil-social.test.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/perfil-social.test.ts (29 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/questoes.routes.test.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/questoes.routes.test.ts (22 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/ranking.test.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/ranking.test.ts (53 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/shared.spec.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/shared.spec.ts (22 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/turmas.routes.test.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/turmas.routes.test.ts (9 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/usuarios.routes.test.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tests/unit/usuarios.routes.test.ts (10 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/server.ts
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/src/server.ts (4 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/.github/workflows/ci.yml
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/.github/workflows/metricas.yml
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/.github/workflows/release.yml
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/.github/workflows/tcc-security-gate.yml
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/.github/workflows/release.yml (27 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/eslint.config.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/.github/workflows/metricas.yml (31 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/jest.config.cjs
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/.github/workflows/ci.yml (36 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/jest.setup.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/eslint.config.js (12 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/package.json
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/jest.setup.js (7 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tsconfig.build.json
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/jest.config.cjs (12 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tsconfig.json
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tsconfig.json (2 ms)
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/package.json (3 ms)
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/.github/workflows/tcc-security-gate.yml (46 ms)
+[2026-10-15 16:30:57] [build-stdout] Done extracting /home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/tsconfig.build.json (6 ms)
+[2026-10-15 16:30:57] [build-stderr] No externs trap cache found
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/lib/should.js
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/lib/vows.js
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/lib/jquery-3.2.js
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/lib/bdd.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/lib/bdd.js (15 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/es/es5.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/lib/should.js (33 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/es/es2016.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/es/es2016.js (3 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/es/proxy.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/lib/vows.js (38 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/es/es6_collections.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/es/proxy.js (1 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/es/es6.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/es/es5.js (23 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/es/intl.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/es/es6_collections.js (18 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/es/es2017.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/es/intl.js (23 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/es/es3.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/es/es2017.js (12 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/html5.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/lib/jquery-3.2.js (154 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/mediasource.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/mediasource.js (8 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/gecko_event.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/gecko_event.js (5 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/webkit_dom.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/webkit_dom.js (13 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_navigation_timing.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_navigation_timing.js (11 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_batterystatus.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_batterystatus.js (2 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/ie_dom.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/es/es6.js (178 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/ie_css.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/es/es3.js (157 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_gamepad.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_gamepad.js (3 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_indexeddb.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/ie_css.js (18 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/webstorage.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/ie_dom.js (45 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_permissions.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_permissions.js (4 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_midi.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/webstorage.js (14 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/window.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_midi.js (10 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/flash.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_indexeddb.js (34 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/ie_vml.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/window.js (13 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/iphone.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/flash.js (9 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/gecko_ext.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/ie_vml.js (3 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_elementtraversal.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/gecko_ext.js (1 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_anim_timing.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_anim_timing.js (4 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_device_sensor_event.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_elementtraversal.js (6 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_css.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_device_sensor_event.js (3 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/webgl.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/iphone.js (20 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/webkit_notifications.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/webkit_notifications.js (21 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/streamsapi.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/streamsapi.js (84 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_screen_orientation.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_screen_orientation.js (5 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_dom2.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/html5.js (339 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/intl.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/intl.js (9 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/webkit_usercontent.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/webkit_usercontent.js (2 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_dom1.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_css.js (165 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/gecko_xml.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/gecko_xml.js (2 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/gecko_dom.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/webgl.js (194 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/webkit_css.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/gecko_dom.js (33 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_requestidlecallback.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_dom1.js (61 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/gecko_css.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_requestidlecallback.js (2 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_dom4.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_dom4.js (1 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_css3d.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_css3d.js (13 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_dom3.js
+[2026-10-15 16:30:57] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/gecko_css.js (30 ms)
+[2026-10-15 16:30:57] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_event.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_dom3.js (27 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_range.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/webkit_css.js (60 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/chrome.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_range.js (8 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_serviceworker.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_event.js (40 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/webkit_event.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_serviceworker.js (22 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/page_visibility.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/page_visibility.js (1 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/url.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/webkit_event.js (6 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_xml.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/url.js (6 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/ie_event.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/chrome.js (35 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_webcrypto.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_dom2.js (169 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/fetchapi.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/ie_event.js (11 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_encoding.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_encoding.js (2 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_selectors.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_selectors.js (4 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/whatwg_encoding.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/whatwg_encoding.js (2 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/fileapi.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_xml.js (31 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_touch_event.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_webcrypto.js (27 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_pointer_events.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_pointer_events.js (9 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_event3.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_touch_event.js (15 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_rtc.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/fetchapi.js (34 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_geolocation.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_event3.js (4 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/vm/v8.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_geolocation.js (9 ms)
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/vm/v8.js (10 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/vm/rhino.js
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/vm/jsshell.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/fileapi.js (34 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/vm/spidermonkey.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/vm/spidermonkey.js (8 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/v8.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/vm/rhino.js (19 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/punycode.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/v8.js (9 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/child_process.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/punycode.js (12 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/buffer.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/buffer.js (24 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/tty.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/vm/jsshell.js (72 ms)
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/tty.js (16 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/assert_legacy.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/assert_legacy.js (1 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/util.js
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/console.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/console.js (5 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/cluster.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/child_process.js (65 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/timers.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/timers.js (6 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/assert.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/web/w3c_rtc.js (110 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/readline.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/assert.js (8 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/repl.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/repl.js (6 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/fs.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/util.js (41 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/net.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/readline.js (22 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/domain.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/domain.js (10 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/dgram.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/dgram.js (18 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/events.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/net.js (47 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/module.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/events.js (14 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/stream.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/module.js (8 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/process.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/process.js (1 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/os.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/fs.js (87 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/sys.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/sys.js (2 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/zlib.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/cluster.js (118 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/constants.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/os.js (25 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/tls.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/zlib.js (23 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/http.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/stream.js (79 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/path.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/http.js (27 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/crypto.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/tls.js (51 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/url.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/url.js (10 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/querystring.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/querystring.js (10 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/vm.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/path.js (34 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/globals.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/vm.js (18 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/dns.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/crypto.js (53 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/https.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/https.js (10 ms)
+[2026-10-15 16:30:58] [build-stdout] Extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/string_decoder.js
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/string_decoder.js (4 ms)
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/dns.js (27 ms)
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/constants.js (138 ms)
+[2026-10-15 16:30:58] [build-stdout] Done extracting /opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/tools/data/externs/nodejs/globals.js (111 ms)
+[2026-10-15 16:30:58] Terminating normally.

@@ -1,0 +1,166 @@
+[
+  {
+    "sha": "d5bb08abef9a9d2f897465d7b387cb197c57771a",
+    "node_id": "C_kwDOUnP0bdoAKGQ1YmIwOGFiZWY5YTlkMmY4OTc0NjVkN2IzODdjYjE5N2M1Nzc3MWE",
+    "commit": {
+      "author": {
+        "name": "arthurfonsecaa",
+        "email": "arthurfonseca.vale@gmail.com",
+        "date": "2026-10-26T16:58:52Z"
+      },
+      "committer": {
+        "name": "arthurfonsecaa",
+        "email": "arthurfonseca.vale@gmail.com",
+        "date": "2026-10-26T17:10:22Z"
+      },
+      "message": "chore(docker): adiciona docker-compose do BFF (#72)\n\nSobe o BFF em container na porta 4000, com URLs dos servicos via host.docker.internal e CORS liberando o Web em Docker (8080).",
+      "tree": {
+        "sha": "b9f084d146a8e751c04969e80c71179078f3705f",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/git/trees/b9f084d146a8e751c04969e80c71179078f3705f"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/git/commits/d5bb08abef9a9d2f897465d7b387cb197c57771a",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commits/d5bb08abef9a9d2f897465d7b387cb197c57771a",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commit/d5bb08abef9a9d2f897465d7b387cb197c57771a",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commits/d5bb08abef9a9d2f897465d7b387cb197c57771a/comments",
+    "author": {
+      "login": "arthurfonsecaa",
+      "id": 169956243,
+      "node_id": "U_kgDOCiFTkw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/169956243?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/arthurfonsecaa",
+      "html_url": "https://github.com/arthurfonsecaa",
+      "followers_url": "https://api.github.com/users/arthurfonsecaa/followers",
+      "following_url": "https://api.github.com/users/arthurfonsecaa/following{/other_user}",
+      "gists_url": "https://api.github.com/users/arthurfonsecaa/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/arthurfonsecaa/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/arthurfonsecaa/subscriptions",
+      "organizations_url": "https://api.github.com/users/arthurfonsecaa/orgs",
+      "repos_url": "https://api.github.com/users/arthurfonsecaa/repos",
+      "events_url": "https://api.github.com/users/arthurfonsecaa/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/arthurfonsecaa/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "arthurfonsecaa",
+      "id": 169956243,
+      "node_id": "U_kgDOCiFTkw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/169956243?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/arthurfonsecaa",
+      "html_url": "https://github.com/arthurfonsecaa",
+      "followers_url": "https://api.github.com/users/arthurfonsecaa/followers",
+      "following_url": "https://api.github.com/users/arthurfonsecaa/following{/other_user}",
+      "gists_url": "https://api.github.com/users/arthurfonsecaa/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/arthurfonsecaa/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/arthurfonsecaa/subscriptions",
+      "organizations_url": "https://api.github.com/users/arthurfonsecaa/orgs",
+      "repos_url": "https://api.github.com/users/arthurfonsecaa/repos",
+      "events_url": "https://api.github.com/users/arthurfonsecaa/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/arthurfonsecaa/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "aa7de7ce41ce158b8d58ade580ff92a27563bcc5",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commits/aa7de7ce41ce158b8d58ade580ff92a27563bcc5",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commit/aa7de7ce41ce158b8d58ade580ff92a27563bcc5"
+      }
+    ]
+  },
+  {
+    "sha": "582aad86921ced7df6163c049e588d0148662240",
+    "node_id": "C_kwDOUnP0bdoAKDU4MmFhZDg2OTIxY2VkN2RmNjE2M2MwNDllNTg4ZDAxNDg2NjIyNDA",
+    "commit": {
+      "author": {
+        "name": "arthurfonsecaa",
+        "email": "arthurfonseca.vale@gmail.com",
+        "date": "2026-10-26T18:40:11Z"
+      },
+      "committer": {
+        "name": "arthurfonsecaa",
+        "email": "arthurfonseca.vale@gmail.com",
+        "date": "2026-10-26T18:40:11Z"
+      },
+      "message": "chore(docker): respeita PORT do .env no compose (#72)\n\nA porta do .env passa a valer tambem dentro do container, mantendo o mapeamento host:container consistente.",
+      "tree": {
+        "sha": "ed4583e4dddd656bc91b214294af814021c0075e",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/git/trees/ed4583e4dddd656bc91b214294af814021c0075e"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/git/commits/582aad86921ced7df6163c049e588d0148662240",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commits/582aad86921ced7df6163c049e588d0148662240",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commit/582aad86921ced7df6163c049e588d0148662240",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commits/582aad86921ced7df6163c049e588d0148662240/comments",
+    "author": {
+      "login": "arthurfonsecaa",
+      "id": 169956243,
+      "node_id": "U_kgDOCiFTkw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/169956243?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/arthurfonsecaa",
+      "html_url": "https://github.com/arthurfonsecaa",
+      "followers_url": "https://api.github.com/users/arthurfonsecaa/followers",
+      "following_url": "https://api.github.com/users/arthurfonsecaa/following{/other_user}",
+      "gists_url": "https://api.github.com/users/arthurfonsecaa/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/arthurfonsecaa/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/arthurfonsecaa/subscriptions",
+      "organizations_url": "https://api.github.com/users/arthurfonsecaa/orgs",
+      "repos_url": "https://api.github.com/users/arthurfonsecaa/repos",
+      "events_url": "https://api.github.com/users/arthurfonsecaa/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/arthurfonsecaa/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "arthurfonsecaa",
+      "id": 169956243,
+      "node_id": "U_kgDOCiFTkw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/169956243?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/arthurfonsecaa",
+      "html_url": "https://github.com/arthurfonsecaa",
+      "followers_url": "https://api.github.com/users/arthurfonsecaa/followers",
+      "following_url": "https://api.github.com/users/arthurfonsecaa/following{/other_user}",
+      "gists_url": "https://api.github.com/users/arthurfonsecaa/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/arthurfonsecaa/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/arthurfonsecaa/subscriptions",
+      "organizations_url": "https://api.github.com/users/arthurfonsecaa/orgs",
+      "repos_url": "https://api.github.com/users/arthurfonsecaa/repos",
+      "events_url": "https://api.github.com/users/arthurfonsecaa/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/arthurfonsecaa/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "d5bb08abef9a9d2f897465d7b387cb197c57771a",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commits/d5bb08abef9a9d2f897465d7b387cb197c57771a",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commit/d5bb08abef9a9d2f897465d7b387cb197c57771a"
+      }
+    ]
+  }
+]

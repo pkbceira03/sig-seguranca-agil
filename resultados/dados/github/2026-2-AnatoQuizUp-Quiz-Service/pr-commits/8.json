@@ -1,0 +1,84 @@
+[
+  {
+    "sha": "6b41c92f82f7725beee097a91829892d90f09642",
+    "node_id": "C_kwDOUnP_bdoAKDZiNDFjOTJmODJmNzcyNWJlZWUwOTdhOTE4Mjk4OTJkOTBmMDk2NDI",
+    "commit": {
+      "author": {
+        "name": "Rafael Melo Matuda",
+        "email": "rafael.matuda10@gmail.com",
+        "date": "2026-09-28T14:54:49Z"
+      },
+      "committer": {
+        "name": "Rafael Melo Matuda",
+        "email": "rafael.matuda10@gmail.com",
+        "date": "2026-09-28T14:54:49Z"
+      },
+      "message": "fix(ci): atualiza chave do SonarCloud e repositório de Doc para 2026-2",
+      "tree": {
+        "sha": "5653c394704db7e95f539bb2a3121990962bc204",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/trees/5653c394704db7e95f539bb2a3121990962bc204"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/commits/6b41c92f82f7725beee097a91829892d90f09642",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/6b41c92f82f7725beee097a91829892d90f09642",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/6b41c92f82f7725beee097a91829892d90f09642",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/6b41c92f82f7725beee097a91829892d90f09642/comments",
+    "author": {
+      "login": "rmatuda",
+      "id": 134009750,
+      "node_id": "U_kgDOB_zTlg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134009750?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rmatuda",
+      "html_url": "https://github.com/rmatuda",
+      "followers_url": "https://api.github.com/users/rmatuda/followers",
+      "following_url": "https://api.github.com/users/rmatuda/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rmatuda/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rmatuda/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rmatuda/subscriptions",
+      "organizations_url": "https://api.github.com/users/rmatuda/orgs",
+      "repos_url": "https://api.github.com/users/rmatuda/repos",
+      "events_url": "https://api.github.com/users/rmatuda/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rmatuda/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "rmatuda",
+      "id": 134009750,
+      "node_id": "U_kgDOB_zTlg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134009750?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rmatuda",
+      "html_url": "https://github.com/rmatuda",
+      "followers_url": "https://api.github.com/users/rmatuda/followers",
+      "following_url": "https://api.github.com/users/rmatuda/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rmatuda/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rmatuda/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rmatuda/subscriptions",
+      "organizations_url": "https://api.github.com/users/rmatuda/orgs",
+      "repos_url": "https://api.github.com/users/rmatuda/repos",
+      "events_url": "https://api.github.com/users/rmatuda/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rmatuda/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "68319b38dde323b457cf04b480d521bd15158aa2",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/68319b38dde323b457cf04b480d521bd15158aa2",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/68319b38dde323b457cf04b480d521bd15158aa2"
+      }
+    ]
+  }
+]

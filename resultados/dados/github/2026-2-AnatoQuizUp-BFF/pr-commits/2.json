@@ -1,0 +1,84 @@
+[
+  {
+    "sha": "5a404c6c51c03de4ed163ad9170dda602123356a",
+    "node_id": "C_kwDOUnP0bdoAKDVhNDA0YzZjNTFjMDNkZTRlZDE2M2FkOTE3MGRkYTYwMjEyMzM1NmE",
+    "commit": {
+      "author": {
+        "name": "Rafael Melo Matuda",
+        "email": "rafael.matuda10@gmail.com",
+        "date": "2026-09-24T20:45:33Z"
+      },
+      "committer": {
+        "name": "Rafael Melo Matuda",
+        "email": "rafael.matuda10@gmail.com",
+        "date": "2026-09-24T20:45:33Z"
+      },
+      "message": "test(bff): adiciona cobertura para proxy da rota /usuarios/meu-avatar (#31)",
+      "tree": {
+        "sha": "1d344a468972a49227caf25949bbcfd2d1f956d1",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/git/trees/1d344a468972a49227caf25949bbcfd2d1f956d1"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/git/commits/5a404c6c51c03de4ed163ad9170dda602123356a",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commits/5a404c6c51c03de4ed163ad9170dda602123356a",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commit/5a404c6c51c03de4ed163ad9170dda602123356a",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commits/5a404c6c51c03de4ed163ad9170dda602123356a/comments",
+    "author": {
+      "login": "rmatuda",
+      "id": 134009750,
+      "node_id": "U_kgDOB_zTlg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134009750?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rmatuda",
+      "html_url": "https://github.com/rmatuda",
+      "followers_url": "https://api.github.com/users/rmatuda/followers",
+      "following_url": "https://api.github.com/users/rmatuda/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rmatuda/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rmatuda/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rmatuda/subscriptions",
+      "organizations_url": "https://api.github.com/users/rmatuda/orgs",
+      "repos_url": "https://api.github.com/users/rmatuda/repos",
+      "events_url": "https://api.github.com/users/rmatuda/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rmatuda/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "rmatuda",
+      "id": 134009750,
+      "node_id": "U_kgDOB_zTlg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134009750?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rmatuda",
+      "html_url": "https://github.com/rmatuda",
+      "followers_url": "https://api.github.com/users/rmatuda/followers",
+      "following_url": "https://api.github.com/users/rmatuda/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rmatuda/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rmatuda/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rmatuda/subscriptions",
+      "organizations_url": "https://api.github.com/users/rmatuda/orgs",
+      "repos_url": "https://api.github.com/users/rmatuda/repos",
+      "events_url": "https://api.github.com/users/rmatuda/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rmatuda/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "a51ec8a4e2720297e0523950dc5b48ee35dae31b",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commits/a51ec8a4e2720297e0523950dc5b48ee35dae31b",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commit/a51ec8a4e2720297e0523950dc5b48ee35dae31b"
+      }
+    ]
+  }
+]

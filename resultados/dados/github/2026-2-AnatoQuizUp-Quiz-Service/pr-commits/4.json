@@ -1,0 +1,253 @@
+[
+  {
+    "sha": "80fe3301daed11216996acfe28a59579c22feac4",
+    "node_id": "C_kwDOUnP_bdoAKDgwZmUzMzAxZGFlZDExMjE2OTk2YWNmZTI4YTU5NTc5YzIyZmVhYzQ",
+    "commit": {
+      "author": {
+        "name": "João Paulo Lima",
+        "email": "jpaulo.on@gmail.com",
+        "date": "2026-09-27T18:24:22Z"
+      },
+      "committer": {
+        "name": "João Paulo Lima",
+        "email": "jpaulo.on@gmail.com",
+        "date": "2026-09-27T18:24:22Z"
+      },
+      "message": "fix(test): corrige babel.config.js para usar sintaxe commonjs\n\nO arquivo usava 'export default' (ESM), incompatível com o carregamento\ndo babel-jest neste projeto, e quebrava toda a suíte de testes.",
+      "tree": {
+        "sha": "75d1e45a8b39d43ec18f8743130a34a7ecd732a9",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/trees/75d1e45a8b39d43ec18f8743130a34a7ecd732a9"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/commits/80fe3301daed11216996acfe28a59579c22feac4",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/80fe3301daed11216996acfe28a59579c22feac4",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/80fe3301daed11216996acfe28a59579c22feac4",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/80fe3301daed11216996acfe28a59579c22feac4/comments",
+    "author": {
+      "login": "jpaulohe4rt",
+      "id": 50640221,
+      "node_id": "MDQ6VXNlcjUwNjQwMjIx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/50640221?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jpaulohe4rt",
+      "html_url": "https://github.com/jpaulohe4rt",
+      "followers_url": "https://api.github.com/users/jpaulohe4rt/followers",
+      "following_url": "https://api.github.com/users/jpaulohe4rt/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jpaulohe4rt/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jpaulohe4rt/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jpaulohe4rt/subscriptions",
+      "organizations_url": "https://api.github.com/users/jpaulohe4rt/orgs",
+      "repos_url": "https://api.github.com/users/jpaulohe4rt/repos",
+      "events_url": "https://api.github.com/users/jpaulohe4rt/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jpaulohe4rt/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "jpaulohe4rt",
+      "id": 50640221,
+      "node_id": "MDQ6VXNlcjUwNjQwMjIx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/50640221?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jpaulohe4rt",
+      "html_url": "https://github.com/jpaulohe4rt",
+      "followers_url": "https://api.github.com/users/jpaulohe4rt/followers",
+      "following_url": "https://api.github.com/users/jpaulohe4rt/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jpaulohe4rt/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jpaulohe4rt/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jpaulohe4rt/subscriptions",
+      "organizations_url": "https://api.github.com/users/jpaulohe4rt/orgs",
+      "repos_url": "https://api.github.com/users/jpaulohe4rt/repos",
+      "events_url": "https://api.github.com/users/jpaulohe4rt/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jpaulohe4rt/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "d0eeb7a418c3e44bc54856ca1d3dce2217a9d923",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/d0eeb7a418c3e44bc54856ca1d3dce2217a9d923",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/d0eeb7a418c3e44bc54856ca1d3dce2217a9d923"
+      }
+    ]
+  },
+  {
+    "sha": "9a3758f34e8a0d350d8008250b82737401d02b31",
+    "node_id": "C_kwDOUnP_bdoAKDlhMzc1OGYzNGU4YTBkMzUwZDgwMDgyNTBiODI3Mzc0MDFkMDJiMzE",
+    "commit": {
+      "author": {
+        "name": "João Paulo Lima",
+        "email": "jpaulo.on@gmail.com",
+        "date": "2026-09-27T18:24:33Z"
+      },
+      "committer": {
+        "name": "João Paulo Lima",
+        "email": "jpaulo.on@gmail.com",
+        "date": "2026-09-27T18:24:33Z"
+      },
+      "message": "feat(loja): adiciona itens de rosto e cabelo ao catálogo (#32)\n\nAdiciona os tipos ROSTO e CABELO ao enum TipoItemLoja, reaproveitando\no sistema de loja/inventário já existente (compra, posse e\nequipar/desequipar) para a aba de Aparência da personalização de\navatar. Inclui itens de exemplo no catálogo (um gratuito e um pago por\ntipo) e testes cobrindo compra, equipar simultâneo e o guard de posse.",
+      "tree": {
+        "sha": "19ab2090afc20508251a63e5feec6b58a136b692",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/trees/19ab2090afc20508251a63e5feec6b58a136b692"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/commits/9a3758f34e8a0d350d8008250b82737401d02b31",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/9a3758f34e8a0d350d8008250b82737401d02b31",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/9a3758f34e8a0d350d8008250b82737401d02b31",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/9a3758f34e8a0d350d8008250b82737401d02b31/comments",
+    "author": {
+      "login": "jpaulohe4rt",
+      "id": 50640221,
+      "node_id": "MDQ6VXNlcjUwNjQwMjIx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/50640221?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jpaulohe4rt",
+      "html_url": "https://github.com/jpaulohe4rt",
+      "followers_url": "https://api.github.com/users/jpaulohe4rt/followers",
+      "following_url": "https://api.github.com/users/jpaulohe4rt/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jpaulohe4rt/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jpaulohe4rt/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jpaulohe4rt/subscriptions",
+      "organizations_url": "https://api.github.com/users/jpaulohe4rt/orgs",
+      "repos_url": "https://api.github.com/users/jpaulohe4rt/repos",
+      "events_url": "https://api.github.com/users/jpaulohe4rt/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jpaulohe4rt/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "jpaulohe4rt",
+      "id": 50640221,
+      "node_id": "MDQ6VXNlcjUwNjQwMjIx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/50640221?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jpaulohe4rt",
+      "html_url": "https://github.com/jpaulohe4rt",
+      "followers_url": "https://api.github.com/users/jpaulohe4rt/followers",
+      "following_url": "https://api.github.com/users/jpaulohe4rt/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jpaulohe4rt/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jpaulohe4rt/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jpaulohe4rt/subscriptions",
+      "organizations_url": "https://api.github.com/users/jpaulohe4rt/orgs",
+      "repos_url": "https://api.github.com/users/jpaulohe4rt/repos",
+      "events_url": "https://api.github.com/users/jpaulohe4rt/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jpaulohe4rt/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "80fe3301daed11216996acfe28a59579c22feac4",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/80fe3301daed11216996acfe28a59579c22feac4",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/80fe3301daed11216996acfe28a59579c22feac4"
+      }
+    ]
+  },
+  {
+    "sha": "e9809c3947c86a1429cb48ebc99f12b51f51a2fc",
+    "node_id": "C_kwDOUnP_bdoAKGU5ODA5YzM5NDdjODZhMTQyOWNiNDhlYmM5OWYxMmI1MWY1MWEyZmM",
+    "commit": {
+      "author": {
+        "name": "João Paulo Lima",
+        "email": "jpaulo.on@gmail.com",
+        "date": "2026-09-27T18:40:21Z"
+      },
+      "committer": {
+        "name": "João Paulo Lima",
+        "email": "jpaulo.on@gmail.com",
+        "date": "2026-09-27T18:40:21Z"
+      },
+      "message": "Merge branch 'main' into feature/32-aparencia",
+      "tree": {
+        "sha": "bef7c8bc573199813edb63a2d7c8d03b42eababc",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/trees/bef7c8bc573199813edb63a2d7c8d03b42eababc"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/commits/e9809c3947c86a1429cb48ebc99f12b51f51a2fc",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/e9809c3947c86a1429cb48ebc99f12b51f51a2fc",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/e9809c3947c86a1429cb48ebc99f12b51f51a2fc",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/e9809c3947c86a1429cb48ebc99f12b51f51a2fc/comments",
+    "author": {
+      "login": "jpaulohe4rt",
+      "id": 50640221,
+      "node_id": "MDQ6VXNlcjUwNjQwMjIx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/50640221?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jpaulohe4rt",
+      "html_url": "https://github.com/jpaulohe4rt",
+      "followers_url": "https://api.github.com/users/jpaulohe4rt/followers",
+      "following_url": "https://api.github.com/users/jpaulohe4rt/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jpaulohe4rt/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jpaulohe4rt/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jpaulohe4rt/subscriptions",
+      "organizations_url": "https://api.github.com/users/jpaulohe4rt/orgs",
+      "repos_url": "https://api.github.com/users/jpaulohe4rt/repos",
+      "events_url": "https://api.github.com/users/jpaulohe4rt/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jpaulohe4rt/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "jpaulohe4rt",
+      "id": 50640221,
+      "node_id": "MDQ6VXNlcjUwNjQwMjIx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/50640221?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jpaulohe4rt",
+      "html_url": "https://github.com/jpaulohe4rt",
+      "followers_url": "https://api.github.com/users/jpaulohe4rt/followers",
+      "following_url": "https://api.github.com/users/jpaulohe4rt/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jpaulohe4rt/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jpaulohe4rt/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jpaulohe4rt/subscriptions",
+      "organizations_url": "https://api.github.com/users/jpaulohe4rt/orgs",
+      "repos_url": "https://api.github.com/users/jpaulohe4rt/repos",
+      "events_url": "https://api.github.com/users/jpaulohe4rt/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jpaulohe4rt/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "9a3758f34e8a0d350d8008250b82737401d02b31",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/9a3758f34e8a0d350d8008250b82737401d02b31",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/9a3758f34e8a0d350d8008250b82737401d02b31"
+      },
+      {
+        "sha": "772c387680c6f5aa54cba97fb9012e0220644685",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/772c387680c6f5aa54cba97fb9012e0220644685",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/772c387680c6f5aa54cba97fb9012e0220644685"
+      }
+    ]
+  }
+]

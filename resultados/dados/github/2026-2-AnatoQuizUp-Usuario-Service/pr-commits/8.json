@@ -1,0 +1,84 @@
+[
+  {
+    "sha": "2a3692229fd12cdc84dda8124e5e889766c5ec3d",
+    "node_id": "C_kwDOUnPqlNoAKDJhMzY5MjIyOWZkMTJjZGM4NGRkYTgxMjRlNWU4ODk3NjZjNWVjM2Q",
+    "commit": {
+      "author": {
+        "name": "Henrique Carvalho Neves",
+        "email": "134213039+henriquecarv3@users.noreply.github.com",
+        "date": "2026-10-27T02:11:43Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-10-27T02:11:43Z"
+      },
+      "message": "ci(metricas): agenda exportação semanal ao fim da sprint",
+      "tree": {
+        "sha": "42dba63597102e11ff345c9044700e0e4cfe7c0f",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/git/trees/42dba63597102e11ff345c9044700e0e4cfe7c0f"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/git/commits/2a3692229fd12cdc84dda8124e5e889766c5ec3d",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq4AhfCRC1aQ7uu5UhlAAACWIQAKmu1LbxMxsnuXjl4iS36HYB\ntCYlDqM5jPG0xqDEPZiEMTCMYfET9kK1fxGYfny96C57JTNWueECkM/Nm+Iti47I\n4EZhRCvonGpvUI3Woq2cLU7F+n4IXCn+ZfPaofRDiVUHoQU28dGu2Mdlzevrbm+E\n7Leu54dgRV8tAbqosHqzGUMsb9rwQiTX0Zq457XG7uXecEv8i09Tp+Z0G/YOq16c\nLikU45yGdLTizM3d5LAgGKPgwSdon7B/thCSX8R18fiorpJV+UIgS2AEhndDqtSi\nIUEQqR4+ihDfkH+Jyco5JOKPVvdqtWOmgwYUogzd56S4vFoQMf8fT7SDh5QIZNSi\njlue8UWHB+LMu6h0GyBFVeLM/+kW71f9OKFWNmUYGR9vNHG7JVLoARpb6aUylVF2\nuBif6gAf/z8yEQoHotlCPPfISRSDhZxIY88VYz+FrjLxezw4DM1nGa7hwZEvhw1s\nFJN7a8cP8PzgmVsJJvB+UeJya8vNOgriW0BzBjPHgFWEFos4pmpMdgrqrnxTTifX\nSw4hvCoXPuJ2ovYSAecx+Q0tEm8LB20LPmlrPpfqwk76+8h1HngG4Qd+uT4uXSrQ\nwfstKE8HbqsGR5B2V3q/wvTciVOFGiz6lFrJDTbIu5YXlSleeEmNVdGBkkSeGJHf\n8oO1rkfmQUG4JTaz1ho6\n=o4Sl\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 42dba63597102e11ff345c9044700e0e4cfe7c0f\nparent 01a8816945e98da1ff2eb2be28e6c18fd72ca41b\nauthor Henrique Carvalho Neves <134213039+henriquecarv3@users.noreply.github.com> 1793067103 -0300\ncommitter GitHub <noreply@github.com> 1793067103 -0300\n\nci(metricas): agenda exportação semanal ao fim da sprint",
+        "verified_at": "2026-10-27T02:11:44Z"
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commits/2a3692229fd12cdc84dda8124e5e889766c5ec3d",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commit/2a3692229fd12cdc84dda8124e5e889766c5ec3d",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commits/2a3692229fd12cdc84dda8124e5e889766c5ec3d/comments",
+    "author": {
+      "login": "henriquecarv3",
+      "id": 134213039,
+      "node_id": "U_kgDOB__trw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134213039?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/henriquecarv3",
+      "html_url": "https://github.com/henriquecarv3",
+      "followers_url": "https://api.github.com/users/henriquecarv3/followers",
+      "following_url": "https://api.github.com/users/henriquecarv3/following{/other_user}",
+      "gists_url": "https://api.github.com/users/henriquecarv3/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/henriquecarv3/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/henriquecarv3/subscriptions",
+      "organizations_url": "https://api.github.com/users/henriquecarv3/orgs",
+      "repos_url": "https://api.github.com/users/henriquecarv3/repos",
+      "events_url": "https://api.github.com/users/henriquecarv3/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/henriquecarv3/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "01a8816945e98da1ff2eb2be28e6c18fd72ca41b",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commits/01a8816945e98da1ff2eb2be28e6c18fd72ca41b",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commit/01a8816945e98da1ff2eb2be28e6c18fd72ca41b"
+      }
+    ]
+  }
+]

@@ -1,0 +1,84 @@
+[
+  {
+    "sha": "5687d73ee5d16860d36ed512b75f51e81c92684c",
+    "node_id": "C_kwDOUnP_bdoAKDU2ODdkNzNlZTVkMTY4NjBkMzZlZDUxMmI3NWY1MWU4MWM5MjY4NGM",
+    "commit": {
+      "author": {
+        "name": "Henrique Carvalho",
+        "email": "hc.neves04@gmail.com",
+        "date": "2026-10-15T18:54:05Z"
+      },
+      "committer": {
+        "name": "Henrique Carvalho",
+        "email": "hc.neves04@gmail.com",
+        "date": "2026-10-15T19:28:59Z"
+      },
+      "message": "fix(sonar): configura relatorios de testes, coleta de metricas e corrige dependencias vulneraveis",
+      "tree": {
+        "sha": "0cba32a685128b9905470902300bf19dd90939aa",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/trees/0cba32a685128b9905470902300bf19dd90939aa"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/commits/5687d73ee5d16860d36ed512b75f51e81c92684c",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/5687d73ee5d16860d36ed512b75f51e81c92684c",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/5687d73ee5d16860d36ed512b75f51e81c92684c",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/5687d73ee5d16860d36ed512b75f51e81c92684c/comments",
+    "author": {
+      "login": "henriquecarv3",
+      "id": 134213039,
+      "node_id": "U_kgDOB__trw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134213039?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/henriquecarv3",
+      "html_url": "https://github.com/henriquecarv3",
+      "followers_url": "https://api.github.com/users/henriquecarv3/followers",
+      "following_url": "https://api.github.com/users/henriquecarv3/following{/other_user}",
+      "gists_url": "https://api.github.com/users/henriquecarv3/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/henriquecarv3/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/henriquecarv3/subscriptions",
+      "organizations_url": "https://api.github.com/users/henriquecarv3/orgs",
+      "repos_url": "https://api.github.com/users/henriquecarv3/repos",
+      "events_url": "https://api.github.com/users/henriquecarv3/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/henriquecarv3/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "henriquecarv3",
+      "id": 134213039,
+      "node_id": "U_kgDOB__trw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134213039?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/henriquecarv3",
+      "html_url": "https://github.com/henriquecarv3",
+      "followers_url": "https://api.github.com/users/henriquecarv3/followers",
+      "following_url": "https://api.github.com/users/henriquecarv3/following{/other_user}",
+      "gists_url": "https://api.github.com/users/henriquecarv3/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/henriquecarv3/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/henriquecarv3/subscriptions",
+      "organizations_url": "https://api.github.com/users/henriquecarv3/orgs",
+      "repos_url": "https://api.github.com/users/henriquecarv3/repos",
+      "events_url": "https://api.github.com/users/henriquecarv3/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/henriquecarv3/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "d46201826bf044480f4dee0af43ad3378c101308",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/d46201826bf044480f4dee0af43ad3378c101308",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/d46201826bf044480f4dee0af43ad3378c101308"
+      }
+    ]
+  }
+]

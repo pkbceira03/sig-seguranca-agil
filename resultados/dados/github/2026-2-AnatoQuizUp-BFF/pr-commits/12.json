@@ -1,0 +1,84 @@
+[
+  {
+    "sha": "15f4a302603e92de5f4ada20fe14579b2979e9df",
+    "node_id": "C_kwDOUnP0bdoAKDE1ZjRhMzAyNjAzZTkyZGU1ZjRhZGEyMGZlMTQ1NzliMjk3OWU5ZGY",
+    "commit": {
+      "author": {
+        "name": "Brenno-Silva01",
+        "email": "brenno877@gmail.com",
+        "date": "2026-10-23T18:23:58Z"
+      },
+      "committer": {
+        "name": "Brenno-Silva01",
+        "email": "brenno877@gmail.com",
+        "date": "2026-10-23T18:23:58Z"
+      },
+      "message": "fix(deps): atualiza follow-redirects para corrigir vulnerabilidades",
+      "tree": {
+        "sha": "cb53cecf8bb5938db4f17578c1ffe30487d928bd",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/git/trees/cb53cecf8bb5938db4f17578c1ffe30487d928bd"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/git/commits/15f4a302603e92de5f4ada20fe14579b2979e9df",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commits/15f4a302603e92de5f4ada20fe14579b2979e9df",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commit/15f4a302603e92de5f4ada20fe14579b2979e9df",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commits/15f4a302603e92de5f4ada20fe14579b2979e9df/comments",
+    "author": {
+      "login": "Brenno-Silva01",
+      "id": 117456300,
+      "node_id": "U_kgDOBwA9rA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117456300?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Brenno-Silva01",
+      "html_url": "https://github.com/Brenno-Silva01",
+      "followers_url": "https://api.github.com/users/Brenno-Silva01/followers",
+      "following_url": "https://api.github.com/users/Brenno-Silva01/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Brenno-Silva01/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Brenno-Silva01/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Brenno-Silva01/subscriptions",
+      "organizations_url": "https://api.github.com/users/Brenno-Silva01/orgs",
+      "repos_url": "https://api.github.com/users/Brenno-Silva01/repos",
+      "events_url": "https://api.github.com/users/Brenno-Silva01/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Brenno-Silva01/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Brenno-Silva01",
+      "id": 117456300,
+      "node_id": "U_kgDOBwA9rA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117456300?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Brenno-Silva01",
+      "html_url": "https://github.com/Brenno-Silva01",
+      "followers_url": "https://api.github.com/users/Brenno-Silva01/followers",
+      "following_url": "https://api.github.com/users/Brenno-Silva01/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Brenno-Silva01/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Brenno-Silva01/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Brenno-Silva01/subscriptions",
+      "organizations_url": "https://api.github.com/users/Brenno-Silva01/orgs",
+      "repos_url": "https://api.github.com/users/Brenno-Silva01/repos",
+      "events_url": "https://api.github.com/users/Brenno-Silva01/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Brenno-Silva01/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "a105fae263cb66a6b2b79e513f6256561094851d",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commits/a105fae263cb66a6b2b79e513f6256561094851d",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commit/a105fae263cb66a6b2b79e513f6256561094851d"
+      }
+    ]
+  }
+]

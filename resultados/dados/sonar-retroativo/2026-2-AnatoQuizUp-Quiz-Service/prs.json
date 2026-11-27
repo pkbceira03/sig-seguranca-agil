@@ -1,0 +1,58 @@
+{
+  "pullRequests": [
+    {
+      "key": "6",
+      "branch": "pr-6",
+      "title": null,
+      "analysisDate": "2026-11-10T17:29:54+0000",
+      "status": {
+        "qualityGateStatus": "OK"
+      }
+    },
+    {
+      "key": "5",
+      "branch": "pr-5",
+      "title": null,
+      "analysisDate": "2026-11-10T17:27:18+0000",
+      "status": {
+        "qualityGateStatus": "OK"
+      }
+    },
+    {
+      "key": "4",
+      "branch": "pr-4",
+      "title": null,
+      "analysisDate": "2026-11-10T17:24:38+0000",
+      "status": {
+        "qualityGateStatus": "OK"
+      }
+    },
+    {
+      "key": "3",
+      "branch": "pr-3",
+      "title": null,
+      "analysisDate": "2026-11-10T17:22:09+0000",
+      "status": {
+        "qualityGateStatus": "ERROR"
+      }
+    },
+    {
+      "key": "2",
+      "branch": "pr-2",
+      "title": null,
+      "analysisDate": "2026-11-10T17:19:30+0000",
+      "status": {
+        "qualityGateStatus": "OK"
+      }
+    },
+    {
+      "key": "1",
+      "branch": "pr-1",
+      "title": null,
+      "analysisDate": "2026-11-10T17:17:13+0000",
+      "status": {
+        "qualityGateStatus": "OK"
+      }
+    }
+  ]
+}

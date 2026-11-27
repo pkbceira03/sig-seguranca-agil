@@ -1,0 +1,84 @@
+[
+  {
+    "sha": "65e3369ee95d3bfb98662f0a1c87828e953a4992",
+    "node_id": "C_kwDOUnPV-NoAKDY1ZTMzNjllZTk1ZDNiZmI5ODY2MmYwYTFjODc4MjhlOTUzYTQ5OTI",
+    "commit": {
+      "author": {
+        "name": "CaioHabibe",
+        "email": "caiofhc02@gmail.com",
+        "date": "2026-09-26T21:38:45Z"
+      },
+      "committer": {
+        "name": "CaioHabibe",
+        "email": "caiofhc02@gmail.com",
+        "date": "2026-09-27T11:15:05Z"
+      },
+      "message": "feat(loja): permite ativar potencializador\n\nCo-authored-by: Rafael Matuda <Rafael.matuda10@gmail.com>\nCo-authored-by: H. C. Neves <hc.neves04@gmail.com>",
+      "tree": {
+        "sha": "fda3359fc233e4d42fbbd2f65dda38bce13bbb01",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/fda3359fc233e4d42fbbd2f65dda38bce13bbb01"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/65e3369ee95d3bfb98662f0a1c87828e953a4992",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/65e3369ee95d3bfb98662f0a1c87828e953a4992",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/65e3369ee95d3bfb98662f0a1c87828e953a4992",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/65e3369ee95d3bfb98662f0a1c87828e953a4992/comments",
+    "author": {
+      "login": "CaioHabibe",
+      "id": 117680471,
+      "node_id": "U_kgDOBwOpVw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117680471?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CaioHabibe",
+      "html_url": "https://github.com/CaioHabibe",
+      "followers_url": "https://api.github.com/users/CaioHabibe/followers",
+      "following_url": "https://api.github.com/users/CaioHabibe/following{/other_user}",
+      "gists_url": "https://api.github.com/users/CaioHabibe/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/CaioHabibe/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/CaioHabibe/subscriptions",
+      "organizations_url": "https://api.github.com/users/CaioHabibe/orgs",
+      "repos_url": "https://api.github.com/users/CaioHabibe/repos",
+      "events_url": "https://api.github.com/users/CaioHabibe/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/CaioHabibe/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "CaioHabibe",
+      "id": 117680471,
+      "node_id": "U_kgDOBwOpVw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117680471?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CaioHabibe",
+      "html_url": "https://github.com/CaioHabibe",
+      "followers_url": "https://api.github.com/users/CaioHabibe/followers",
+      "following_url": "https://api.github.com/users/CaioHabibe/following{/other_user}",
+      "gists_url": "https://api.github.com/users/CaioHabibe/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/CaioHabibe/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/CaioHabibe/subscriptions",
+      "organizations_url": "https://api.github.com/users/CaioHabibe/orgs",
+      "repos_url": "https://api.github.com/users/CaioHabibe/repos",
+      "events_url": "https://api.github.com/users/CaioHabibe/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/CaioHabibe/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "e2f107a97c46ec66ba5786ed7934698728036264",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/e2f107a97c46ec66ba5786ed7934698728036264",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/e2f107a97c46ec66ba5786ed7934698728036264"
+      }
+    ]
+  }
+]

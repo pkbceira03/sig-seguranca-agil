@@ -1,0 +1,716 @@
+{
+  "jobs": [
+    {
+      "id": 108492194373,
+      "run_id": 36273665579,
+      "workflow_name": "TCC - Security Gate",
+      "head_branch": "feature/38-utilizar-potencializador",
+      "run_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/actions/runs/36273665579",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOUnPV-M8AAAAZQqOCRQ",
+      "head_sha": "0f8f5c708963e6e8e46bac21e40aa5eb9741c5f9",
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/actions/jobs/108492194373",
+      "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/actions/runs/36273665579/job/108492194373",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-09-26T21:39:10Z",
+      "started_at": "2026-09-26T21:39:13Z",
+      "completed_at": "2026-09-26T21:40:37Z",
+      "name": "SAST - CodeQL",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-09-26T21:39:15Z",
+          "completed_at": "2026-09-26T21:39:16Z"
+        },
+        {
+          "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-09-26T21:39:16Z",
+          "completed_at": "2026-09-26T21:39:17Z"
+        },
+        {
+          "name": "Inicializar CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-09-26T21:39:17Z",
+          "completed_at": "2026-09-26T21:39:35Z"
+        },
+        {
+          "name": "Analisar com CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-09-26T21:39:35Z",
+          "completed_at": "2026-09-26T21:40:32Z"
+        },
+        {
+          "name": "Bloquear achados High/Critical",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-09-26T21:40:32Z",
+          "completed_at": "2026-09-26T21:40:32Z"
+        },
+        {
+          "name": "Post Analisar com CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-09-26T21:40:32Z",
+          "completed_at": "2026-09-26T21:40:33Z"
+        },
+        {
+          "name": "Post Inicializar CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-09-26T21:40:33Z",
+          "completed_at": "2026-09-26T21:40:33Z"
+        },
+        {
+          "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-09-26T21:40:33Z",
+          "completed_at": "2026-09-26T21:40:34Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-09-26T21:40:34Z",
+          "completed_at": "2026-09-26T21:40:34Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/check-runs/108492194373",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000018847,
+      "runner_name": "GitHub Actions 1000018847",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 108492194464,
+      "run_id": 36273665579,
+      "workflow_name": "TCC - Security Gate",
+      "head_branch": "feature/38-utilizar-potencializador",
+      "run_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/actions/runs/36273665579",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOUnPV-M8AAAAZQqOCoA",
+      "head_sha": "0f8f5c708963e6e8e46bac21e40aa5eb9741c5f9",
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/actions/jobs/108492194464",
+      "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/actions/runs/36273665579/job/108492194464",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-09-26T21:39:10Z",
+      "started_at": "2026-09-26T21:39:12Z",
+      "completed_at": "2026-09-26T21:40:29Z",
+      "name": "SAST - SonarCloud",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-09-26T21:39:12Z",
+          "completed_at": "2026-09-26T21:39:13Z"
+        },
+        {
+          "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-09-26T21:39:13Z",
+          "completed_at": "2026-09-26T21:39:14Z"
+        },
+        {
+          "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-09-26T21:39:14Z",
+          "completed_at": "2026-09-26T21:39:18Z"
+        },
+        {
+          "name": "Run npm ci",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-09-26T21:39:18Z",
+          "completed_at": "2026-09-26T21:39:28Z"
+        },
+        {
+          "name": "Run npm run build || true",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-09-26T21:39:28Z",
+          "completed_at": "2026-09-26T21:39:36Z"
+        },
+        {
+          "name": "Run npm test -- --coverage --watchAll=false --passWithNoTests || true",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-09-26T21:39:36Z",
+          "completed_at": "2026-09-26T21:40:11Z"
+        },
+        {
+          "name": "SonarCloud Scan",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 7,
+          "started_at": "2026-09-26T21:40:11Z",
+          "completed_at": "2026-09-26T21:40:28Z"
+        },
+        {
+          "name": "Aguardar SonarCloud Quality Gate",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-09-26T21:40:28Z",
+          "completed_at": "2026-09-26T21:40:28Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-09-26T21:40:28Z",
+          "completed_at": "2026-09-26T21:40:28Z"
+        },
+        {
+          "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-09-26T21:40:28Z",
+          "completed_at": "2026-09-26T21:40:28Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-09-26T21:40:28Z",
+          "completed_at": "2026-09-26T21:40:28Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/check-runs/108492194464",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000018846,
+      "runner_name": "GitHub Actions 1000018846",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 108492194502,
+      "run_id": 36273665579,
+      "workflow_name": "TCC - Security Gate",
+      "head_branch": "feature/38-utilizar-potencializador",
+      "run_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/actions/runs/36273665579",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOUnPV-M8AAAAZQqOCxg",
+      "head_sha": "0f8f5c708963e6e8e46bac21e40aa5eb9741c5f9",
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/actions/jobs/108492194502",
+      "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/actions/runs/36273665579/job/108492194502",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-09-26T21:39:10Z",
+      "started_at": "2026-09-26T21:39:12Z",
+      "completed_at": "2026-09-26T21:39:24Z",
+      "name": "Secrets - Gitleaks",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-09-26T21:39:12Z",
+          "completed_at": "2026-09-26T21:39:13Z"
+        },
+        {
+          "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-09-26T21:39:13Z",
+          "completed_at": "2026-09-26T21:39:14Z"
+        },
+        {
+          "name": "Instalar Gitleaks",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-09-26T21:39:14Z",
+          "completed_at": "2026-09-26T21:39:15Z"
+        },
+        {
+          "name": "Gitleaks - commits do PR",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-09-26T21:39:15Z",
+          "completed_at": "2026-09-26T21:39:15Z"
+        },
+        {
+          "name": "Upload SARIF do Gitleaks",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-09-26T21:39:15Z",
+          "completed_at": "2026-09-26T21:39:22Z"
+        },
+        {
+          "name": "Post Upload SARIF do Gitleaks",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-09-26T21:39:22Z",
+          "completed_at": "2026-09-26T21:39:23Z"
+        },
+        {
+          "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-09-26T21:39:23Z",
+          "completed_at": "2026-09-26T21:39:23Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-09-26T21:39:23Z",
+          "completed_at": "2026-09-26T21:39:23Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/check-runs/108492194502",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000018848,
+      "runner_name": "GitHub Actions 1000018848",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 108492194509,
+      "run_id": 36273665579,
+      "workflow_name": "TCC - Security Gate",
+      "head_branch": "feature/38-utilizar-potencializador",
+      "run_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/actions/runs/36273665579",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOUnPV-M8AAAAZQqOCzQ",
+      "head_sha": "0f8f5c708963e6e8e46bac21e40aa5eb9741c5f9",
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/actions/jobs/108492194509",
+      "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/actions/runs/36273665579/job/108492194509",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-09-26T21:39:10Z",
+      "started_at": "2026-09-26T21:39:12Z",
+      "completed_at": "2026-09-26T21:39:55Z",
+      "name": "SCA - npm audit + Trivy",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-09-26T21:39:13Z",
+          "completed_at": "2026-09-26T21:39:16Z"
+        },
+        {
+          "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-09-26T21:39:16Z",
+          "completed_at": "2026-09-26T21:39:17Z"
+        },
+        {
+          "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-09-26T21:39:17Z",
+          "completed_at": "2026-09-26T21:39:26Z"
+        },
+        {
+          "name": "Run npm ci",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-09-26T21:39:26Z",
+          "completed_at": "2026-09-26T21:39:33Z"
+        },
+        {
+          "name": "npm audit (high+)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-09-26T21:39:33Z",
+          "completed_at": "2026-09-26T21:39:34Z"
+        },
+        {
+          "name": "npm audit JSON",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-09-26T21:39:34Z",
+          "completed_at": "2026-09-26T21:39:35Z"
+        },
+        {
+          "name": "Trivy filesystem scan",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-09-26T21:39:35Z",
+          "completed_at": "2026-09-26T21:39:44Z"
+        },
+        {
+          "name": "Upload SARIF do Trivy",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-09-26T21:39:44Z",
+          "completed_at": "2026-09-26T21:39:51Z"
+        },
+        {
+          "name": "Upload npm audit JSON",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-09-26T21:39:51Z",
+          "completed_at": "2026-09-26T21:39:52Z"
+        },
+        {
+          "name": "Avaliar resultado do SCA",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 10,
+          "started_at": "2026-09-26T21:39:52Z",
+          "completed_at": "2026-09-26T21:39:52Z"
+        },
+        {
+          "name": "Post Upload SARIF do Trivy",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-09-26T21:39:52Z",
+          "completed_at": "2026-09-26T21:39:52Z"
+        },
+        {
+          "name": "Post Trivy filesystem scan",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-09-26T21:39:52Z",
+          "completed_at": "2026-09-26T21:39:52Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 19,
+          "started_at": "2026-09-26T21:39:52Z",
+          "completed_at": "2026-09-26T21:39:52Z"
+        },
+        {
+          "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-09-26T21:39:52Z",
+          "completed_at": "2026-09-26T21:39:52Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 21,
+          "started_at": "2026-09-26T21:39:52Z",
+          "completed_at": "2026-09-26T21:39:52Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/check-runs/108492194509",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000018849,
+      "runner_name": "GitHub Actions 1000018849",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 108492194526,
+      "run_id": 36273665579,
+      "workflow_name": "TCC - Security Gate",
+      "head_branch": "feature/38-utilizar-potencializador",
+      "run_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/actions/runs/36273665579",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOUnPV-M8AAAAZQqOC3g",
+      "head_sha": "0f8f5c708963e6e8e46bac21e40aa5eb9741c5f9",
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/actions/jobs/108492194526",
+      "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/actions/runs/36273665579/job/108492194526",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-09-26T21:39:10Z",
+      "started_at": "2026-09-26T21:39:12Z",
+      "completed_at": "2026-09-26T21:42:40Z",
+      "name": "DAST - OWASP ZAP",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-09-26T21:39:12Z",
+          "completed_at": "2026-09-26T21:39:13Z"
+        },
+        {
+          "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-09-26T21:39:13Z",
+          "completed_at": "2026-09-26T21:39:14Z"
+        },
+        {
+          "name": "Definir DAST_DIR",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-09-26T21:39:14Z",
+          "completed_at": "2026-09-26T21:39:14Z"
+        },
+        {
+          "name": "Clonar servicos downstream",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-09-26T21:39:14Z",
+          "completed_at": "2026-09-26T21:39:17Z"
+        },
+        {
+          "name": "Gerar segredos efemeros",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-09-26T21:39:17Z",
+          "completed_at": "2026-09-26T21:39:17Z"
+        },
+        {
+          "name": "Criar Dockerfile DAST para o Frontend",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-09-26T21:39:17Z",
+          "completed_at": "2026-09-26T21:39:17Z"
+        },
+        {
+          "name": "Criar docker-compose.dast.yml",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-09-26T21:39:17Z",
+          "completed_at": "2026-09-26T21:39:17Z"
+        },
+        {
+          "name": "Subir stack e aguardar healthchecks",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-09-26T21:39:17Z",
+          "completed_at": "2026-09-26T21:40:59Z"
+        },
+        {
+          "name": "Logs da stack em caso de falha",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-09-26T21:40:59Z",
+          "completed_at": "2026-09-26T21:40:59Z"
+        },
+        {
+          "name": "Obter ID real do admin no banco",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-09-26T21:40:59Z",
+          "completed_at": "2026-09-26T21:40:59Z"
+        },
+        {
+          "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-09-26T21:40:59Z",
+          "completed_at": "2026-09-26T21:41:00Z"
+        },
+        {
+          "name": "Gerar JWT de teste",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-09-26T21:41:00Z",
+          "completed_at": "2026-09-26T21:41:02Z"
+        },
+        {
+          "name": "Criar config do ZAP Replacer",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-09-26T21:41:02Z",
+          "completed_at": "2026-09-26T21:41:02Z"
+        },
+        {
+          "name": "ZAP Baseline Scan - Frontend (SPA)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-09-26T21:41:02Z",
+          "completed_at": "2026-09-26T21:42:03Z"
+        },
+        {
+          "name": "ZAP Baseline Scan - BFF API",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-09-26T21:42:03Z",
+          "completed_at": "2026-09-26T21:42:36Z"
+        },
+        {
+          "name": "Limpar token do disco",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-09-26T21:42:36Z",
+          "completed_at": "2026-09-26T21:42:36Z"
+        },
+        {
+          "name": "Upload dos relatorios ZAP",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-09-26T21:42:36Z",
+          "completed_at": "2026-09-26T21:42:36Z"
+        },
+        {
+          "name": "Avaliar alertas High",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-09-26T21:42:36Z",
+          "completed_at": "2026-09-26T21:42:36Z"
+        },
+        {
+          "name": "Derrubar stack",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-09-26T21:42:36Z",
+          "completed_at": "2026-09-26T21:42:37Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-09-26T21:42:37Z",
+          "completed_at": "2026-09-26T21:42:37Z"
+        },
+        {
+          "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 38,
+          "started_at": "2026-09-26T21:42:37Z",
+          "completed_at": "2026-09-26T21:42:38Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 39,
+          "started_at": "2026-09-26T21:42:38Z",
+          "completed_at": "2026-09-26T21:42:38Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/check-runs/108492194526",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000018850,
+      "runner_name": "GitHub Actions 1000018850",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 108492740458,
+      "run_id": 36273665579,
+      "workflow_name": "TCC - Security Gate",
+      "head_branch": "feature/38-utilizar-potencializador",
+      "run_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/actions/runs/36273665579",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOUnPV-M8AAAAZQqvXag",
+      "head_sha": "0f8f5c708963e6e8e46bac21e40aa5eb9741c5f9",
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/actions/jobs/108492740458",
+      "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/actions/runs/36273665579/job/108492740458",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-09-26T21:42:40Z",
+      "started_at": "2026-09-26T21:42:42Z",
+      "completed_at": "2026-09-26T21:42:44Z",
+      "name": "Security Gate",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-09-26T21:42:42Z",
+          "completed_at": "2026-09-26T21:42:43Z"
+        },
+        {
+          "name": "Avaliar resultado dos jobs",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 2,
+          "started_at": "2026-09-26T21:42:43Z",
+          "completed_at": "2026-09-26T21:42:43Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-09-26T21:42:43Z",
+          "completed_at": "2026-09-26T21:42:43Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/check-runs/108492740458",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000018853,
+      "runner_name": "GitHub Actions 1000018853",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+[
+  {
+    "sha": "365a69550b28c9f4831d58badd4f78c0b2e7508d",
+    "node_id": "C_kwDOUnP_bdoAKDM2NWE2OTU1MGIyOGM5ZjQ4MzFkNThiYWRkNGY3OGMwYjJlNzUwOGQ",
+    "commit": {
+      "author": {
+        "name": "Brenno-Silva01",
+        "email": "brenno877@gmail.com",
+        "date": "2026-10-23T15:52:36Z"
+      },
+      "committer": {
+        "name": "Brenno-Silva01",
+        "email": "brenno877@gmail.com",
+        "date": "2026-10-23T15:52:36Z"
+      },
+      "message": "ci: atualiza actions para runtime Node 24",
+      "tree": {
+        "sha": "5907199086d99efe1cc56aee9e2bccd30a2c9984",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/trees/5907199086d99efe1cc56aee9e2bccd30a2c9984"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/commits/365a69550b28c9f4831d58badd4f78c0b2e7508d",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/365a69550b28c9f4831d58badd4f78c0b2e7508d",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/365a69550b28c9f4831d58badd4f78c0b2e7508d",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/365a69550b28c9f4831d58badd4f78c0b2e7508d/comments",
+    "author": {
+      "login": "Brenno-Silva01",
+      "id": 117456300,
+      "node_id": "U_kgDOBwA9rA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117456300?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Brenno-Silva01",
+      "html_url": "https://github.com/Brenno-Silva01",
+      "followers_url": "https://api.github.com/users/Brenno-Silva01/followers",
+      "following_url": "https://api.github.com/users/Brenno-Silva01/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Brenno-Silva01/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Brenno-Silva01/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Brenno-Silva01/subscriptions",
+      "organizations_url": "https://api.github.com/users/Brenno-Silva01/orgs",
+      "repos_url": "https://api.github.com/users/Brenno-Silva01/repos",
+      "events_url": "https://api.github.com/users/Brenno-Silva01/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Brenno-Silva01/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Brenno-Silva01",
+      "id": 117456300,
+      "node_id": "U_kgDOBwA9rA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117456300?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Brenno-Silva01",
+      "html_url": "https://github.com/Brenno-Silva01",
+      "followers_url": "https://api.github.com/users/Brenno-Silva01/followers",
+      "following_url": "https://api.github.com/users/Brenno-Silva01/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Brenno-Silva01/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Brenno-Silva01/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Brenno-Silva01/subscriptions",
+      "organizations_url": "https://api.github.com/users/Brenno-Silva01/orgs",
+      "repos_url": "https://api.github.com/users/Brenno-Silva01/repos",
+      "events_url": "https://api.github.com/users/Brenno-Silva01/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Brenno-Silva01/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "a06b9bad56e7b90fd6c429da62c38402549e2d87",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/a06b9bad56e7b90fd6c429da62c38402549e2d87",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/a06b9bad56e7b90fd6c429da62c38402549e2d87"
+      }
+    ]
+  },
+  {
+    "sha": "f9676752396692da9c807e7747ef100045f184c7",
+    "node_id": "C_kwDOUnP_bdoAKGY5Njc2NzUyMzk2NjkyZGE5YzgwN2U3NzQ3ZWYxMDAwNDVmMTg0Yzc",
+    "commit": {
+      "author": {
+        "name": "Brenno-Silva01",
+        "email": "brenno877@gmail.com",
+        "date": "2026-10-23T15:52:37Z"
+      },
+      "committer": {
+        "name": "Brenno-Silva01",
+        "email": "brenno877@gmail.com",
+        "date": "2026-10-23T15:52:37Z"
+      },
+      "message": "ci: atualiza versoes das actions do security gate",
+      "tree": {
+        "sha": "36223d2aeec7eee350d6511006722c3461d61b50",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/trees/36223d2aeec7eee350d6511006722c3461d61b50"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/commits/f9676752396692da9c807e7747ef100045f184c7",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/f9676752396692da9c807e7747ef100045f184c7",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/f9676752396692da9c807e7747ef100045f184c7",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/f9676752396692da9c807e7747ef100045f184c7/comments",
+    "author": {
+      "login": "Brenno-Silva01",
+      "id": 117456300,
+      "node_id": "U_kgDOBwA9rA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117456300?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Brenno-Silva01",
+      "html_url": "https://github.com/Brenno-Silva01",
+      "followers_url": "https://api.github.com/users/Brenno-Silva01/followers",
+      "following_url": "https://api.github.com/users/Brenno-Silva01/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Brenno-Silva01/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Brenno-Silva01/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Brenno-Silva01/subscriptions",
+      "organizations_url": "https://api.github.com/users/Brenno-Silva01/orgs",
+      "repos_url": "https://api.github.com/users/Brenno-Silva01/repos",
+      "events_url": "https://api.github.com/users/Brenno-Silva01/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Brenno-Silva01/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Brenno-Silva01",
+      "id": 117456300,
+      "node_id": "U_kgDOBwA9rA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117456300?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Brenno-Silva01",
+      "html_url": "https://github.com/Brenno-Silva01",
+      "followers_url": "https://api.github.com/users/Brenno-Silva01/followers",
+      "following_url": "https://api.github.com/users/Brenno-Silva01/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Brenno-Silva01/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Brenno-Silva01/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Brenno-Silva01/subscriptions",
+      "organizations_url": "https://api.github.com/users/Brenno-Silva01/orgs",
+      "repos_url": "https://api.github.com/users/Brenno-Silva01/repos",
+      "events_url": "https://api.github.com/users/Brenno-Silva01/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Brenno-Silva01/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "365a69550b28c9f4831d58badd4f78c0b2e7508d",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/365a69550b28c9f4831d58badd4f78c0b2e7508d",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/365a69550b28c9f4831d58badd4f78c0b2e7508d"
+      }
+    ]
+  }
+]

@@ -1,0 +1,166 @@
+[
+  {
+    "sha": "81287a31c8128a021205a0de57785c3b05aab8a9",
+    "node_id": "C_kwDOUnPV-NoAKDgxMjg3YTMxYzgxMjhhMDIxMjA1YTBkZTU3Nzg1YzNiMDVhYWI4YTk",
+    "commit": {
+      "author": {
+        "name": "Rafael Melo Matuda",
+        "email": "rafael.matuda10@gmail.com",
+        "date": "2026-09-28T14:54:49Z"
+      },
+      "committer": {
+        "name": "Rafael Melo Matuda",
+        "email": "rafael.matuda10@gmail.com",
+        "date": "2026-09-28T14:54:49Z"
+      },
+      "message": "fix(ci): atualiza chave do SonarCloud e repositório de Doc para 2026-2",
+      "tree": {
+        "sha": "d724062abb476d2eddbe2b716822e7336e229609",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/d724062abb476d2eddbe2b716822e7336e229609"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/81287a31c8128a021205a0de57785c3b05aab8a9",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/81287a31c8128a021205a0de57785c3b05aab8a9",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/81287a31c8128a021205a0de57785c3b05aab8a9",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/81287a31c8128a021205a0de57785c3b05aab8a9/comments",
+    "author": {
+      "login": "rmatuda",
+      "id": 134009750,
+      "node_id": "U_kgDOB_zTlg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134009750?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rmatuda",
+      "html_url": "https://github.com/rmatuda",
+      "followers_url": "https://api.github.com/users/rmatuda/followers",
+      "following_url": "https://api.github.com/users/rmatuda/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rmatuda/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rmatuda/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rmatuda/subscriptions",
+      "organizations_url": "https://api.github.com/users/rmatuda/orgs",
+      "repos_url": "https://api.github.com/users/rmatuda/repos",
+      "events_url": "https://api.github.com/users/rmatuda/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rmatuda/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "rmatuda",
+      "id": 134009750,
+      "node_id": "U_kgDOB_zTlg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134009750?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rmatuda",
+      "html_url": "https://github.com/rmatuda",
+      "followers_url": "https://api.github.com/users/rmatuda/followers",
+      "following_url": "https://api.github.com/users/rmatuda/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rmatuda/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rmatuda/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rmatuda/subscriptions",
+      "organizations_url": "https://api.github.com/users/rmatuda/orgs",
+      "repos_url": "https://api.github.com/users/rmatuda/repos",
+      "events_url": "https://api.github.com/users/rmatuda/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rmatuda/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "fc9a800eb1f38f3f9d5cfa7ed9731e37d08e0213",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/fc9a800eb1f38f3f9d5cfa7ed9731e37d08e0213",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/fc9a800eb1f38f3f9d5cfa7ed9731e37d08e0213"
+      }
+    ]
+  },
+  {
+    "sha": "678b89d1f7479f6959ab02e2f53100925dff19dc",
+    "node_id": "C_kwDOUnPV-NoAKDY3OGI4OWQxZjc0NzlmNjk1OWFiMDJlMmY1MzEwMDkyNWRmZjE5ZGM",
+    "commit": {
+      "author": {
+        "name": "Rafael Melo Matuda",
+        "email": "rafael.matuda10@gmail.com",
+        "date": "2026-09-28T15:54:24Z"
+      },
+      "committer": {
+        "name": "Rafael Melo Matuda",
+        "email": "rafael.matuda10@gmail.com",
+        "date": "2026-09-28T15:54:24Z"
+      },
+      "message": "chore(security): ignora falso positivo do gitleaks na chave do SonarCloud",
+      "tree": {
+        "sha": "6124dd1879c46c1483d658fd714b50f45855013e",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/6124dd1879c46c1483d658fd714b50f45855013e"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/678b89d1f7479f6959ab02e2f53100925dff19dc",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/678b89d1f7479f6959ab02e2f53100925dff19dc",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/678b89d1f7479f6959ab02e2f53100925dff19dc",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/678b89d1f7479f6959ab02e2f53100925dff19dc/comments",
+    "author": {
+      "login": "rmatuda",
+      "id": 134009750,
+      "node_id": "U_kgDOB_zTlg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134009750?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rmatuda",
+      "html_url": "https://github.com/rmatuda",
+      "followers_url": "https://api.github.com/users/rmatuda/followers",
+      "following_url": "https://api.github.com/users/rmatuda/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rmatuda/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rmatuda/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rmatuda/subscriptions",
+      "organizations_url": "https://api.github.com/users/rmatuda/orgs",
+      "repos_url": "https://api.github.com/users/rmatuda/repos",
+      "events_url": "https://api.github.com/users/rmatuda/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rmatuda/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "rmatuda",
+      "id": 134009750,
+      "node_id": "U_kgDOB_zTlg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134009750?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rmatuda",
+      "html_url": "https://github.com/rmatuda",
+      "followers_url": "https://api.github.com/users/rmatuda/followers",
+      "following_url": "https://api.github.com/users/rmatuda/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rmatuda/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rmatuda/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rmatuda/subscriptions",
+      "organizations_url": "https://api.github.com/users/rmatuda/orgs",
+      "repos_url": "https://api.github.com/users/rmatuda/repos",
+      "events_url": "https://api.github.com/users/rmatuda/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rmatuda/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "81287a31c8128a021205a0de57785c3b05aab8a9",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/81287a31c8128a021205a0de57785c3b05aab8a9",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/81287a31c8128a021205a0de57785c3b05aab8a9"
+      }
+    ]
+  }
+]

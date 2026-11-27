@@ -1,0 +1,168 @@
+[
+  {
+    "sha": "a433aef083e28222ce05eb2bd21eb075f6d93e59",
+    "node_id": "C_kwDOUnPV-NoAKGE0MzNhZWYwODNlMjgyMjJjZTA1ZWIyYmQyMWViMDc1ZjZkOTNlNTk",
+    "commit": {
+      "author": {
+        "name": "arthurfonsecaa",
+        "email": "arthurfonseca.vale@gmail.com",
+        "date": "2026-10-08T04:50:19Z"
+      },
+      "committer": {
+        "name": "arthurfonsecaa",
+        "email": "arthurfonseca.vale@gmail.com",
+        "date": "2026-10-08T04:50:26Z"
+      },
+      "message": "feat(avatar): adiciona aba de calcados na personalizacao do avatar (#33)\n\nRenomeia a aba \"Roupas\" (desabilitada) para \"Calcados\", habilitada com 3\nitens liberados: sapato de plantao, tenis cano alto e tenis esportivo.\nLuvas tambem entram, mas num slot proprio dentro da aba Acessorios\n(independente do acessorio de cabeca), para poder ser combinada com\ncoroa/oculos/chapeu ao mesmo tempo: luva de boxe, cirurgica e de la.\n\nCada par (calcado/luva) e ancorado pela posicao real da bota/mao\noriginal na arte base do avatar (sola e punho, respectivamente), com\najuste fino de escala, deslocamento e, nas luvas, rotacao leve pelo\npulso para um encaixe mais natural com o braco/perna.",
+      "tree": {
+        "sha": "17c2a9c503850f01bc8ac2a39336a18e8cb45a11",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/17c2a9c503850f01bc8ac2a39336a18e8cb45a11"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/a433aef083e28222ce05eb2bd21eb075f6d93e59",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/a433aef083e28222ce05eb2bd21eb075f6d93e59",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/a433aef083e28222ce05eb2bd21eb075f6d93e59",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/a433aef083e28222ce05eb2bd21eb075f6d93e59/comments",
+    "author": {
+      "login": "arthurfonsecaa",
+      "id": 169956243,
+      "node_id": "U_kgDOCiFTkw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/169956243?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/arthurfonsecaa",
+      "html_url": "https://github.com/arthurfonsecaa",
+      "followers_url": "https://api.github.com/users/arthurfonsecaa/followers",
+      "following_url": "https://api.github.com/users/arthurfonsecaa/following{/other_user}",
+      "gists_url": "https://api.github.com/users/arthurfonsecaa/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/arthurfonsecaa/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/arthurfonsecaa/subscriptions",
+      "organizations_url": "https://api.github.com/users/arthurfonsecaa/orgs",
+      "repos_url": "https://api.github.com/users/arthurfonsecaa/repos",
+      "events_url": "https://api.github.com/users/arthurfonsecaa/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/arthurfonsecaa/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "arthurfonsecaa",
+      "id": 169956243,
+      "node_id": "U_kgDOCiFTkw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/169956243?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/arthurfonsecaa",
+      "html_url": "https://github.com/arthurfonsecaa",
+      "followers_url": "https://api.github.com/users/arthurfonsecaa/followers",
+      "following_url": "https://api.github.com/users/arthurfonsecaa/following{/other_user}",
+      "gists_url": "https://api.github.com/users/arthurfonsecaa/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/arthurfonsecaa/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/arthurfonsecaa/subscriptions",
+      "organizations_url": "https://api.github.com/users/arthurfonsecaa/orgs",
+      "repos_url": "https://api.github.com/users/arthurfonsecaa/repos",
+      "events_url": "https://api.github.com/users/arthurfonsecaa/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/arthurfonsecaa/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "a43536112cda9e569edbc29ea3646cc78534e86a",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/a43536112cda9e569edbc29ea3646cc78534e86a",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/a43536112cda9e569edbc29ea3646cc78534e86a"
+      }
+    ]
+  },
+  {
+    "sha": "63efb5d554bf1393b20b443be21fb4a4e8750a06",
+    "node_id": "C_kwDOUnPV-NoAKDYzZWZiNWQ1NTRiZjEzOTNiMjBiNDQzYmUyMWZiNGE0ZTg3NTBhMDY",
+    "commit": {
+      "author": {
+        "name": "Leticia Torres Soares Martins",
+        "email": "leticia@Leticias-MacBook-Pro.local",
+        "date": "2026-10-19T14:24:39Z"
+      },
+      "committer": {
+        "name": "Leticia Torres Soares Martins",
+        "email": "leticia@Leticias-MacBook-Pro.local",
+        "date": "2026-10-19T14:24:39Z"
+      },
+      "message": "fix(security): atualiza axios e source-map-js vulneraveis",
+      "tree": {
+        "sha": "0340c29ad2e1fe5115f506a294ac5c4e2a63ad7b",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/0340c29ad2e1fe5115f506a294ac5c4e2a63ad7b"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/63efb5d554bf1393b20b443be21fb4a4e8750a06",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/63efb5d554bf1393b20b443be21fb4a4e8750a06",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/63efb5d554bf1393b20b443be21fb4a4e8750a06",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/63efb5d554bf1393b20b443be21fb4a4e8750a06/comments",
+    "author": null,
+    "committer": null,
+    "parents": [
+      {
+        "sha": "a433aef083e28222ce05eb2bd21eb075f6d93e59",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/a433aef083e28222ce05eb2bd21eb075f6d93e59",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/a433aef083e28222ce05eb2bd21eb075f6d93e59"
+      }
+    ]
+  },
+  {
+    "sha": "be586badd6c20e719e0b31464a7e75919adf4e22",
+    "node_id": "C_kwDOUnPV-NoAKGJlNTg2YmFkZDZjMjBlNzE5ZTBiMzE0NjRhN2U3NTkxOWFkZjRlMjI",
+    "commit": {
+      "author": {
+        "name": "Leticia Torres Soares Martins",
+        "email": "leticia@Leticias-MacBook-Pro.local",
+        "date": "2026-10-19T14:28:26Z"
+      },
+      "committer": {
+        "name": "Leticia Torres Soares Martins",
+        "email": "leticia@Leticias-MacBook-Pro.local",
+        "date": "2026-10-19T14:28:26Z"
+      },
+      "message": "fix(ci): usa inicializacao do Quiz Service no DAST",
+      "tree": {
+        "sha": "85f3611c0fe9106cf94fbab6dd0915d82cc9d5e0",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/85f3611c0fe9106cf94fbab6dd0915d82cc9d5e0"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/be586badd6c20e719e0b31464a7e75919adf4e22",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/be586badd6c20e719e0b31464a7e75919adf4e22",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/be586badd6c20e719e0b31464a7e75919adf4e22",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/be586badd6c20e719e0b31464a7e75919adf4e22/comments",
+    "author": null,
+    "committer": null,
+    "parents": [
+      {
+        "sha": "63efb5d554bf1393b20b443be21fb4a4e8750a06",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/63efb5d554bf1393b20b443be21fb4a4e8750a06",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/63efb5d554bf1393b20b443be21fb4a4e8750a06"
+      }
+    ]
+  }
+]

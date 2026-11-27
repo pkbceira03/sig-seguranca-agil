@@ -1,0 +1,581 @@
+[
+  {
+    "sha": "64c3f9156d2a6de31c0b651eed1c0bf8d76226bd",
+    "node_id": "C_kwDOUnPV-NoAKDY0YzNmOTE1NmQyYTZkZTMxYzBiNjUxZWVkMWMwYmY4ZDc2MjI2YmQ",
+    "commit": {
+      "author": {
+        "name": "joao",
+        "email": "joaoaraujosiqueira@gmail.com",
+        "date": "2026-10-21T16:19:57Z"
+      },
+      "committer": {
+        "name": "joao",
+        "email": "joaoaraujosiqueira@gmail.com",
+        "date": "2026-10-21T16:19:57Z"
+      },
+      "message": "feat(progressao): add elo progression components and podium badge\n\nCo-authored-by: Caio Habibe  <caiofhc02@gmail.com>",
+      "tree": {
+        "sha": "48be586a260528aceac014a87c45a1380cfeda5a",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/48be586a260528aceac014a87c45a1380cfeda5a"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/64c3f9156d2a6de31c0b651eed1c0bf8d76226bd",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/64c3f9156d2a6de31c0b651eed1c0bf8d76226bd",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/64c3f9156d2a6de31c0b651eed1c0bf8d76226bd",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/64c3f9156d2a6de31c0b651eed1c0bf8d76226bd/comments",
+    "author": {
+      "login": "jlucasiqueira",
+      "id": 143570377,
+      "node_id": "U_kgDOCI61yQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143570377?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jlucasiqueira",
+      "html_url": "https://github.com/jlucasiqueira",
+      "followers_url": "https://api.github.com/users/jlucasiqueira/followers",
+      "following_url": "https://api.github.com/users/jlucasiqueira/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jlucasiqueira/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jlucasiqueira/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jlucasiqueira/subscriptions",
+      "organizations_url": "https://api.github.com/users/jlucasiqueira/orgs",
+      "repos_url": "https://api.github.com/users/jlucasiqueira/repos",
+      "events_url": "https://api.github.com/users/jlucasiqueira/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jlucasiqueira/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "jlucasiqueira",
+      "id": 143570377,
+      "node_id": "U_kgDOCI61yQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143570377?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jlucasiqueira",
+      "html_url": "https://github.com/jlucasiqueira",
+      "followers_url": "https://api.github.com/users/jlucasiqueira/followers",
+      "following_url": "https://api.github.com/users/jlucasiqueira/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jlucasiqueira/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jlucasiqueira/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jlucasiqueira/subscriptions",
+      "organizations_url": "https://api.github.com/users/jlucasiqueira/orgs",
+      "repos_url": "https://api.github.com/users/jlucasiqueira/repos",
+      "events_url": "https://api.github.com/users/jlucasiqueira/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jlucasiqueira/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "8d9b152823eeda8d4c68c4ca8ab89c9f8d74852f",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/8d9b152823eeda8d4c68c4ca8ab89c9f8d74852f",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/8d9b152823eeda8d4c68c4ca8ab89c9f8d74852f"
+      }
+    ]
+  },
+  {
+    "sha": "01b6ae2b683de6c75fb1e5e682a5abe41cb38c7f",
+    "node_id": "C_kwDOUnPV-NoAKDAxYjZhZTJiNjgzZGU2Yzc1ZmIxZTVlNjgyYTVhYmU0MWNiMzhjN2Y",
+    "commit": {
+      "author": {
+        "name": "joao",
+        "email": "joaoaraujosiqueira@gmail.com",
+        "date": "2026-10-21T16:31:32Z"
+      },
+      "committer": {
+        "name": "joao",
+        "email": "joaoaraujosiqueira@gmail.com",
+        "date": "2026-10-21T16:31:32Z"
+      },
+      "message": "feat(ranking): integrate elo views in ranking page and add unit tests).\n\nCo-authored-by: Caio Habibe  <caiofhc02@gmail.com>",
+      "tree": {
+        "sha": "70c82b4b4cd2c80ed2b94cde933456becea750f3",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/70c82b4b4cd2c80ed2b94cde933456becea750f3"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/01b6ae2b683de6c75fb1e5e682a5abe41cb38c7f",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/01b6ae2b683de6c75fb1e5e682a5abe41cb38c7f",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/01b6ae2b683de6c75fb1e5e682a5abe41cb38c7f",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/01b6ae2b683de6c75fb1e5e682a5abe41cb38c7f/comments",
+    "author": {
+      "login": "jlucasiqueira",
+      "id": 143570377,
+      "node_id": "U_kgDOCI61yQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143570377?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jlucasiqueira",
+      "html_url": "https://github.com/jlucasiqueira",
+      "followers_url": "https://api.github.com/users/jlucasiqueira/followers",
+      "following_url": "https://api.github.com/users/jlucasiqueira/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jlucasiqueira/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jlucasiqueira/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jlucasiqueira/subscriptions",
+      "organizations_url": "https://api.github.com/users/jlucasiqueira/orgs",
+      "repos_url": "https://api.github.com/users/jlucasiqueira/repos",
+      "events_url": "https://api.github.com/users/jlucasiqueira/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jlucasiqueira/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "jlucasiqueira",
+      "id": 143570377,
+      "node_id": "U_kgDOCI61yQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143570377?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jlucasiqueira",
+      "html_url": "https://github.com/jlucasiqueira",
+      "followers_url": "https://api.github.com/users/jlucasiqueira/followers",
+      "following_url": "https://api.github.com/users/jlucasiqueira/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jlucasiqueira/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jlucasiqueira/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jlucasiqueira/subscriptions",
+      "organizations_url": "https://api.github.com/users/jlucasiqueira/orgs",
+      "repos_url": "https://api.github.com/users/jlucasiqueira/repos",
+      "events_url": "https://api.github.com/users/jlucasiqueira/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jlucasiqueira/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "64c3f9156d2a6de31c0b651eed1c0bf8d76226bd",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/64c3f9156d2a6de31c0b651eed1c0bf8d76226bd",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/64c3f9156d2a6de31c0b651eed1c0bf8d76226bd"
+      }
+    ]
+  },
+  {
+    "sha": "79a45be8f81f6646a10c7239cc6bb72cfbc512fb",
+    "node_id": "C_kwDOUnPV-NoAKDc5YTQ1YmU4ZjgxZjY2NDZhMTBjNzIzOWNjNmJiNzJjZmJjNTEyZmI",
+    "commit": {
+      "author": {
+        "name": "joao",
+        "email": "joaoaraujosiqueira@gmail.com",
+        "date": "2026-10-21T18:09:37Z"
+      },
+      "committer": {
+        "name": "joao",
+        "email": "joaoaraujosiqueira@gmail.com",
+        "date": "2026-10-21T18:09:37Z"
+      },
+      "message": "fix: Update dependencies",
+      "tree": {
+        "sha": "b33a07dc086ae6a1c9c4ea5e152e27852a737565",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/b33a07dc086ae6a1c9c4ea5e152e27852a737565"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/79a45be8f81f6646a10c7239cc6bb72cfbc512fb",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/79a45be8f81f6646a10c7239cc6bb72cfbc512fb",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/79a45be8f81f6646a10c7239cc6bb72cfbc512fb",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/79a45be8f81f6646a10c7239cc6bb72cfbc512fb/comments",
+    "author": {
+      "login": "jlucasiqueira",
+      "id": 143570377,
+      "node_id": "U_kgDOCI61yQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143570377?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jlucasiqueira",
+      "html_url": "https://github.com/jlucasiqueira",
+      "followers_url": "https://api.github.com/users/jlucasiqueira/followers",
+      "following_url": "https://api.github.com/users/jlucasiqueira/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jlucasiqueira/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jlucasiqueira/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jlucasiqueira/subscriptions",
+      "organizations_url": "https://api.github.com/users/jlucasiqueira/orgs",
+      "repos_url": "https://api.github.com/users/jlucasiqueira/repos",
+      "events_url": "https://api.github.com/users/jlucasiqueira/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jlucasiqueira/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "jlucasiqueira",
+      "id": 143570377,
+      "node_id": "U_kgDOCI61yQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143570377?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jlucasiqueira",
+      "html_url": "https://github.com/jlucasiqueira",
+      "followers_url": "https://api.github.com/users/jlucasiqueira/followers",
+      "following_url": "https://api.github.com/users/jlucasiqueira/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jlucasiqueira/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jlucasiqueira/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jlucasiqueira/subscriptions",
+      "organizations_url": "https://api.github.com/users/jlucasiqueira/orgs",
+      "repos_url": "https://api.github.com/users/jlucasiqueira/repos",
+      "events_url": "https://api.github.com/users/jlucasiqueira/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jlucasiqueira/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "01b6ae2b683de6c75fb1e5e682a5abe41cb38c7f",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/01b6ae2b683de6c75fb1e5e682a5abe41cb38c7f",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/01b6ae2b683de6c75fb1e5e682a5abe41cb38c7f"
+      }
+    ]
+  },
+  {
+    "sha": "bf30b1dcc5fe110e835e5abd4cb2471eb60303d7",
+    "node_id": "C_kwDOUnPV-NoAKGJmMzBiMWRjYzVmZTExMGU4MzVlNWFiZDRjYjI0NzFlYjYwMzAzZDc",
+    "commit": {
+      "author": {
+        "name": "joao",
+        "email": "joaoaraujosiqueira@gmail.com",
+        "date": "2026-10-21T18:42:54Z"
+      },
+      "committer": {
+        "name": "joao",
+        "email": "joaoaraujosiqueira@gmail.com",
+        "date": "2026-10-21T18:42:54Z"
+      },
+      "message": "chore: resolve conflito no package-lock.json",
+      "tree": {
+        "sha": "dd36f22df4555eca890e04106e3d45a167dbc750",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/dd36f22df4555eca890e04106e3d45a167dbc750"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/bf30b1dcc5fe110e835e5abd4cb2471eb60303d7",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/bf30b1dcc5fe110e835e5abd4cb2471eb60303d7",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/bf30b1dcc5fe110e835e5abd4cb2471eb60303d7",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/bf30b1dcc5fe110e835e5abd4cb2471eb60303d7/comments",
+    "author": {
+      "login": "jlucasiqueira",
+      "id": 143570377,
+      "node_id": "U_kgDOCI61yQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143570377?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jlucasiqueira",
+      "html_url": "https://github.com/jlucasiqueira",
+      "followers_url": "https://api.github.com/users/jlucasiqueira/followers",
+      "following_url": "https://api.github.com/users/jlucasiqueira/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jlucasiqueira/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jlucasiqueira/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jlucasiqueira/subscriptions",
+      "organizations_url": "https://api.github.com/users/jlucasiqueira/orgs",
+      "repos_url": "https://api.github.com/users/jlucasiqueira/repos",
+      "events_url": "https://api.github.com/users/jlucasiqueira/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jlucasiqueira/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "jlucasiqueira",
+      "id": 143570377,
+      "node_id": "U_kgDOCI61yQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143570377?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jlucasiqueira",
+      "html_url": "https://github.com/jlucasiqueira",
+      "followers_url": "https://api.github.com/users/jlucasiqueira/followers",
+      "following_url": "https://api.github.com/users/jlucasiqueira/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jlucasiqueira/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jlucasiqueira/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jlucasiqueira/subscriptions",
+      "organizations_url": "https://api.github.com/users/jlucasiqueira/orgs",
+      "repos_url": "https://api.github.com/users/jlucasiqueira/repos",
+      "events_url": "https://api.github.com/users/jlucasiqueira/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jlucasiqueira/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "79a45be8f81f6646a10c7239cc6bb72cfbc512fb",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/79a45be8f81f6646a10c7239cc6bb72cfbc512fb",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/79a45be8f81f6646a10c7239cc6bb72cfbc512fb"
+      },
+      {
+        "sha": "cdf43823fffa0776bbd6c2a788b8f33dd6429053",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/cdf43823fffa0776bbd6c2a788b8f33dd6429053",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/cdf43823fffa0776bbd6c2a788b8f33dd6429053"
+      }
+    ]
+  },
+  {
+    "sha": "fddb6b4626b004065bca39bbf6cd5dc61e67c970",
+    "node_id": "C_kwDOUnPV-NoAKGZkZGI2YjQ2MjZiMDA0MDY1YmNhMzliYmY2Y2Q1ZGM2MWU2N2M5NzA",
+    "commit": {
+      "author": {
+        "name": "joao",
+        "email": "joaoaraujosiqueira@gmail.com",
+        "date": "2026-10-21T19:40:45Z"
+      },
+      "committer": {
+        "name": "joao",
+        "email": "joaoaraujosiqueira@gmail.com",
+        "date": "2026-10-21T19:40:45Z"
+      },
+      "message": "refactor: resolves code smells and accessibility warnings on SonarCloud",
+      "tree": {
+        "sha": "74b7ac29366d85852333831271fed8aafa87fd63",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/74b7ac29366d85852333831271fed8aafa87fd63"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/fddb6b4626b004065bca39bbf6cd5dc61e67c970",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/fddb6b4626b004065bca39bbf6cd5dc61e67c970",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/fddb6b4626b004065bca39bbf6cd5dc61e67c970",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/fddb6b4626b004065bca39bbf6cd5dc61e67c970/comments",
+    "author": {
+      "login": "jlucasiqueira",
+      "id": 143570377,
+      "node_id": "U_kgDOCI61yQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143570377?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jlucasiqueira",
+      "html_url": "https://github.com/jlucasiqueira",
+      "followers_url": "https://api.github.com/users/jlucasiqueira/followers",
+      "following_url": "https://api.github.com/users/jlucasiqueira/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jlucasiqueira/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jlucasiqueira/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jlucasiqueira/subscriptions",
+      "organizations_url": "https://api.github.com/users/jlucasiqueira/orgs",
+      "repos_url": "https://api.github.com/users/jlucasiqueira/repos",
+      "events_url": "https://api.github.com/users/jlucasiqueira/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jlucasiqueira/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "jlucasiqueira",
+      "id": 143570377,
+      "node_id": "U_kgDOCI61yQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143570377?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jlucasiqueira",
+      "html_url": "https://github.com/jlucasiqueira",
+      "followers_url": "https://api.github.com/users/jlucasiqueira/followers",
+      "following_url": "https://api.github.com/users/jlucasiqueira/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jlucasiqueira/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jlucasiqueira/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jlucasiqueira/subscriptions",
+      "organizations_url": "https://api.github.com/users/jlucasiqueira/orgs",
+      "repos_url": "https://api.github.com/users/jlucasiqueira/repos",
+      "events_url": "https://api.github.com/users/jlucasiqueira/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jlucasiqueira/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "bf30b1dcc5fe110e835e5abd4cb2471eb60303d7",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/bf30b1dcc5fe110e835e5abd4cb2471eb60303d7",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/bf30b1dcc5fe110e835e5abd4cb2471eb60303d7"
+      }
+    ]
+  },
+  {
+    "sha": "51fe69d5e01cd3cf307e3914dc43538c622c3dd1",
+    "node_id": "C_kwDOUnPV-NoAKDUxZmU2OWQ1ZTAxY2QzY2YzMDdlMzkxNGRjNDM1MzhjNjIyYzNkZDE",
+    "commit": {
+      "author": {
+        "name": "joao",
+        "email": "joaoaraujosiqueira@gmail.com",
+        "date": "2026-10-22T17:32:24Z"
+      },
+      "committer": {
+        "name": "joao",
+        "email": "joaoaraujosiqueira@gmail.com",
+        "date": "2026-10-22T17:32:24Z"
+      },
+      "message": "fix(progressao): address PR review on private profile elo and celebration banner\n\nCo-authored-by: Caio Habibe  <caiofhc02@gmail.com>",
+      "tree": {
+        "sha": "aadc43326af07959dc576aecf78f38aa829ae8aa",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/aadc43326af07959dc576aecf78f38aa829ae8aa"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/51fe69d5e01cd3cf307e3914dc43538c622c3dd1",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/51fe69d5e01cd3cf307e3914dc43538c622c3dd1",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/51fe69d5e01cd3cf307e3914dc43538c622c3dd1",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/51fe69d5e01cd3cf307e3914dc43538c622c3dd1/comments",
+    "author": {
+      "login": "jlucasiqueira",
+      "id": 143570377,
+      "node_id": "U_kgDOCI61yQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143570377?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jlucasiqueira",
+      "html_url": "https://github.com/jlucasiqueira",
+      "followers_url": "https://api.github.com/users/jlucasiqueira/followers",
+      "following_url": "https://api.github.com/users/jlucasiqueira/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jlucasiqueira/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jlucasiqueira/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jlucasiqueira/subscriptions",
+      "organizations_url": "https://api.github.com/users/jlucasiqueira/orgs",
+      "repos_url": "https://api.github.com/users/jlucasiqueira/repos",
+      "events_url": "https://api.github.com/users/jlucasiqueira/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jlucasiqueira/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "jlucasiqueira",
+      "id": 143570377,
+      "node_id": "U_kgDOCI61yQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143570377?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jlucasiqueira",
+      "html_url": "https://github.com/jlucasiqueira",
+      "followers_url": "https://api.github.com/users/jlucasiqueira/followers",
+      "following_url": "https://api.github.com/users/jlucasiqueira/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jlucasiqueira/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jlucasiqueira/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jlucasiqueira/subscriptions",
+      "organizations_url": "https://api.github.com/users/jlucasiqueira/orgs",
+      "repos_url": "https://api.github.com/users/jlucasiqueira/repos",
+      "events_url": "https://api.github.com/users/jlucasiqueira/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jlucasiqueira/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "fddb6b4626b004065bca39bbf6cd5dc61e67c970",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/fddb6b4626b004065bca39bbf6cd5dc61e67c970",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/fddb6b4626b004065bca39bbf6cd5dc61e67c970"
+      }
+    ]
+  },
+  {
+    "sha": "827ae5e597b071c68eb41bd0130791a907dacfb5",
+    "node_id": "C_kwDOUnPV-NoAKDgyN2FlNWU1OTdiMDcxYzY4ZWI0MWJkMDEzMDc5MWE5MDdkYWNmYjU",
+    "commit": {
+      "author": {
+        "name": "joao",
+        "email": "joaoaraujosiqueira@gmail.com",
+        "date": "2026-10-22T18:58:00Z"
+      },
+      "committer": {
+        "name": "joao",
+        "email": "joaoaraujosiqueira@gmail.com",
+        "date": "2026-10-22T18:58:00Z"
+      },
+      "message": "fix: Update colors inconsistensy",
+      "tree": {
+        "sha": "4f92a7939cc40f544e4243cf7fe464062286d114",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/4f92a7939cc40f544e4243cf7fe464062286d114"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/827ae5e597b071c68eb41bd0130791a907dacfb5",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/827ae5e597b071c68eb41bd0130791a907dacfb5",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/827ae5e597b071c68eb41bd0130791a907dacfb5",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/827ae5e597b071c68eb41bd0130791a907dacfb5/comments",
+    "author": {
+      "login": "jlucasiqueira",
+      "id": 143570377,
+      "node_id": "U_kgDOCI61yQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143570377?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jlucasiqueira",
+      "html_url": "https://github.com/jlucasiqueira",
+      "followers_url": "https://api.github.com/users/jlucasiqueira/followers",
+      "following_url": "https://api.github.com/users/jlucasiqueira/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jlucasiqueira/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jlucasiqueira/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jlucasiqueira/subscriptions",
+      "organizations_url": "https://api.github.com/users/jlucasiqueira/orgs",
+      "repos_url": "https://api.github.com/users/jlucasiqueira/repos",
+      "events_url": "https://api.github.com/users/jlucasiqueira/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jlucasiqueira/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "jlucasiqueira",
+      "id": 143570377,
+      "node_id": "U_kgDOCI61yQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143570377?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jlucasiqueira",
+      "html_url": "https://github.com/jlucasiqueira",
+      "followers_url": "https://api.github.com/users/jlucasiqueira/followers",
+      "following_url": "https://api.github.com/users/jlucasiqueira/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jlucasiqueira/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jlucasiqueira/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jlucasiqueira/subscriptions",
+      "organizations_url": "https://api.github.com/users/jlucasiqueira/orgs",
+      "repos_url": "https://api.github.com/users/jlucasiqueira/repos",
+      "events_url": "https://api.github.com/users/jlucasiqueira/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jlucasiqueira/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "51fe69d5e01cd3cf307e3914dc43538c622c3dd1",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/51fe69d5e01cd3cf307e3914dc43538c622c3dd1",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/51fe69d5e01cd3cf307e3914dc43538c622c3dd1"
+      }
+    ]
+  }
+]

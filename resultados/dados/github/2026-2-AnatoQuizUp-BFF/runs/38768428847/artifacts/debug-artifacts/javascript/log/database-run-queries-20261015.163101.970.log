@@ -1,0 +1,10 @@
+[2026-10-15 16:31:01] This is codeql database run-queries --ram=14575 --threads=4 --expect-discarded-cache --additional-packs=/home/runner/work/_temp/pr-diff-range --extension-packs=codeql-action/pr-diff-range /home/runner/work/_temp/codeql_databases/javascript --min-disk-free=1024 -v
+[2026-10-15 16:31:01] Log file was started late.
+[2026-10-15 16:31:02] Calling plumbing command: codeql resolve ram --dataset=/home/runner/work/_temp/codeql_databases/javascript/db-javascript --ram=14575 --format=json
+[2026-10-15 16:31:02] Plumbing command codeql resolve ram completed:
+                      [
+                        "-J-Xmx5984M",
+                        "--off-heap-ram=7168"
+                      ]
+[2026-10-15 16:31:02] Chaining via /tmp/codeql.LrFVhiYi to plumbing: execute queries -J-Xmx5984M --off-heap-ram=7168 --verbosity=progress+ --logdir=/home/runner/work/_temp/codeql_databases/javascript/log --expect-discarded-cache --min-disk-free=1024 --evaluator-log-level=5 --threads=4 --model-packs=codeql-action/pr-diff-range@latest --warnings=show --additional-packs=/home/runner/work/_temp/pr-diff-range --qlconfig-file=/home/runner/work/2026-2-AnatoQuizUp-BFF/2026-2-AnatoQuizUp-BFF/qlconfig.yml --dynamic-join-order-mode=none --output=/home/runner/work/_temp/codeql_databases/javascript/results -- /home/runner/work/_temp/codeql_databases/javascript/db-javascript path:/home/runner/work/_temp/codeql_databases/javascript/temp/config-queries.qls
+[2026-10-15 16:31:02] Exiting with code 70

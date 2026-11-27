@@ -1,0 +1,248 @@
+[
+  {
+    "sha": "774d2cd811766fa836ab200625a32f43279e8a92",
+    "node_id": "C_kwDOUnPqlNoAKDc3NGQyY2Q4MTE3NjZmYTgzNmFiMjAwNjI1YTMyZjQzMjc5ZThhOTI",
+    "commit": {
+      "author": {
+        "name": "Rafael Melo Matuda",
+        "email": "rafael.matuda10@gmail.com",
+        "date": "2026-09-24T18:45:41Z"
+      },
+      "committer": {
+        "name": "Rafael Melo Matuda",
+        "email": "rafael.matuda10@gmail.com",
+        "date": "2026-09-24T18:45:41Z"
+      },
+      "message": "feat(usuarios): adiciona rota e regra para obter avatar padrao\n\n- Adiciona AvatarUsuarioDto no modulo de usuarios\n- Implementa metodo obterMeuAvatar no service e controller\n- Registra endpoint GET /usuarios/meu-avatar antes das rotas parametrizadas\n- Adiciona testes unitarios cobrindo sucesso e tratamento de erro",
+      "tree": {
+        "sha": "ba8c5e60b34da84efa4bdbf01d198eac4e6f3f3c",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/git/trees/ba8c5e60b34da84efa4bdbf01d198eac4e6f3f3c"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/git/commits/774d2cd811766fa836ab200625a32f43279e8a92",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commits/774d2cd811766fa836ab200625a32f43279e8a92",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commit/774d2cd811766fa836ab200625a32f43279e8a92",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commits/774d2cd811766fa836ab200625a32f43279e8a92/comments",
+    "author": {
+      "login": "rmatuda",
+      "id": 134009750,
+      "node_id": "U_kgDOB_zTlg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134009750?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rmatuda",
+      "html_url": "https://github.com/rmatuda",
+      "followers_url": "https://api.github.com/users/rmatuda/followers",
+      "following_url": "https://api.github.com/users/rmatuda/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rmatuda/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rmatuda/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rmatuda/subscriptions",
+      "organizations_url": "https://api.github.com/users/rmatuda/orgs",
+      "repos_url": "https://api.github.com/users/rmatuda/repos",
+      "events_url": "https://api.github.com/users/rmatuda/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rmatuda/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "rmatuda",
+      "id": 134009750,
+      "node_id": "U_kgDOB_zTlg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134009750?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rmatuda",
+      "html_url": "https://github.com/rmatuda",
+      "followers_url": "https://api.github.com/users/rmatuda/followers",
+      "following_url": "https://api.github.com/users/rmatuda/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rmatuda/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rmatuda/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rmatuda/subscriptions",
+      "organizations_url": "https://api.github.com/users/rmatuda/orgs",
+      "repos_url": "https://api.github.com/users/rmatuda/repos",
+      "events_url": "https://api.github.com/users/rmatuda/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rmatuda/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "e749a2e0251629c41ef6231683312e4c4923337e",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commits/e749a2e0251629c41ef6231683312e4c4923337e",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commit/e749a2e0251629c41ef6231683312e4c4923337e"
+      }
+    ]
+  },
+  {
+    "sha": "aa57238f00f7a487edb2cddc3e78b3452bd2267d",
+    "node_id": "C_kwDOUnPqlNoAKGFhNTcyMzhmMDBmN2E0ODdlZGIyY2RkYzNlNzhiMzQ1MmJkMjI2N2Q",
+    "commit": {
+      "author": {
+        "name": "Rafael Melo Matuda",
+        "email": "rafael.matuda10@gmail.com",
+        "date": "2026-09-25T12:37:32Z"
+      },
+      "committer": {
+        "name": "Rafael Melo Matuda",
+        "email": "rafael.matuda10@gmail.com",
+        "date": "2026-09-25T12:37:32Z"
+      },
+      "message": "fix(usuarios): ignora regra de linter para usuarioId temporariamente em obterMeuAvatar",
+      "tree": {
+        "sha": "cd9c4a602f602175a957efd7e08532263f0d7e07",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/git/trees/cd9c4a602f602175a957efd7e08532263f0d7e07"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/git/commits/aa57238f00f7a487edb2cddc3e78b3452bd2267d",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commits/aa57238f00f7a487edb2cddc3e78b3452bd2267d",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commit/aa57238f00f7a487edb2cddc3e78b3452bd2267d",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commits/aa57238f00f7a487edb2cddc3e78b3452bd2267d/comments",
+    "author": {
+      "login": "rmatuda",
+      "id": 134009750,
+      "node_id": "U_kgDOB_zTlg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134009750?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rmatuda",
+      "html_url": "https://github.com/rmatuda",
+      "followers_url": "https://api.github.com/users/rmatuda/followers",
+      "following_url": "https://api.github.com/users/rmatuda/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rmatuda/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rmatuda/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rmatuda/subscriptions",
+      "organizations_url": "https://api.github.com/users/rmatuda/orgs",
+      "repos_url": "https://api.github.com/users/rmatuda/repos",
+      "events_url": "https://api.github.com/users/rmatuda/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rmatuda/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "rmatuda",
+      "id": 134009750,
+      "node_id": "U_kgDOB_zTlg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134009750?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rmatuda",
+      "html_url": "https://github.com/rmatuda",
+      "followers_url": "https://api.github.com/users/rmatuda/followers",
+      "following_url": "https://api.github.com/users/rmatuda/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rmatuda/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rmatuda/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rmatuda/subscriptions",
+      "organizations_url": "https://api.github.com/users/rmatuda/orgs",
+      "repos_url": "https://api.github.com/users/rmatuda/repos",
+      "events_url": "https://api.github.com/users/rmatuda/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rmatuda/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "774d2cd811766fa836ab200625a32f43279e8a92",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commits/774d2cd811766fa836ab200625a32f43279e8a92",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commit/774d2cd811766fa836ab200625a32f43279e8a92"
+      }
+    ]
+  },
+  {
+    "sha": "6830944690c5cc2cf668a905afa6f1efab46bbd4",
+    "node_id": "C_kwDOUnPqlNoAKDY4MzA5NDQ2OTBjNWNjMmNmNjY4YTkwNWFmYTZmMWVmYWI0NmJiZDQ",
+    "commit": {
+      "author": {
+        "name": "Rafael Melo Matuda",
+        "email": "rafael.matuda10@gmail.com",
+        "date": "2026-09-27T23:07:57Z"
+      },
+      "committer": {
+        "name": "Rafael Melo Matuda",
+        "email": "rafael.matuda10@gmail.com",
+        "date": "2026-09-27T23:07:57Z"
+      },
+      "message": "fix(usuarios): ajusta mensagem, guard, lint e testes conforme revisao",
+      "tree": {
+        "sha": "e010e1ccfaf7862e61ba2ea7982a868c2e157195",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/git/trees/e010e1ccfaf7862e61ba2ea7982a868c2e157195"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/git/commits/6830944690c5cc2cf668a905afa6f1efab46bbd4",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commits/6830944690c5cc2cf668a905afa6f1efab46bbd4",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commit/6830944690c5cc2cf668a905afa6f1efab46bbd4",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commits/6830944690c5cc2cf668a905afa6f1efab46bbd4/comments",
+    "author": {
+      "login": "rmatuda",
+      "id": 134009750,
+      "node_id": "U_kgDOB_zTlg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134009750?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rmatuda",
+      "html_url": "https://github.com/rmatuda",
+      "followers_url": "https://api.github.com/users/rmatuda/followers",
+      "following_url": "https://api.github.com/users/rmatuda/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rmatuda/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rmatuda/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rmatuda/subscriptions",
+      "organizations_url": "https://api.github.com/users/rmatuda/orgs",
+      "repos_url": "https://api.github.com/users/rmatuda/repos",
+      "events_url": "https://api.github.com/users/rmatuda/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rmatuda/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "rmatuda",
+      "id": 134009750,
+      "node_id": "U_kgDOB_zTlg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134009750?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rmatuda",
+      "html_url": "https://github.com/rmatuda",
+      "followers_url": "https://api.github.com/users/rmatuda/followers",
+      "following_url": "https://api.github.com/users/rmatuda/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rmatuda/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rmatuda/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rmatuda/subscriptions",
+      "organizations_url": "https://api.github.com/users/rmatuda/orgs",
+      "repos_url": "https://api.github.com/users/rmatuda/repos",
+      "events_url": "https://api.github.com/users/rmatuda/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rmatuda/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "aa57238f00f7a487edb2cddc3e78b3452bd2267d",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commits/aa57238f00f7a487edb2cddc3e78b3452bd2267d",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commit/aa57238f00f7a487edb2cddc3e78b3452bd2267d"
+      }
+    ]
+  }
+]

@@ -1,0 +1,84 @@
+[
+  {
+    "sha": "f919028f06fd370a0d2a5015cba61156bb04637a",
+    "node_id": "C_kwDOUnP0bdoAKGY5MTkwMjhmMDZmZDM3MGEwZDJhNTAxNWNiYTYxMTU2YmIwNDYzN2E",
+    "commit": {
+      "author": {
+        "name": "Brenno da Silva Oliveira",
+        "email": "117456300+Brenno-Silva01@users.noreply.github.com",
+        "date": "2026-10-21T16:08:08Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-10-21T16:08:08Z"
+      },
+      "message": "Revert \"feat(ia): expoe GET /ia/dica com dica baseada em regra, sem LLM\"",
+      "tree": {
+        "sha": "280dd9c1ed26b8129b7e71a39c1e9cff77caa6a9",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/git/trees/280dd9c1ed26b8129b7e71a39c1e9cff77caa6a9"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/git/commits/f919028f06fd370a0d2a5015cba61156bb04637a",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq2ONoCRC1aQ7uu5UhlAAALjEQAA2NHYAh35a3V7OhV9TxmU3E\nRZYwUzZM5rhGX3LgyYVQqjs5CVoiPhe1LiCgMlK7FYYqg2PLfFGDDPwN6Lvw5uSF\nA6bPbPjEaVLWy21goKcQ41N0g2v5/xGf7sgJ9vog1lXMs4YyjsIUQJLK5aBonbKj\nUB6tymCCBHmuzSw7Bnr7H8l3ds+P9prWrkinSWsSlPgf9/bIRqv5AB5B7XCrLCvr\n24s+98v7ITUIhv013Iz6Mw2cwEr5pc2OB1caxj6Xg6N5VgBi7IAYkLECcpJUbswb\n2CmpmTU8gNSoaPwR56wo3sH4DHGvDPpNpaRmU3C/9Y1Chhu6dPja9qCN8FInz+C2\npwnRoqwU+lEpMzPt+2UVr6otUUbs2YyMQsmYbSrnKLzTxIaOen0RXxXlbJBis2bw\nzmpAGIUY86F8+SICTNgRWLxwSm2Lr4BzRECqje907vdtqGWVsMPm1rAT7+qUP6DT\nSNEcRPRqPXwwXiB6os+5IKpMcN0SXeMIiEXOESEtNCfp8G+6ZPSL55Qz8acMqXae\neBP+QjEY49bGLFraZDt3ChkOWrS9V83+z6QHa0JGoPOJ9VC6wvanfGBowqRaIZNe\nRLp7qgOTrwHmMKeH5xFZcV0+vg6BfJ8jKkLNkGbtBMZ1HU/JXZN5/7ztF//pV0p3\nMZW/tajJ5llrtkTR+hTS\n=sV7g\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 280dd9c1ed26b8129b7e71a39c1e9cff77caa6a9\nparent a105fae263cb66a6b2b79e513f6256561094851d\nauthor Brenno da Silva Oliveira <117456300+Brenno-Silva01@users.noreply.github.com> 1792598888 -0300\ncommitter GitHub <noreply@github.com> 1792598888 -0300\n\nRevert \"feat(ia): expoe GET /ia/dica com dica baseada em regra, sem LLM\"\n",
+        "verified_at": "2026-10-21T16:08:09Z"
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commits/f919028f06fd370a0d2a5015cba61156bb04637a",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commit/f919028f06fd370a0d2a5015cba61156bb04637a",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commits/f919028f06fd370a0d2a5015cba61156bb04637a/comments",
+    "author": {
+      "login": "Brenno-Silva01",
+      "id": 117456300,
+      "node_id": "U_kgDOBwA9rA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117456300?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Brenno-Silva01",
+      "html_url": "https://github.com/Brenno-Silva01",
+      "followers_url": "https://api.github.com/users/Brenno-Silva01/followers",
+      "following_url": "https://api.github.com/users/Brenno-Silva01/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Brenno-Silva01/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Brenno-Silva01/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Brenno-Silva01/subscriptions",
+      "organizations_url": "https://api.github.com/users/Brenno-Silva01/orgs",
+      "repos_url": "https://api.github.com/users/Brenno-Silva01/repos",
+      "events_url": "https://api.github.com/users/Brenno-Silva01/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Brenno-Silva01/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "a105fae263cb66a6b2b79e513f6256561094851d",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commits/a105fae263cb66a6b2b79e513f6256561094851d",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commit/a105fae263cb66a6b2b79e513f6256561094851d"
+      }
+    ]
+  }
+]

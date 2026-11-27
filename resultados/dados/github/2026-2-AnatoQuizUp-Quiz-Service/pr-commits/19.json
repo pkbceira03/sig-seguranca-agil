@@ -1,0 +1,170 @@
+[
+  {
+    "sha": "0854fbeb343c2467693a9c0d8a9870a9c579dfc3",
+    "node_id": "C_kwDOUnP_bdoAKDA4NTRmYmViMzQzYzI0Njc2OTNhOWMwZDhhOTg3MGE5YzU3OWRmYzM",
+    "commit": {
+      "author": {
+        "name": "Leticia Torres Soares Martins",
+        "email": "leticia@Leticias-MacBook-Pro.local",
+        "date": "2026-10-27T00:45:58Z"
+      },
+      "committer": {
+        "name": "Leticia Torres Soares Martins",
+        "email": "leticia@Leticias-MacBook-Pro.local",
+        "date": "2026-10-27T00:45:58Z"
+      },
+      "message": "feat(quiz): implementa missões semanais",
+      "tree": {
+        "sha": "1196e27fd44adebee2be142f5977239c71b7e230",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/trees/1196e27fd44adebee2be142f5977239c71b7e230"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/commits/0854fbeb343c2467693a9c0d8a9870a9c579dfc3",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/0854fbeb343c2467693a9c0d8a9870a9c579dfc3",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/0854fbeb343c2467693a9c0d8a9870a9c579dfc3",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/0854fbeb343c2467693a9c0d8a9870a9c579dfc3/comments",
+    "author": null,
+    "committer": null,
+    "parents": [
+      {
+        "sha": "13f706a169593153c09f2f75ef4526ed9f787eeb",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/13f706a169593153c09f2f75ef4526ed9f787eeb",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/13f706a169593153c09f2f75ef4526ed9f787eeb"
+      }
+    ]
+  },
+  {
+    "sha": "c72d6730da3c62ab127940a856232f4bd1285b8e",
+    "node_id": "C_kwDOUnP_bdoAKGM3MmQ2NzMwZGEzYzYyYWIxMjc5NDBhODU2MjMyZjRiZDEyODViOGU",
+    "commit": {
+      "author": {
+        "name": "Leticia Torres Soares Martins",
+        "email": "leticia@Leticias-MacBook-Pro.local",
+        "date": "2026-10-27T00:56:56Z"
+      },
+      "committer": {
+        "name": "Leticia Torres Soares Martins",
+        "email": "leticia@Leticias-MacBook-Pro.local",
+        "date": "2026-10-27T00:56:56Z"
+      },
+      "message": "test: distinguir eventos diarios dos semanais",
+      "tree": {
+        "sha": "9d381b0dde9ada6b202ea3af2fa607e5dcde303e",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/trees/9d381b0dde9ada6b202ea3af2fa607e5dcde303e"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/commits/c72d6730da3c62ab127940a856232f4bd1285b8e",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/c72d6730da3c62ab127940a856232f4bd1285b8e",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/c72d6730da3c62ab127940a856232f4bd1285b8e",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/c72d6730da3c62ab127940a856232f4bd1285b8e/comments",
+    "author": null,
+    "committer": null,
+    "parents": [
+      {
+        "sha": "0854fbeb343c2467693a9c0d8a9870a9c579dfc3",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/0854fbeb343c2467693a9c0d8a9870a9c579dfc3",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/0854fbeb343c2467693a9c0d8a9870a9c579dfc3"
+      }
+    ]
+  },
+  {
+    "sha": "d9d748b64da73a669f0de1e5ebf52349e1d4737f",
+    "node_id": "C_kwDOUnP_bdoAKGQ5ZDc0OGI2NGRhNzNhNjY5ZjBkZTFlNWViZjUyMzQ5ZTFkNDczN2Y",
+    "commit": {
+      "author": {
+        "name": "Leticia Torres Soares Martins",
+        "email": "leticia@Leticias-MacBook-Pro.local",
+        "date": "2026-10-27T00:59:27Z"
+      },
+      "committer": {
+        "name": "Leticia Torres Soares Martins",
+        "email": "leticia@Leticias-MacBook-Pro.local",
+        "date": "2026-10-27T00:59:27Z"
+      },
+      "message": "test(missoes): isola recompensa semanal",
+      "tree": {
+        "sha": "5eaeef121346e39b2582e7c880868eb371a51079",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/trees/5eaeef121346e39b2582e7c880868eb371a51079"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/commits/d9d748b64da73a669f0de1e5ebf52349e1d4737f",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/d9d748b64da73a669f0de1e5ebf52349e1d4737f",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/d9d748b64da73a669f0de1e5ebf52349e1d4737f",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/d9d748b64da73a669f0de1e5ebf52349e1d4737f/comments",
+    "author": null,
+    "committer": null,
+    "parents": [
+      {
+        "sha": "c72d6730da3c62ab127940a856232f4bd1285b8e",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/c72d6730da3c62ab127940a856232f4bd1285b8e",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/c72d6730da3c62ab127940a856232f4bd1285b8e"
+      }
+    ]
+  },
+  {
+    "sha": "8a48b76510875ec87ae361fee6a66eca3674e5fe",
+    "node_id": "C_kwDOUnP_bdoAKDhhNDhiNzY1MTA4NzVlYzg3YWUzNjFmZWU2YTY2ZWNhMzY3NGU1ZmU",
+    "commit": {
+      "author": {
+        "name": "Leticia Torres Soares Martins",
+        "email": "leticia@Leticias-MacBook-Pro.local",
+        "date": "2026-10-27T01:43:17Z"
+      },
+      "committer": {
+        "name": "Leticia Torres Soares Martins",
+        "email": "leticia@Leticias-MacBook-Pro.local",
+        "date": "2026-10-27T01:43:17Z"
+      },
+      "message": "fix: ativar missoes semanais somente apos deploy Web",
+      "tree": {
+        "sha": "4eca0025ea4859a9cbd758e6e494b819ffa524c9",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/trees/4eca0025ea4859a9cbd758e6e494b819ffa524c9"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/commits/8a48b76510875ec87ae361fee6a66eca3674e5fe",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/8a48b76510875ec87ae361fee6a66eca3674e5fe",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/8a48b76510875ec87ae361fee6a66eca3674e5fe",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/8a48b76510875ec87ae361fee6a66eca3674e5fe/comments",
+    "author": null,
+    "committer": null,
+    "parents": [
+      {
+        "sha": "d9d748b64da73a669f0de1e5ebf52349e1d4737f",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/d9d748b64da73a669f0de1e5ebf52349e1d4737f",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/d9d748b64da73a669f0de1e5ebf52349e1d4737f"
+      }
+    ]
+  }
+]

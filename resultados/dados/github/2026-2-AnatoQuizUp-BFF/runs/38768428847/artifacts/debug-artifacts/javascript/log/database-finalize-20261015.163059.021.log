@@ -1,0 +1,35 @@
+[2026-10-15 16:30:59] This is codeql database finalize --finalize-dataset --threads=4 --ram=14575 --verbosity=progress++ /home/runner/work/_temp/codeql_databases/javascript
+[2026-10-15 16:30:59] Log file was started late.
+[2026-10-15 16:30:59] [PROGRESS] database finalize> Running TRAP import for CodeQL database at /home/runner/work/_temp/codeql_databases/javascript...
+[2026-10-15 16:30:59] Calling plumbing command: codeql resolve ram --ram=14575 --off-heap-ram=0 --format=json
+[2026-10-15 16:30:59] Plumbing command codeql resolve ram completed:
+                      [
+                        "-J-Xmx12630M"
+                      ]
+[2026-10-15 16:30:59] Spawning plumbing command: dataset import -J-Xmx12630M --verbosity=progress++ --logdir=/home/runner/work/_temp/codeql_databases/javascript/log --dbscheme=/opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/semmlecode.javascript.dbscheme --threads=4 -- /home/runner/work/_temp/codeql_databases/javascript/db-javascript /home/runner/work/_temp/codeql_databases/javascript/trap/javascript
+[2026-10-15 16:31:01] Plumbing command codeql dataset import terminated with status 0.
+[2026-10-15 16:31:01] [PROGRESS] database finalize> TRAP import complete (2.1s).
+[2026-10-15 16:31:01] Running plumbing command: codeql database cleanup --finalize-dataset -- /home/runner/work/_temp/codeql_databases/javascript
+[2026-10-15 16:31:01] [PROGRESS] database cleanup> Cleaning up existing TRAP files after import...
+[2026-10-15 16:31:01] [PROGRESS] database cleanup> TRAP files cleaned up (8ms).
+[2026-10-15 16:31:01] [PROGRESS] database cleanup> Cleaning up scratch directory...
+[2026-10-15 16:31:01] [PROGRESS] database cleanup> Scratch directory cleaned up (0ms).
+[2026-10-15 16:31:01] Running plumbing command: codeql dataset cleanup --finalize-dataset -- /home/runner/work/_temp/codeql_databases/javascript/db-javascript
+[2026-10-15 16:31:01] [PROGRESS] dataset cleanup> Cleaning up dataset in /home/runner/work/_temp/codeql_databases/javascript/db-javascript.
+[2026-10-15 16:31:01] Trimming disk cache at /home/runner/work/_temp/codeql_databases/javascript/db-javascript/default/cache in mode trim.
+[2026-10-15 16:31:01] Sequence stamp origin is -5856953007524683103
+[2026-10-15 16:31:01] Pausing evaluation to quickly trim memory at sequence stamp o+0
+[2026-10-15 16:31:01] Unpausing evaluation
+[2026-10-15 16:31:01] Pausing evaluation to zealously trim disk at sequence stamp o+1
+[2026-10-15 16:31:01] Unpausing evaluation
+[2026-10-15 16:31:01] Trimming completed (4ms): Trimmed disposable data from cache.
+[2026-10-15 16:31:01] Pausing evaluation to close the cache at sequence stamp o+2
+[2026-10-15 16:31:01] The disk cache is freshly trimmed; leave it be.
+[2026-10-15 16:31:01] Unpausing evaluation
+[2026-10-15 16:31:01] [PROGRESS] dataset cleanup> Trimmed disposable data from cache.
+[2026-10-15 16:31:01] [PROGRESS] dataset cleanup> Finalizing dataset in /home/runner/work/_temp/codeql_databases/javascript/db-javascript
+[2026-10-15 16:31:01] [DETAILS] dataset cleanup> Finished deleting ID pool from /home/runner/work/_temp/codeql_databases/javascript/db-javascript (2ms).
+[2026-10-15 16:31:01] Plumbing command codeql dataset cleanup completed.
+[2026-10-15 16:31:01] Plumbing command codeql database cleanup completed with status 0.
+[2026-10-15 16:31:01] [PROGRESS] database finalize> Finished zipping source archive (324.99 KiB).
+[2026-10-15 16:31:01] Terminating normally.

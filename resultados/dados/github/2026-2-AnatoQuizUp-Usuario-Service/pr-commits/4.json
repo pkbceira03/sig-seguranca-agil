@@ -1,0 +1,248 @@
+[
+  {
+    "sha": "47572f47bae47c11a31eafbc26d6eb1b9d7cc3cc",
+    "node_id": "C_kwDOUnPqlNoAKDQ3NTcyZjQ3YmFlNDdjMTFhMzFlYWZiYzI2ZDZlYjFiOWQ3Y2MzY2M",
+    "commit": {
+      "author": {
+        "name": "Brenno-Silva01",
+        "email": "brenno877@gmail.com",
+        "date": "2026-10-21T16:16:25Z"
+      },
+      "committer": {
+        "name": "Brenno-Silva01",
+        "email": "brenno877@gmail.com",
+        "date": "2026-10-21T16:16:25Z"
+      },
+      "message": "fix(sonar): gera XML de testes e corrige dependencias",
+      "tree": {
+        "sha": "514c81a33a5ca341bac98de03a400350893951f0",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/git/trees/514c81a33a5ca341bac98de03a400350893951f0"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/git/commits/47572f47bae47c11a31eafbc26d6eb1b9d7cc3cc",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commits/47572f47bae47c11a31eafbc26d6eb1b9d7cc3cc",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commit/47572f47bae47c11a31eafbc26d6eb1b9d7cc3cc",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commits/47572f47bae47c11a31eafbc26d6eb1b9d7cc3cc/comments",
+    "author": {
+      "login": "Brenno-Silva01",
+      "id": 117456300,
+      "node_id": "U_kgDOBwA9rA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117456300?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Brenno-Silva01",
+      "html_url": "https://github.com/Brenno-Silva01",
+      "followers_url": "https://api.github.com/users/Brenno-Silva01/followers",
+      "following_url": "https://api.github.com/users/Brenno-Silva01/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Brenno-Silva01/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Brenno-Silva01/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Brenno-Silva01/subscriptions",
+      "organizations_url": "https://api.github.com/users/Brenno-Silva01/orgs",
+      "repos_url": "https://api.github.com/users/Brenno-Silva01/repos",
+      "events_url": "https://api.github.com/users/Brenno-Silva01/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Brenno-Silva01/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Brenno-Silva01",
+      "id": 117456300,
+      "node_id": "U_kgDOBwA9rA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117456300?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Brenno-Silva01",
+      "html_url": "https://github.com/Brenno-Silva01",
+      "followers_url": "https://api.github.com/users/Brenno-Silva01/followers",
+      "following_url": "https://api.github.com/users/Brenno-Silva01/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Brenno-Silva01/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Brenno-Silva01/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Brenno-Silva01/subscriptions",
+      "organizations_url": "https://api.github.com/users/Brenno-Silva01/orgs",
+      "repos_url": "https://api.github.com/users/Brenno-Silva01/repos",
+      "events_url": "https://api.github.com/users/Brenno-Silva01/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Brenno-Silva01/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "4b99f3a95a3022e3a94ed2b0e69312ef530370c3",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commits/4b99f3a95a3022e3a94ed2b0e69312ef530370c3",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commit/4b99f3a95a3022e3a94ed2b0e69312ef530370c3"
+      }
+    ]
+  },
+  {
+    "sha": "f60db860f8ba10ac72c0ec0da656ef4c5ff1bda2",
+    "node_id": "C_kwDOUnPqlNoAKGY2MGRiODYwZjhiYTEwYWM3MmMwZWMwZGE2NTZlZjRjNWZmMWJkYTI",
+    "commit": {
+      "author": {
+        "name": "Brenno-Silva01",
+        "email": "brenno877@gmail.com",
+        "date": "2026-10-21T16:16:25Z"
+      },
+      "committer": {
+        "name": "Brenno-Silva01",
+        "email": "brenno877@gmail.com",
+        "date": "2026-10-21T16:16:25Z"
+      },
+      "message": "fix(ci): valida testes e publica metricas do commit integrado",
+      "tree": {
+        "sha": "a7c00b994cd5871d21682557818b017a5581c13f",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/git/trees/a7c00b994cd5871d21682557818b017a5581c13f"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/git/commits/f60db860f8ba10ac72c0ec0da656ef4c5ff1bda2",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commits/f60db860f8ba10ac72c0ec0da656ef4c5ff1bda2",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commit/f60db860f8ba10ac72c0ec0da656ef4c5ff1bda2",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commits/f60db860f8ba10ac72c0ec0da656ef4c5ff1bda2/comments",
+    "author": {
+      "login": "Brenno-Silva01",
+      "id": 117456300,
+      "node_id": "U_kgDOBwA9rA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117456300?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Brenno-Silva01",
+      "html_url": "https://github.com/Brenno-Silva01",
+      "followers_url": "https://api.github.com/users/Brenno-Silva01/followers",
+      "following_url": "https://api.github.com/users/Brenno-Silva01/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Brenno-Silva01/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Brenno-Silva01/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Brenno-Silva01/subscriptions",
+      "organizations_url": "https://api.github.com/users/Brenno-Silva01/orgs",
+      "repos_url": "https://api.github.com/users/Brenno-Silva01/repos",
+      "events_url": "https://api.github.com/users/Brenno-Silva01/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Brenno-Silva01/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Brenno-Silva01",
+      "id": 117456300,
+      "node_id": "U_kgDOBwA9rA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117456300?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Brenno-Silva01",
+      "html_url": "https://github.com/Brenno-Silva01",
+      "followers_url": "https://api.github.com/users/Brenno-Silva01/followers",
+      "following_url": "https://api.github.com/users/Brenno-Silva01/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Brenno-Silva01/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Brenno-Silva01/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Brenno-Silva01/subscriptions",
+      "organizations_url": "https://api.github.com/users/Brenno-Silva01/orgs",
+      "repos_url": "https://api.github.com/users/Brenno-Silva01/repos",
+      "events_url": "https://api.github.com/users/Brenno-Silva01/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Brenno-Silva01/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "47572f47bae47c11a31eafbc26d6eb1b9d7cc3cc",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commits/47572f47bae47c11a31eafbc26d6eb1b9d7cc3cc",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commit/47572f47bae47c11a31eafbc26d6eb1b9d7cc3cc"
+      }
+    ]
+  },
+  {
+    "sha": "135d2f7da648548d56e8764732bf5abcb40c9921",
+    "node_id": "C_kwDOUnPqlNoAKDEzNWQyZjdkYTY0ODU0OGQ1NmU4NzY0NzMyYmY1YWJjYjQwYzk5MjE",
+    "commit": {
+      "author": {
+        "name": "Brenno-Silva01",
+        "email": "brenno877@gmail.com",
+        "date": "2026-10-21T16:25:50Z"
+      },
+      "committer": {
+        "name": "Brenno-Silva01",
+        "email": "brenno877@gmail.com",
+        "date": "2026-10-21T16:25:50Z"
+      },
+      "message": "fix(security): limita falhas de login por conta",
+      "tree": {
+        "sha": "bc9aeb32e838ee01b1d7768e73f08b29cbdcd226",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/git/trees/bc9aeb32e838ee01b1d7768e73f08b29cbdcd226"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/git/commits/135d2f7da648548d56e8764732bf5abcb40c9921",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commits/135d2f7da648548d56e8764732bf5abcb40c9921",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commit/135d2f7da648548d56e8764732bf5abcb40c9921",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commits/135d2f7da648548d56e8764732bf5abcb40c9921/comments",
+    "author": {
+      "login": "Brenno-Silva01",
+      "id": 117456300,
+      "node_id": "U_kgDOBwA9rA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117456300?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Brenno-Silva01",
+      "html_url": "https://github.com/Brenno-Silva01",
+      "followers_url": "https://api.github.com/users/Brenno-Silva01/followers",
+      "following_url": "https://api.github.com/users/Brenno-Silva01/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Brenno-Silva01/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Brenno-Silva01/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Brenno-Silva01/subscriptions",
+      "organizations_url": "https://api.github.com/users/Brenno-Silva01/orgs",
+      "repos_url": "https://api.github.com/users/Brenno-Silva01/repos",
+      "events_url": "https://api.github.com/users/Brenno-Silva01/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Brenno-Silva01/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Brenno-Silva01",
+      "id": 117456300,
+      "node_id": "U_kgDOBwA9rA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117456300?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Brenno-Silva01",
+      "html_url": "https://github.com/Brenno-Silva01",
+      "followers_url": "https://api.github.com/users/Brenno-Silva01/followers",
+      "following_url": "https://api.github.com/users/Brenno-Silva01/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Brenno-Silva01/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Brenno-Silva01/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Brenno-Silva01/subscriptions",
+      "organizations_url": "https://api.github.com/users/Brenno-Silva01/orgs",
+      "repos_url": "https://api.github.com/users/Brenno-Silva01/repos",
+      "events_url": "https://api.github.com/users/Brenno-Silva01/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Brenno-Silva01/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "f60db860f8ba10ac72c0ec0da656ef4c5ff1bda2",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commits/f60db860f8ba10ac72c0ec0da656ef4c5ff1bda2",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Usuario-Service/commit/f60db860f8ba10ac72c0ec0da656ef4c5ff1bda2"
+      }
+    ]
+  }
+]

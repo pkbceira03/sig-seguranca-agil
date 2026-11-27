@@ -1,0 +1,362 @@
+[2026-10-15 16:30:59] This is codeql dataset import -J-Xmx12630M --verbosity=progress++ --logdir=/home/runner/work/_temp/codeql_databases/javascript/log --dbscheme=/opt/hostedtoolcache/CodeQL/2.27.2/x64/codeql/javascript/semmlecode.javascript.dbscheme --threads=4 -- /home/runner/work/_temp/codeql_databases/javascript/db-javascript /home/runner/work/_temp/codeql_databases/javascript/trap/javascript
+[2026-10-15 16:30:59] Clearing disk cache since the version file /home/runner/work/_temp/codeql_databases/javascript/db-javascript/default/cache/version does not exist
+[2026-10-15 16:30:59] Tuple pool not found. Clearing relations with cached strings
+[2026-10-15 16:30:59] Trimming disk cache at /home/runner/work/_temp/codeql_databases/javascript/db-javascript/default/cache in mode clear.
+[2026-10-15 16:30:59] Sequence stamp origin is -5856953015535365309
+[2026-10-15 16:30:59] Pausing evaluation to hard-clear memory at sequence stamp o+0
+[2026-10-15 16:30:59] Unpausing evaluation
+[2026-10-15 16:30:59] Pausing evaluation to quickly trim disk at sequence stamp o+1
+[2026-10-15 16:30:59] Unpausing evaluation
+[2026-10-15 16:30:59] Pausing evaluation to zealously trim disk at sequence stamp o+2
+[2026-10-15 16:30:59] Unpausing evaluation
+[2026-10-15 16:30:59] Trimming completed (4ms): Purged everything.
+[2026-10-15 16:30:59] Scanning for files in /home/runner/work/_temp/codeql_databases/javascript/trap/javascript
+[2026-10-15 16:30:59] Found 176 TRAP files (10.02 MiB)
+[2026-10-15 16:30:59] [PROGRESS] dataset import> Importing TRAP files
+[2026-10-15 16:30:59] Importing ci.yml.trap.gz (1 of 176)
+[2026-10-15 16:30:59] Importing tcc-security-gate.yml.trap.gz (3 of 176)
+[2026-10-15 16:30:59] Importing metricas.yml.trap.gz (2 of 176)
+[2026-10-15 16:30:59] Importing release.yml.trap.gz (4 of 176)
+[2026-10-15 16:30:59] Importing eslint.config.js.trap.gz (5 of 176)
+[2026-10-15 16:30:59] Importing jest.config.cjs.trap.gz (6 of 176)
+[2026-10-15 16:30:59] Importing jest.setup.js.trap.gz (7 of 176)
+[2026-10-15 16:30:59] Importing package.json.trap.gz (8 of 176)
+[2026-10-15 16:30:59] Importing app.ts.trap.gz (9 of 176)
+[2026-10-15 16:30:59] Importing cors.ts.trap.gz (10 of 176)
+[2026-10-15 16:30:59] Importing env.ts.trap.gz (11 of 176)
+[2026-10-15 16:30:59] Importing logger.ts.trap.gz (12 of 176)
+[2026-10-15 16:30:59] Importing perfil-social.controller.ts.trap.gz (13 of 176)
+[2026-10-15 16:30:59] Importing perfil-social.routes.ts.trap.gz (14 of 176)
+[2026-10-15 16:30:59] Importing perfil-social.service.ts.trap.gz (15 of 176)
+[2026-10-15 16:30:59] Importing perfil-social.types.ts.trap.gz (16 of 176)
+[2026-10-15 16:30:59] Importing ranking.controller.ts.trap.gz (17 of 176)
+[2026-10-15 16:30:59] Importing ranking.routes.ts.trap.gz (18 of 176)
+[2026-10-15 16:30:59] Importing ranking.service.ts.trap.gz (19 of 176)
+[2026-10-15 16:30:59] Importing ranking.types.ts.trap.gz (20 of 176)
+[2026-10-15 16:30:59] Importing admin.routes.ts.trap.gz (21 of 176)
+[2026-10-15 16:30:59] Importing amizade.routes.ts.trap.gz (22 of 176)
+[2026-10-15 16:30:59] Importing auth.routes.ts.trap.gz (23 of 176)
+[2026-10-15 16:30:59] Importing dashboardAluno.routes.ts.trap.gz (24 of 176)
+[2026-10-15 16:30:59] Importing dashboardTurma.routes.ts.trap.gz (25 of 176)
+[2026-10-15 16:30:59] Importing exemplos.routes.ts.trap.gz (26 of 176)
+[2026-10-15 16:30:59] Importing ia.routes.ts.trap.gz (27 of 176)
+[2026-10-15 16:30:59] Importing index.ts.trap.gz (28 of 176)
+[2026-10-15 16:30:59] Importing inventario.routes.ts.trap.gz (29 of 176)
+[2026-10-15 16:30:59] Importing lista.routes.ts.trap.gz (30 of 176)
+[2026-10-15 16:30:59] Importing listasAlunos.routes.ts.trap.gz (31 of 176)
+[2026-10-15 16:30:59] Importing questoes.routes.ts.trap.gz (32 of 176)
+[2026-10-15 16:30:59] Importing turmas.routes.ts.trap.gz (33 of 176)
+[2026-10-15 16:30:59] Importing usuarios.routes.ts.trap.gz (34 of 176)
+[2026-10-15 16:30:59] Importing server.ts.trap.gz (35 of 176)
+[2026-10-15 16:30:59] Importing ai.client.ts.trap.gz (36 of 176)
+[2026-10-15 16:31:00] Importing backend.client.ts.trap.gz (37 of 176)
+[2026-10-15 16:31:00] Importing quiz.client.ts.trap.gz (38 of 176)
+[2026-10-15 16:31:00] Importing mensagens.ts.trap.gz (39 of 176)
+[2026-10-15 16:31:00] Importing codigos-de-erro.ts.trap.gz (40 of 176)
+[2026-10-15 16:31:00] Importing erro-aplicacao.ts.trap.gz (41 of 176)
+[2026-10-15 16:31:00] Importing autenticacao.middleware.ts.trap.gz (42 of 176)
+[2026-10-15 16:31:00] Importing proxy.middleware.ts.trap.gz (43 of 176)
+[2026-10-15 16:31:00] Importing tratamento-erros.middleware.ts.trap.gz (44 of 176)
+[2026-10-15 16:31:00] Importing api.types.ts.trap.gz (45 of 176)
+[2026-10-15 16:31:00] Importing express.d.ts.trap.gz (46 of 176)
+[2026-10-15 16:31:00] Importing headers.ts.trap.gz (47 of 176)
+[2026-10-15 16:31:00] Importing app.spec.ts.trap.gz (48 of 176)
+[2026-10-15 16:31:00] Importing ia-proxy.spec.ts.trap.gz (49 of 176)
+[2026-10-15 16:31:00] Importing auth.routes.test.ts.trap.gz (50 of 176)
+[2026-10-15 16:31:00] Importing dashboardAluno.test.ts.trap.gz (51 of 176)
+[2026-10-15 16:31:00] Importing dashboardTurma.test.ts.trap.gz (52 of 176)
+[2026-10-15 16:31:00] Importing env.spec.ts.trap.gz (53 of 176)
+[2026-10-15 16:31:00] Importing inventario.routes.test.ts.trap.gz (54 of 176)
+[2026-10-15 16:31:00] Importing lista.routes.test.ts.trap.gz (55 of 176)
+[2026-10-15 16:31:00] Importing listasAlunos.routes.test.ts.trap.gz (56 of 176)
+[2026-10-15 16:31:00] Importing middlewares.spec.ts.trap.gz (57 of 176)
+[2026-10-15 16:31:00] Importing perfil-social.test.ts.trap.gz (58 of 176)
+[2026-10-15 16:31:00] Importing questoes.routes.test.ts.trap.gz (59 of 176)
+[2026-10-15 16:31:00] Importing ranking.test.ts.trap.gz (60 of 176)
+[2026-10-15 16:31:00] Importing shared.spec.ts.trap.gz (61 of 176)
+[2026-10-15 16:31:00] Importing turmas.routes.test.ts.trap.gz (62 of 176)
+[2026-10-15 16:31:00] Importing usuarios.routes.test.ts.trap.gz (63 of 176)
+[2026-10-15 16:31:00] Importing tsconfig.build.json.trap.gz (64 of 176)
+[2026-10-15 16:31:00] Importing tsconfig.json.trap.gz (65 of 176)
+[2026-10-15 16:31:00] Importing metadata.trap.gz (66 of 176)
+[2026-10-15 16:31:00] Importing es2016.js.trap.gz (67 of 176)
+[2026-10-15 16:31:00] Importing es2017.js.trap.gz (68 of 176)
+[2026-10-15 16:31:00] Importing es3.js.trap.gz (69 of 176)
+[2026-10-15 16:31:00] Importing es5.js.trap.gz (70 of 176)
+[2026-10-15 16:31:00] Importing es6.js.trap.gz (71 of 176)
+[2026-10-15 16:31:00] Importing es6_collections.js.trap.gz (72 of 176)
+[2026-10-15 16:31:00] Importing intl.js.trap.gz (73 of 176)
+[2026-10-15 16:31:00] Importing proxy.js.trap.gz (74 of 176)
+[2026-10-15 16:31:00] Importing bdd.js.trap.gz (75 of 176)
+[2026-10-15 16:31:00] Importing jquery-3.2.js.trap.gz (76 of 176)
+[2026-10-15 16:31:00] Importing should.js.trap.gz (77 of 176)
+[2026-10-15 16:31:00] Importing vows.js.trap.gz (78 of 176)
+[2026-10-15 16:31:00] Importing assert.js.trap.gz (79 of 176)
+[2026-10-15 16:31:00] Importing assert_legacy.js.trap.gz (80 of 176)
+[2026-10-15 16:31:00] Importing buffer.js.trap.gz (81 of 176)
+[2026-10-15 16:31:00] Importing child_process.js.trap.gz (82 of 176)
+[2026-10-15 16:31:00] Importing cluster.js.trap.gz (83 of 176)
+[2026-10-15 16:31:00] Importing console.js.trap.gz (84 of 176)
+[2026-10-15 16:31:00] Importing constants.js.trap.gz (85 of 176)
+[2026-10-15 16:31:00] Importing crypto.js.trap.gz (86 of 176)
+[2026-10-15 16:31:00] Importing dgram.js.trap.gz (87 of 176)
+[2026-10-15 16:31:00] Importing dns.js.trap.gz (88 of 176)
+[2026-10-15 16:31:00] Importing domain.js.trap.gz (89 of 176)
+[2026-10-15 16:31:00] Importing events.js.trap.gz (90 of 176)
+[2026-10-15 16:31:00] Importing fs.js.trap.gz (91 of 176)
+[2026-10-15 16:31:00] Importing globals.js.trap.gz (92 of 176)
+[2026-10-15 16:31:00] Importing http.js.trap.gz (93 of 176)
+[2026-10-15 16:31:00] Importing https.js.trap.gz (94 of 176)
+[2026-10-15 16:31:00] Importing module.js.trap.gz (95 of 176)
+[2026-10-15 16:31:00] Importing net.js.trap.gz (96 of 176)
+[2026-10-15 16:31:00] Importing os.js.trap.gz (97 of 176)
+[2026-10-15 16:31:00] Importing path.js.trap.gz (98 of 176)
+[2026-10-15 16:31:00] Importing process.js.trap.gz (99 of 176)
+[2026-10-15 16:31:00] Importing punycode.js.trap.gz (100 of 176)
+[2026-10-15 16:31:00] Importing querystring.js.trap.gz (101 of 176)
+[2026-10-15 16:31:00] Importing readline.js.trap.gz (102 of 176)
+[2026-10-15 16:31:00] Importing repl.js.trap.gz (103 of 176)
+[2026-10-15 16:31:00] Importing stream.js.trap.gz (104 of 176)
+[2026-10-15 16:31:00] Importing string_decoder.js.trap.gz (105 of 176)
+[2026-10-15 16:31:00] Importing sys.js.trap.gz (106 of 176)
+[2026-10-15 16:31:00] Importing timers.js.trap.gz (107 of 176)
+[2026-10-15 16:31:00] Importing tls.js.trap.gz (108 of 176)
+[2026-10-15 16:31:00] Importing tty.js.trap.gz (109 of 176)
+[2026-10-15 16:31:00] Importing url.js.trap.gz (110 of 176)
+[2026-10-15 16:31:00] Importing util.js.trap.gz (111 of 176)
+[2026-10-15 16:31:00] Importing v8.js.trap.gz (112 of 176)
+[2026-10-15 16:31:00] Importing vm.js.trap.gz (113 of 176)
+[2026-10-15 16:31:00] Importing zlib.js.trap.gz (114 of 176)
+[2026-10-15 16:31:00] Importing jsshell.js.trap.gz (115 of 176)
+[2026-10-15 16:31:00] Importing rhino.js.trap.gz (116 of 176)
+[2026-10-15 16:31:00] Importing spidermonkey.js.trap.gz (117 of 176)
+[2026-10-15 16:31:00] Importing v8.js.trap.gz (118 of 176)
+[2026-10-15 16:31:00] Importing chrome.js.trap.gz (119 of 176)
+[2026-10-15 16:31:00] Importing fetchapi.js.trap.gz (120 of 176)
+[2026-10-15 16:31:00] Importing fileapi.js.trap.gz (121 of 176)
+[2026-10-15 16:31:00] Importing flash.js.trap.gz (122 of 176)
+[2026-10-15 16:31:00] Importing gecko_css.js.trap.gz (123 of 176)
+[2026-10-15 16:31:00] Importing gecko_dom.js.trap.gz (124 of 176)
+[2026-10-15 16:31:00] Importing gecko_event.js.trap.gz (125 of 176)
+[2026-10-15 16:31:00] Importing gecko_ext.js.trap.gz (126 of 176)
+[2026-10-15 16:31:00] Importing gecko_xml.js.trap.gz (127 of 176)
+[2026-10-15 16:31:00] Importing html5.js.trap.gz (128 of 176)
+[2026-10-15 16:31:00] Importing ie_css.js.trap.gz (129 of 176)
+[2026-10-15 16:31:00] Importing ie_dom.js.trap.gz (130 of 176)
+[2026-10-15 16:31:00] Importing ie_event.js.trap.gz (131 of 176)
+[2026-10-15 16:31:00] Importing ie_vml.js.trap.gz (132 of 176)
+[2026-10-15 16:31:00] Importing intl.js.trap.gz (133 of 176)
+[2026-10-15 16:31:00] Importing iphone.js.trap.gz (134 of 176)
+[2026-10-15 16:31:00] Importing mediasource.js.trap.gz (135 of 176)
+[2026-10-15 16:31:00] Importing page_visibility.js.trap.gz (136 of 176)
+[2026-10-15 16:31:00] Importing streamsapi.js.trap.gz (137 of 176)
+[2026-10-15 16:31:00] Importing url.js.trap.gz (138 of 176)
+[2026-10-15 16:31:00] Importing w3c_anim_timing.js.trap.gz (139 of 176)
+[2026-10-15 16:31:00] Importing w3c_batterystatus.js.trap.gz (140 of 176)
+[2026-10-15 16:31:00] Importing w3c_css.js.trap.gz (141 of 176)
+[2026-10-15 16:31:00] Importing w3c_css3d.js.trap.gz (142 of 176)
+[2026-10-15 16:31:00] Importing w3c_device_sensor_event.js.trap.gz (143 of 176)
+[2026-10-15 16:31:00] Importing w3c_dom1.js.trap.gz (144 of 176)
+[2026-10-15 16:31:00] Importing w3c_dom2.js.trap.gz (145 of 176)
+[2026-10-15 16:31:00] Importing w3c_dom3.js.trap.gz (146 of 176)
+[2026-10-15 16:31:00] Importing w3c_dom4.js.trap.gz (147 of 176)
+[2026-10-15 16:31:00] Importing w3c_elementtraversal.js.trap.gz (148 of 176)
+[2026-10-15 16:31:00] Importing w3c_encoding.js.trap.gz (149 of 176)
+[2026-10-15 16:31:00] Importing w3c_event.js.trap.gz (150 of 176)
+[2026-10-15 16:31:00] Importing w3c_event3.js.trap.gz (151 of 176)
+[2026-10-15 16:31:00] Importing w3c_gamepad.js.trap.gz (152 of 176)
+[2026-10-15 16:31:00] Importing w3c_geolocation.js.trap.gz (153 of 176)
+[2026-10-15 16:31:00] Importing w3c_indexeddb.js.trap.gz (154 of 176)
+[2026-10-15 16:31:00] Importing w3c_midi.js.trap.gz (155 of 176)
+[2026-10-15 16:31:00] Importing w3c_navigation_timing.js.trap.gz (156 of 176)
+[2026-10-15 16:31:00] Importing w3c_permissions.js.trap.gz (157 of 176)
+[2026-10-15 16:31:00] Importing w3c_pointer_events.js.trap.gz (158 of 176)
+[2026-10-15 16:31:00] Importing w3c_requestidlecallback.js.trap.gz (160 of 176)
+[2026-10-15 16:31:00] Importing w3c_range.js.trap.gz (159 of 176)
+[2026-10-15 16:31:00] Importing w3c_rtc.js.trap.gz (161 of 176)
+[2026-10-15 16:31:00] Importing w3c_screen_orientation.js.trap.gz (162 of 176)
+[2026-10-15 16:31:00] Importing w3c_selectors.js.trap.gz (163 of 176)
+[2026-10-15 16:31:00] Importing w3c_serviceworker.js.trap.gz (164 of 176)
+[2026-10-15 16:31:00] Importing w3c_touch_event.js.trap.gz (165 of 176)
+[2026-10-15 16:31:00] Importing w3c_webcrypto.js.trap.gz (166 of 176)
+[2026-10-15 16:31:00] Importing w3c_xml.js.trap.gz (167 of 176)
+[2026-10-15 16:31:00] Importing webgl.js.trap.gz (168 of 176)
+[2026-10-15 16:31:00] Importing webkit_css.js.trap.gz (169 of 176)
+[2026-10-15 16:31:00] Importing webkit_dom.js.trap.gz (170 of 176)
+[2026-10-15 16:31:00] Importing webkit_event.js.trap.gz (171 of 176)
+[2026-10-15 16:31:00] Importing webkit_notifications.js.trap.gz (172 of 176)
+[2026-10-15 16:31:00] Importing webkit_usercontent.js.trap.gz (173 of 176)
+[2026-10-15 16:31:00] Importing webstorage.js.trap.gz (174 of 176)
+[2026-10-15 16:31:00] Importing whatwg_encoding.js.trap.gz (175 of 176)
+[2026-10-15 16:31:00] Importing window.js.trap.gz (176 of 176)
+[2026-10-15 16:31:00] [PROGRESS] dataset import> Merging relations
+[2026-10-15 16:31:00] Merging 4 fragments for 'containerparent'.
+[2026-10-15 16:31:00] Merging 4 fragments for 'folders'.
+[2026-10-15 16:31:00] Merging 4 fragments for 'files'.
+[2026-10-15 16:31:00] Merging 4 fragments for 'locations_default'.
+[2026-10-15 16:31:00] Merged 532 bytes for 'containerparent'.
+[2026-10-15 16:31:00] Merging 4 fragments for 'hasLocation'.
+[2026-10-15 16:31:00] Merged 639 bytes for 'files'.
+[2026-10-15 16:31:00] Merged 135 bytes for 'folders'.
+[2026-10-15 16:31:00] Merging 4 fragments for 'yaml_scalars'.
+[2026-10-15 16:31:00] Merging 4 fragments for 'extraction_data'.
+[2026-10-15 16:31:00] Merged 763 bytes for 'extraction_data'.
+[2026-10-15 16:31:00] Merging 4 fragments for 'yaml'.
+[2026-10-15 16:31:00] Merged 1860 bytes (1.82 KiB) for 'yaml_scalars'.
+[2026-10-15 16:31:00] Merging 4 fragments for 'yaml_locations'.
+[2026-10-15 16:31:00] Merged 1678 bytes (1.64 KiB) for 'yaml_locations'.
+[2026-10-15 16:31:00] Merging 4 fragments for 'filetype'.
+[2026-10-15 16:31:00] Merged 367 bytes for 'filetype'.
+[2026-10-15 16:31:00] Merging 4 fragments for 'extraction_time'.
+[2026-10-15 16:31:00] Merged 4804 bytes (4.69 KiB) for 'yaml'.
+[2026-10-15 16:31:00] Merging 4 fragments for 'numlines'.
+[2026-10-15 16:31:00] Merged 2205 bytes (2.15 KiB) for 'numlines'.
+[2026-10-15 16:31:00] Merging 4 fragments for 'scopes'.
+[2026-10-15 16:31:00] Merged 21486 bytes (20.98 KiB) for 'extraction_time'.
+[2026-10-15 16:31:00] Merging 4 fragments for 'comments'.
+[2026-10-15 16:31:00] Merged 5393 bytes (5.27 KiB) for 'scopes'.
+[2026-10-15 16:31:00] Merging 4 fragments for 'indentation'.
+[2026-10-15 16:31:00] Merged 44118 bytes (43.08 KiB) for 'comments'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'tokeninfo'.
+[2026-10-15 16:31:01] Merged 33034 bytes (32.26 KiB) for 'indentation'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'next_token'.
+[2026-10-15 16:31:01] Merged 22546 bytes (22.02 KiB) for 'next_token'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'jsdoc'.
+[2026-10-15 16:31:01] Merged 22358 bytes (21.83 KiB) for 'jsdoc'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'jsdoc_tags'.
+[2026-10-15 16:31:01] Merged 111046 bytes (108.44 KiB) for 'jsdoc_tags'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'jsdoc_errors'.
+[2026-10-15 16:31:01] Merged 1319 bytes (1.29 KiB) for 'jsdoc_errors'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'toplevels'.
+[2026-10-15 16:31:01] Merged 338 bytes for 'toplevels'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'variables'.
+[2026-10-15 16:31:01] Merged 57465 bytes (56.12 KiB) for 'variables'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'scopenodes'.
+[2026-10-15 16:31:01] Merged 10048 bytes (9.81 KiB) for 'scopenodes'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'scopenesting'.
+[2026-10-15 16:31:01] Merged 7099 bytes (6.93 KiB) for 'scopenesting'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'is_module'.
+[2026-10-15 16:31:01] Merged 183 bytes for 'is_module'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'stmts'.
+[2026-10-15 16:31:01] Merged 126324 bytes (123.36 KiB) for 'stmts'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'stmt_containers'.
+[2026-10-15 16:31:01] Merged 57342 bytes (56.00 KiB) for 'stmt_containers'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'exprs'.
+[2026-10-15 16:31:01] Merged 504496 bytes (492.67 KiB) for 'exprs'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'enclosing_stmt'.
+[2026-10-15 16:31:01] Merged 703685 bytes (687.19 KiB) for 'tokeninfo'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'expr_containers'.
+[2026-10-15 16:31:01] Merged 116824 bytes (114.09 KiB) for 'enclosing_stmt'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'literals'.
+[2026-10-15 16:31:01] Merged 93688 bytes (91.49 KiB) for 'literals'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'bind'.
+[2026-10-15 16:31:01] Merged 1777600 bytes (1.70 MiB) for 'locations_default'.
+[2026-10-15 16:31:01] Merged 28691 bytes (28.02 KiB) for 'bind'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'properties'.
+[2026-10-15 16:31:01] Merged 6862 bytes (6.70 KiB) for 'properties'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'regexp_const_value'.
+[2026-10-15 16:31:01] Merged 4052 bytes (3.96 KiB) for 'regexp_const_value'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'array_size'.
+[2026-10-15 16:31:01] Merged 333 bytes for 'array_size'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'is_capture'.
+[2026-10-15 16:31:01] Merged 74 bytes for 'is_capture'.
+[2026-10-15 16:31:01] Merging 3 fragments for 'is_greedy'.
+[2026-10-15 16:31:01] Merged 166783 bytes (162.87 KiB) for 'expr_containers'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'entry_cfg_node'.
+[2026-10-15 16:31:01] Merged 63 bytes for 'is_greedy'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'exit_cfg_node'.
+[2026-10-15 16:31:01] Merged 10869 bytes (10.61 KiB) for 'exit_cfg_node'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'successor'.
+[2026-10-15 16:31:01] Merged 10868 bytes (10.61 KiB) for 'entry_cfg_node'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'is_nodejs'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'regexpterm'.
+[2026-10-15 16:31:01] Merged 90 bytes for 'is_nodejs'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'is_es2015_module'.
+[2026-10-15 16:31:01] Merged 109 bytes for 'is_es2015_module'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'local_type_names'.
+[2026-10-15 16:31:01] Merged 10432 bytes (10.19 KiB) for 'regexpterm'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'local_namespace_names'.
+[2026-10-15 16:31:01] Merged 1229 bytes (1.20 KiB) for 'local_type_names'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'decl'.
+[2026-10-15 16:31:01] Merged 1057 bytes (1.03 KiB) for 'local_namespace_names'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'typedecl'.
+[2026-10-15 16:31:01] Merged 831 bytes for 'typedecl'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'namespacedecl'.
+[2026-10-15 16:31:01] Merged 718 bytes for 'namespacedecl'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'is_arguments_object'.
+[2026-10-15 16:31:01] Merged 15735 bytes (15.37 KiB) for 'decl'.
+[2026-10-15 16:31:01] Merging 3 fragments for 'is_method'.
+[2026-10-15 16:31:01] Merged 68 bytes for 'is_method'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'guard_node'.
+[2026-10-15 16:31:01] Merged 729 bytes for 'guard_node'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'jsdoc_tag_descriptions'.
+[2026-10-15 16:31:01] Merged 7762 bytes (7.58 KiB) for 'jsdoc_tag_descriptions'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'jsdoc_tag_names'.
+[2026-10-15 16:31:01] Merged 4145 bytes (4.05 KiB) for 'is_arguments_object'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'has_type_keyword'.
+[2026-10-15 16:31:01] Merged 15614 bytes (15.25 KiB) for 'jsdoc_tag_names'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'typeexprs'.
+[2026-10-15 16:31:01] Merged 72 bytes for 'has_type_keyword'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'is_abstract_member'.
+[2026-10-15 16:31:01] Merged 227 bytes for 'is_abstract_member'.
+[2026-10-15 16:31:01] Merging 3 fragments for 'is_optional_member'.
+[2026-10-15 16:31:01] Merged 5658 bytes (5.53 KiB) for 'typeexprs'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'typebind'.
+[2026-10-15 16:31:01] Merged 57 bytes for 'is_optional_member'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'is_async'.
+[2026-10-15 16:31:01] Merged 193 bytes for 'is_async'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'isOptionalChaining'.
+[2026-10-15 16:31:01] Merged 511 bytes for 'typebind'.
+[2026-10-15 16:31:01] Merging 3 fragments for 'has_private_keyword'.
+[2026-10-15 16:31:01] Merged 45 bytes for 'isOptionalChaining'.
+[2026-10-15 16:31:01] Merging 1 fragment for 'has_readonly_keyword'.
+[2026-10-15 16:31:01] Merged 46 bytes for 'has_private_keyword'.
+[2026-10-15 16:31:01] Merging 1 fragment for 'parameter_fields'.
+[2026-10-15 16:31:01] Merged 47 bytes for 'parameter_fields'.
+[2026-10-15 16:31:01] Merging 1 fragment for 'has_public_keyword'.
+[2026-10-15 16:31:01] Merged 23 bytes for 'has_public_keyword'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'namespacebind'.
+[2026-10-15 16:31:01] Merged 53 bytes for 'namespacebind'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'jsdoc_type_exprs'.
+[2026-10-15 16:31:01] Merged 27 bytes for 'has_readonly_keyword'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'jsdoc_prefix_qualifier'.
+[2026-10-15 16:31:01] Merged 1963 bytes (1.92 KiB) for 'jsdoc_prefix_qualifier'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'jsdoc_record_field_name'.
+[2026-10-15 16:31:01] Merged 1663 bytes (1.62 KiB) for 'jsdoc_record_field_name'.
+[2026-10-15 16:31:01] Merging 3 fragments for 'jsdoc_has_new_parameter'.
+[2026-10-15 16:31:01] Merged 134652 bytes (131.50 KiB) for 'jsdoc_type_exprs'.
+[2026-10-15 16:31:01] Merging 4 fragments for 'is_externs'.
+[2026-10-15 16:31:01] Merged 35 bytes for 'jsdoc_has_new_parameter'.
+[2026-10-15 16:31:01] Merging 2 fragments for 'json'.
+[2026-10-15 16:31:01] Merged 562 bytes for 'json'.
+[2026-10-15 16:31:01] Merging 2 fragments for 'json_locations'.
+[2026-10-15 16:31:01] Merged 229 bytes for 'is_externs'.
+[2026-10-15 16:31:01] Merging 2 fragments for 'json_literals'.
+[2026-10-15 16:31:01] Merged 248 bytes for 'json_locations'.
+[2026-10-15 16:31:01] Merging 2 fragments for 'json_properties'.
+[2026-10-15 16:31:01] Merged 337 bytes for 'json_literals'.
+[2026-10-15 16:31:01] Merging 1 fragment for 'is_optional_parameter_declaration'.
+[2026-10-15 16:31:01] Merged 267 bytes for 'json_properties'.
+[2026-10-15 16:31:01] Merging 1 fragment for 'is_computed'.
+[2026-10-15 16:31:01] Merged 21 bytes for 'is_optional_parameter_declaration'.
+[2026-10-15 16:31:01] Merging 1 fragment for 'sourceLocationPrefix'.
+[2026-10-15 16:31:01] Merged 25 bytes for 'is_computed'.
+[2026-10-15 16:31:01] Merging 1 fragment for 'has_declare_keyword'.
+[2026-10-15 16:31:01] Merged 21 bytes for 'has_declare_keyword'.
+[2026-10-15 16:31:01] Merging 1 fragment for 'jump_targets'.
+[2026-10-15 16:31:01] Merged 33 bytes for 'jump_targets'.
+[2026-10-15 16:31:01] Merged 17 bytes for 'sourceLocationPrefix'.
+[2026-10-15 16:31:01] Merged 208684 bytes (203.79 KiB) for 'successor'.
+[2026-10-15 16:31:01] Merged 683411 bytes (667.39 KiB) for 'hasLocation'.
+[2026-10-15 16:31:01] Saving string and id pools to disk.
+[2026-10-15 16:31:01] Finished importing TRAP files.
+[2026-10-15 16:31:01] Read 52.46 MiB of uncompressed TRAP data.
+[2026-10-15 16:31:01] Uncompressed relation data size: 16.15 MiB
+[2026-10-15 16:31:01] Relation data size: 4.82 MiB (merge rate: 5.42 MiB/s)
+[2026-10-15 16:31:01] String pool size: 4.78 MiB
+[2026-10-15 16:31:01] ID pool size: 13.00 MiB
+[2026-10-15 16:31:01] [PROGRESS] dataset import> Finished writing database (relations: 4.82 MiB; string pool: 4.78 MiB).
+[2026-10-15 16:31:01] Pausing evaluation to close the cache at sequence stamp o+561
+[2026-10-15 16:31:01] The disk cache is freshly trimmed; leave it be.
+[2026-10-15 16:31:01] Unpausing evaluation
+[2026-10-15 16:31:01] Terminating normally.

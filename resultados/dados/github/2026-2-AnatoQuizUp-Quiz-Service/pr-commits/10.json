@@ -1,0 +1,417 @@
+[
+  {
+    "sha": "647464f941ed29062565c9877639fd85f90a3e40",
+    "node_id": "C_kwDOUnP_bdoAKDY0NzQ2NGY5NDFlZDI5MDYyNTY1Yzk4Nzc2MzlmZDg1ZjkwYTNlNDA",
+    "commit": {
+      "author": {
+        "name": "Henrique Carvalho",
+        "email": "hc.neves04@gmail.com",
+        "date": "2026-10-12T18:11:13Z"
+      },
+      "committer": {
+        "name": "Henrique Carvalho",
+        "email": "hc.neves04@gmail.com",
+        "date": "2026-10-12T18:13:17Z"
+      },
+      "message": "feat: adiciona rodadas de quiz e progressão por XP\n\nSubstitui o modo de treino infinito por rodadas finitas de até 10 questões, ou todas as disponíveis quando o tema tiver menos. As respostas passam a ser vinculadas à rodada, e ao concluí-la o servidor concede XP: um valor base por questão mais um bônus por acerto conforme a dificuldade, com um campo reservado para bônus de power-up. A conclusão é idempotente, então repetir a requisição nunca concede XP duas vezes para a mesma rodada. Adiciona as tabelas de tentativa, progresso e transações de XP, os endpoints para iniciar e concluir a rodada e para consultar o nível e o histórico de XP do aluno, e passa a ordenar o ranking de alunos pelo XP acumulado, mantendo os acertos como critério de desempate.\n\nRefs: fga-eps-mds/2026-2-AnatoQuizUp-Doc#63\nCo-authored-by: Rafael Melo <rafael.matuda10@gmail.com>",
+      "tree": {
+        "sha": "f4cfdebddeee773eb5bb6c74108d54b668c1535f",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/trees/f4cfdebddeee773eb5bb6c74108d54b668c1535f"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/commits/647464f941ed29062565c9877639fd85f90a3e40",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/647464f941ed29062565c9877639fd85f90a3e40",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/647464f941ed29062565c9877639fd85f90a3e40",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/647464f941ed29062565c9877639fd85f90a3e40/comments",
+    "author": {
+      "login": "henriquecarv3",
+      "id": 134213039,
+      "node_id": "U_kgDOB__trw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134213039?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/henriquecarv3",
+      "html_url": "https://github.com/henriquecarv3",
+      "followers_url": "https://api.github.com/users/henriquecarv3/followers",
+      "following_url": "https://api.github.com/users/henriquecarv3/following{/other_user}",
+      "gists_url": "https://api.github.com/users/henriquecarv3/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/henriquecarv3/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/henriquecarv3/subscriptions",
+      "organizations_url": "https://api.github.com/users/henriquecarv3/orgs",
+      "repos_url": "https://api.github.com/users/henriquecarv3/repos",
+      "events_url": "https://api.github.com/users/henriquecarv3/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/henriquecarv3/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "henriquecarv3",
+      "id": 134213039,
+      "node_id": "U_kgDOB__trw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134213039?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/henriquecarv3",
+      "html_url": "https://github.com/henriquecarv3",
+      "followers_url": "https://api.github.com/users/henriquecarv3/followers",
+      "following_url": "https://api.github.com/users/henriquecarv3/following{/other_user}",
+      "gists_url": "https://api.github.com/users/henriquecarv3/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/henriquecarv3/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/henriquecarv3/subscriptions",
+      "organizations_url": "https://api.github.com/users/henriquecarv3/orgs",
+      "repos_url": "https://api.github.com/users/henriquecarv3/repos",
+      "events_url": "https://api.github.com/users/henriquecarv3/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/henriquecarv3/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "d46201826bf044480f4dee0af43ad3378c101308",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/d46201826bf044480f4dee0af43ad3378c101308",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/d46201826bf044480f4dee0af43ad3378c101308"
+      }
+    ]
+  },
+  {
+    "sha": "f3dfb416d890d1f3b418f318c7dbb1502a9f172a",
+    "node_id": "C_kwDOUnP_bdoAKGYzZGZiNDE2ZDg5MGQxZjNiNDE4ZjMxOGM3ZGJiMTUwMmE5ZjE3MmE",
+    "commit": {
+      "author": {
+        "name": "Henrique Carvalho",
+        "email": "hc.neves04@gmail.com",
+        "date": "2026-10-12T19:35:50Z"
+      },
+      "committer": {
+        "name": "Henrique Carvalho",
+        "email": "hc.neves04@gmail.com",
+        "date": "2026-10-12T19:35:50Z"
+      },
+      "message": "fix: usa gerador do crypto no sorteio das questões da rodada\n\nSubstitui Math.random por randomInt do módulo crypto do Node no embaralhamento das questões da rodada de quiz, atendendo à regra de segurança do SonarQube que reprovou o quality gate do PR.\n\nRefs: fga-eps-mds/2026-2-AnatoQuizUp-Doc#63",
+      "tree": {
+        "sha": "98faa57f8e211fc7fa873669308c87b72fd6f4f9",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/trees/98faa57f8e211fc7fa873669308c87b72fd6f4f9"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/commits/f3dfb416d890d1f3b418f318c7dbb1502a9f172a",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/f3dfb416d890d1f3b418f318c7dbb1502a9f172a",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/f3dfb416d890d1f3b418f318c7dbb1502a9f172a",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/f3dfb416d890d1f3b418f318c7dbb1502a9f172a/comments",
+    "author": {
+      "login": "henriquecarv3",
+      "id": 134213039,
+      "node_id": "U_kgDOB__trw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134213039?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/henriquecarv3",
+      "html_url": "https://github.com/henriquecarv3",
+      "followers_url": "https://api.github.com/users/henriquecarv3/followers",
+      "following_url": "https://api.github.com/users/henriquecarv3/following{/other_user}",
+      "gists_url": "https://api.github.com/users/henriquecarv3/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/henriquecarv3/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/henriquecarv3/subscriptions",
+      "organizations_url": "https://api.github.com/users/henriquecarv3/orgs",
+      "repos_url": "https://api.github.com/users/henriquecarv3/repos",
+      "events_url": "https://api.github.com/users/henriquecarv3/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/henriquecarv3/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "henriquecarv3",
+      "id": 134213039,
+      "node_id": "U_kgDOB__trw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134213039?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/henriquecarv3",
+      "html_url": "https://github.com/henriquecarv3",
+      "followers_url": "https://api.github.com/users/henriquecarv3/followers",
+      "following_url": "https://api.github.com/users/henriquecarv3/following{/other_user}",
+      "gists_url": "https://api.github.com/users/henriquecarv3/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/henriquecarv3/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/henriquecarv3/subscriptions",
+      "organizations_url": "https://api.github.com/users/henriquecarv3/orgs",
+      "repos_url": "https://api.github.com/users/henriquecarv3/repos",
+      "events_url": "https://api.github.com/users/henriquecarv3/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/henriquecarv3/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "647464f941ed29062565c9877639fd85f90a3e40",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/647464f941ed29062565c9877639fd85f90a3e40",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/647464f941ed29062565c9877639fd85f90a3e40"
+      }
+    ]
+  },
+  {
+    "sha": "3f8f4030d1a265d6d50b240dff49b3506bd02627",
+    "node_id": "C_kwDOUnP_bdoAKDNmOGY0MDMwZDFhMjY1ZDZkNTBiMjQwZGZmNDliMzUwNmJkMDI2Mjc",
+    "commit": {
+      "author": {
+        "name": "copilot-swe-agent[bot]",
+        "email": "198982749+Copilot@users.noreply.github.com",
+        "date": "2026-10-16T02:19:22Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-10-16T02:19:22Z"
+      },
+      "message": "fix(ci): serializa testes no job SAST SonarCloud\n\nCo-authored-by: leticiatmartins <86434947+leticiatmartins@users.noreply.github.com>",
+      "tree": {
+        "sha": "7f836b449a354787c21fd9c092cc72dcde4853d1",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/trees/7f836b449a354787c21fd9c092cc72dcde4853d1"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/commits/3f8f4030d1a265d6d50b240dff49b3506bd02627",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq0YmqCRC1aQ7uu5UhlAAA3rcQAGPyJ5gyPZYM8bJFa5yjm23C\nknJ2ONdJhdG51McNvoMugZuDVBmZPim6uU/HzDadO04nZWbclP3LT7vzfi9gsx/8\ny3AVqb2sHbSq4jiJ5R3jj73b73nRKpBepwrKz4CCdFXiJojDuOoOwbHs5g44C0LW\nhf6kR1WgqEOmgATCXCEIlUZR6gT8qRkJfHW9PRp8sXMZIKDjZfSSyWAeETDqTdcT\ncgLA7E3MblBfM8yMAl4ZapEsXMMetfXD5s0mVL+58m2V3jTC5Tftp0gYfGaGbTtB\nnOKCuo8mJYdHxHtTQyBFD1TKP/EFI2bmMIa2ExGQ4kD+EvFPtuLMZpE88JpTHXWg\ngJaQhKmdhfV7fe3lhAuBK6Tz4nRSmvZhQkpDAZrBC0kTg1AbGL6d8SXJLDI4T4dE\n9bhb74fkthYAqnwfrWmc19eKjU/KZS1Hj3vKqWQn9Pxw63HAoFi1crgM8qowrBJP\nh5mScCvwd79m5qL4Ydfd6q8Q3xJ5x19FCf5r0tX9qyrdWpxfGBiFLa7l58KiTK2j\nzIZ9K1oIkEj0sMlj/lUYNgiYqqq97rAqNDqvHysPM6I0XKJj0GIk2LgetqbgnQry\nCdCU1UAnTqgSfsSSLscie9eaLeN42L54Mto5loYSMmemY/1OeEG5sJ7TwT/2FNoU\nar2NDhC6PeOFCdik3bSj\n=C88E\n-----END PGP SIGNATURE-----",
+        "payload": "tree 7f836b449a354787c21fd9c092cc72dcde4853d1\nparent f3dfb416d890d1f3b418f318c7dbb1502a9f172a\nauthor copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com> 1792117162 +0000\ncommitter GitHub <noreply@github.com> 1792117162 +0000\n\nfix(ci): serializa testes no job SAST SonarCloud\n\nCo-authored-by: leticiatmartins <86434947+leticiatmartins@users.noreply.github.com>\n",
+        "verified_at": "2026-10-16T02:19:24Z"
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/3f8f4030d1a265d6d50b240dff49b3506bd02627",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/3f8f4030d1a265d6d50b240dff49b3506bd02627",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/3f8f4030d1a265d6d50b240dff49b3506bd02627/comments",
+    "author": {
+      "login": "Copilot",
+      "id": 198982749,
+      "node_id": "BOT_kgDOC9w8XQ",
+      "avatar_url": "https://avatars.githubusercontent.com/in/1143301?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Copilot",
+      "html_url": "https://github.com/apps/copilot-swe-agent",
+      "followers_url": "https://api.github.com/users/Copilot/followers",
+      "following_url": "https://api.github.com/users/Copilot/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Copilot/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Copilot/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Copilot/subscriptions",
+      "organizations_url": "https://api.github.com/users/Copilot/orgs",
+      "repos_url": "https://api.github.com/users/Copilot/repos",
+      "events_url": "https://api.github.com/users/Copilot/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Copilot/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "f3dfb416d890d1f3b418f318c7dbb1502a9f172a",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/f3dfb416d890d1f3b418f318c7dbb1502a9f172a",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/f3dfb416d890d1f3b418f318c7dbb1502a9f172a"
+      }
+    ]
+  },
+  {
+    "sha": "7596093d9ef53687a07d6ca8621ccac940361f8f",
+    "node_id": "C_kwDOUnP_bdoAKDc1OTYwOTNkOWVmNTM2ODdhMDdkNmNhODYyMWNjYWM5NDAzNjFmOGY",
+    "commit": {
+      "author": {
+        "name": "copilot-swe-agent[bot]",
+        "email": "198982749+Copilot@users.noreply.github.com",
+        "date": "2026-10-16T02:26:27Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-10-16T02:26:27Z"
+      },
+      "message": "fix: stabilize SCA gate by auditing production lockfile\n\nCo-authored-by: leticiatmartins <86434947+leticiatmartins@users.noreply.github.com>",
+      "tree": {
+        "sha": "94ec219379c905b9d46b24a398d1469aea7e3370",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/trees/94ec219379c905b9d46b24a398d1469aea7e3370"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/commits/7596093d9ef53687a07d6ca8621ccac940361f8f",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq0YtUCRC1aQ7uu5UhlAAAdPsQAI6O+81VtZMdhvvLFKnnzj9y\nX/z4dP1nCgY1vMPzhDuubguYZl7zkdosB7eP0ZQs26HSLO5Nv+ody4PqFBBK2U+t\nlkesq59MnmoaRZUty8pgRIt+G8HPDFNX4O3Y7VYoew3IT2rCTVRb1iDdxeIx7vUw\nKumz+B2YFPJoDIju8Br0R6DUJdSTZXxJkGX1uvQILgv/vt1ucbehD9X1AUey7wng\ncEFtID8XYs1WX9eH5EZ0ho740/jRXlYZST/VlcjUi3SKEASCJKXcHQuPSdk6JK9N\nscMY8zphF0gHsDsAKBnn4cr8GDn8/PniPTc5HArYYTW7e3zHqmrQwgUpVayp9l4C\n5ZZqH4XZ37VeEdnxlHzQCvJ0mFkAgh6bE7gtYLvjLGM5t316/VK+MbO5aQ7oXjqs\n4lu0k5zxzmj+bt0QDgOAnZowEdYoOckR7BqL2NcZ2MZd4vTn66qeIFOkWIDey5ow\n8jLe/j2iFbMIgyzUx+FOyDFoF6svgT3bVQOMu8vQDOVymV0g3YfPqDtBbXzokHFJ\nHMDMU3PPSnwP4erpTRNzgKmMco/pbUe+7xnRv0US0AvJEfjSQvNAVQEJRcOUpbRf\n8HNfggR9yDl5ZzPyxp/EC29EPnMf9wq7r0I0dBPzahxKEmjAhmlpB6LLW3qQg2an\nYC8AaLENxtApZC3DGz8l\n=yy4h\n-----END PGP SIGNATURE-----",
+        "payload": "tree 94ec219379c905b9d46b24a398d1469aea7e3370\nparent 3f8f4030d1a265d6d50b240dff49b3506bd02627\nauthor copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com> 1792117587 +0000\ncommitter GitHub <noreply@github.com> 1792117587 +0000\n\nfix: stabilize SCA gate by auditing production lockfile\n\nCo-authored-by: leticiatmartins <86434947+leticiatmartins@users.noreply.github.com>\n",
+        "verified_at": "2026-10-16T02:26:29Z"
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/7596093d9ef53687a07d6ca8621ccac940361f8f",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/7596093d9ef53687a07d6ca8621ccac940361f8f",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/7596093d9ef53687a07d6ca8621ccac940361f8f/comments",
+    "author": {
+      "login": "Copilot",
+      "id": 198982749,
+      "node_id": "BOT_kgDOC9w8XQ",
+      "avatar_url": "https://avatars.githubusercontent.com/in/1143301?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Copilot",
+      "html_url": "https://github.com/apps/copilot-swe-agent",
+      "followers_url": "https://api.github.com/users/Copilot/followers",
+      "following_url": "https://api.github.com/users/Copilot/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Copilot/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Copilot/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Copilot/subscriptions",
+      "organizations_url": "https://api.github.com/users/Copilot/orgs",
+      "repos_url": "https://api.github.com/users/Copilot/repos",
+      "events_url": "https://api.github.com/users/Copilot/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Copilot/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "3f8f4030d1a265d6d50b240dff49b3506bd02627",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/3f8f4030d1a265d6d50b240dff49b3506bd02627",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/3f8f4030d1a265d6d50b240dff49b3506bd02627"
+      }
+    ]
+  },
+  {
+    "sha": "a04d0120870c5c07aaeb3731614d413229542282",
+    "node_id": "C_kwDOUnP_bdoAKGEwNGQwMTIwODcwYzVjMDdhYWViMzczMTYxNGQ0MTMyMjk1NDIyODI",
+    "commit": {
+      "author": {
+        "name": "Henrique Carvalho",
+        "email": "hc.neves04@gmail.com",
+        "date": "2026-10-16T02:39:17Z"
+      },
+      "committer": {
+        "name": "Henrique Carvalho",
+        "email": "hc.neves04@gmail.com",
+        "date": "2026-10-16T02:39:17Z"
+      },
+      "message": "Merge remote-tracking branch 'origin/main' into feature/63-xp-nivel-quiz\n\n# Conflicts:\n#\t.github/workflows/tcc-security-gate.yml\n#\tpackage-lock.json",
+      "tree": {
+        "sha": "05c0bdd91158c0c129ad69d1f96fc0e8bfb76acf",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/trees/05c0bdd91158c0c129ad69d1f96fc0e8bfb76acf"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/git/commits/a04d0120870c5c07aaeb3731614d413229542282",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/a04d0120870c5c07aaeb3731614d413229542282",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/a04d0120870c5c07aaeb3731614d413229542282",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/a04d0120870c5c07aaeb3731614d413229542282/comments",
+    "author": {
+      "login": "henriquecarv3",
+      "id": 134213039,
+      "node_id": "U_kgDOB__trw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134213039?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/henriquecarv3",
+      "html_url": "https://github.com/henriquecarv3",
+      "followers_url": "https://api.github.com/users/henriquecarv3/followers",
+      "following_url": "https://api.github.com/users/henriquecarv3/following{/other_user}",
+      "gists_url": "https://api.github.com/users/henriquecarv3/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/henriquecarv3/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/henriquecarv3/subscriptions",
+      "organizations_url": "https://api.github.com/users/henriquecarv3/orgs",
+      "repos_url": "https://api.github.com/users/henriquecarv3/repos",
+      "events_url": "https://api.github.com/users/henriquecarv3/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/henriquecarv3/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "henriquecarv3",
+      "id": 134213039,
+      "node_id": "U_kgDOB__trw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134213039?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/henriquecarv3",
+      "html_url": "https://github.com/henriquecarv3",
+      "followers_url": "https://api.github.com/users/henriquecarv3/followers",
+      "following_url": "https://api.github.com/users/henriquecarv3/following{/other_user}",
+      "gists_url": "https://api.github.com/users/henriquecarv3/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/henriquecarv3/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/henriquecarv3/subscriptions",
+      "organizations_url": "https://api.github.com/users/henriquecarv3/orgs",
+      "repos_url": "https://api.github.com/users/henriquecarv3/repos",
+      "events_url": "https://api.github.com/users/henriquecarv3/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/henriquecarv3/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "7596093d9ef53687a07d6ca8621ccac940361f8f",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/7596093d9ef53687a07d6ca8621ccac940361f8f",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/7596093d9ef53687a07d6ca8621ccac940361f8f"
+      },
+      {
+        "sha": "39a927915c1fd88d4f14a190eb87cc46743e0c70",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commits/39a927915c1fd88d4f14a190eb87cc46743e0c70",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Quiz-Service/commit/39a927915c1fd88d4f14a190eb87cc46743e0c70"
+      }
+    ]
+  }
+]

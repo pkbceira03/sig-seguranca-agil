@@ -1,0 +1,171 @@
+[
+  {
+    "sha": "d765703740ef77f3b993366f256a121357ab07c3",
+    "node_id": "C_kwDOUnPV-NoAKGQ3NjU3MDM3NDBlZjc3ZjNiOTkzMzY2ZjI1NmExMjEzNTdhYjA3YzM",
+    "commit": {
+      "author": {
+        "name": "Henrique Carvalho",
+        "email": "hc.neves04@gmail.com",
+        "date": "2026-10-12T19:01:17Z"
+      },
+      "committer": {
+        "name": "Henrique Carvalho",
+        "email": "hc.neves04@gmail.com",
+        "date": "2026-10-12T19:02:27Z"
+      },
+      "message": "feat: adiciona rodadas finitas de quiz, recompensa de XP e progresso de nível\n\nSubstitui o treino infinito por rodadas de até 10 questões: a tela inicia a rodada no servidor, mostra o andamento (questão X de N) e, na última questão, conclui a rodada e exibe a tela de recompensa com XP base, bônus por desempenho, bônus de power-up quando houver, XP total recebido, XP acumulado, nível atual e uma mensagem de celebração ao subir de nível. O perfil passa a mostrar o nível, a barra de progresso e o XP que falta para o próximo nível; o histórico ganha a aba de XP recebido com data, origem, quiz relacionado e valor; e o ranking de alunos passa a exibir o XP e o nível de cada aluno.\n\nRefs: fga-eps-mds/2026-2-AnatoQuizUp-Doc#63\nCo-authored-by: Rafael Melo <rafael.matuda10@gmail.com>",
+      "tree": {
+        "sha": "28a44be7905d6fa2ce12602a39c90254af365277",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/28a44be7905d6fa2ce12602a39c90254af365277"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/d765703740ef77f3b993366f256a121357ab07c3",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/d765703740ef77f3b993366f256a121357ab07c3",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/d765703740ef77f3b993366f256a121357ab07c3",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/d765703740ef77f3b993366f256a121357ab07c3/comments",
+    "author": {
+      "login": "henriquecarv3",
+      "id": 134213039,
+      "node_id": "U_kgDOB__trw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134213039?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/henriquecarv3",
+      "html_url": "https://github.com/henriquecarv3",
+      "followers_url": "https://api.github.com/users/henriquecarv3/followers",
+      "following_url": "https://api.github.com/users/henriquecarv3/following{/other_user}",
+      "gists_url": "https://api.github.com/users/henriquecarv3/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/henriquecarv3/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/henriquecarv3/subscriptions",
+      "organizations_url": "https://api.github.com/users/henriquecarv3/orgs",
+      "repos_url": "https://api.github.com/users/henriquecarv3/repos",
+      "events_url": "https://api.github.com/users/henriquecarv3/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/henriquecarv3/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "henriquecarv3",
+      "id": 134213039,
+      "node_id": "U_kgDOB__trw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134213039?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/henriquecarv3",
+      "html_url": "https://github.com/henriquecarv3",
+      "followers_url": "https://api.github.com/users/henriquecarv3/followers",
+      "following_url": "https://api.github.com/users/henriquecarv3/following{/other_user}",
+      "gists_url": "https://api.github.com/users/henriquecarv3/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/henriquecarv3/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/henriquecarv3/subscriptions",
+      "organizations_url": "https://api.github.com/users/henriquecarv3/orgs",
+      "repos_url": "https://api.github.com/users/henriquecarv3/repos",
+      "events_url": "https://api.github.com/users/henriquecarv3/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/henriquecarv3/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "a43536112cda9e569edbc29ea3646cc78534e86a",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/a43536112cda9e569edbc29ea3646cc78534e86a",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/a43536112cda9e569edbc29ea3646cc78534e86a"
+      }
+    ]
+  },
+  {
+    "sha": "591c1413a1d0b22c3a849551f6af4d901750bf1f",
+    "node_id": "C_kwDOUnPV-NoAKDU5MWMxNDEzYTFkMGIyMmMzYTg0OTU1MWY2YWY0ZDkwMTc1MGJmMWY",
+    "commit": {
+      "author": {
+        "name": "Henrique Carvalho",
+        "email": "hc.neves04@gmail.com",
+        "date": "2026-10-15T15:10:01Z"
+      },
+      "committer": {
+        "name": "Henrique Carvalho",
+        "email": "hc.neves04@gmail.com",
+        "date": "2026-10-15T15:10:01Z"
+      },
+      "message": "Merge remote-tracking branch 'origin/main' into feature/63-xp-nivel-quiz",
+      "tree": {
+        "sha": "6ed536854fd064c8eb507a4db4abcf61e49cd4a4",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/6ed536854fd064c8eb507a4db4abcf61e49cd4a4"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/591c1413a1d0b22c3a849551f6af4d901750bf1f",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/591c1413a1d0b22c3a849551f6af4d901750bf1f",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/591c1413a1d0b22c3a849551f6af4d901750bf1f",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/591c1413a1d0b22c3a849551f6af4d901750bf1f/comments",
+    "author": {
+      "login": "henriquecarv3",
+      "id": 134213039,
+      "node_id": "U_kgDOB__trw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134213039?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/henriquecarv3",
+      "html_url": "https://github.com/henriquecarv3",
+      "followers_url": "https://api.github.com/users/henriquecarv3/followers",
+      "following_url": "https://api.github.com/users/henriquecarv3/following{/other_user}",
+      "gists_url": "https://api.github.com/users/henriquecarv3/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/henriquecarv3/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/henriquecarv3/subscriptions",
+      "organizations_url": "https://api.github.com/users/henriquecarv3/orgs",
+      "repos_url": "https://api.github.com/users/henriquecarv3/repos",
+      "events_url": "https://api.github.com/users/henriquecarv3/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/henriquecarv3/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "henriquecarv3",
+      "id": 134213039,
+      "node_id": "U_kgDOB__trw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134213039?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/henriquecarv3",
+      "html_url": "https://github.com/henriquecarv3",
+      "followers_url": "https://api.github.com/users/henriquecarv3/followers",
+      "following_url": "https://api.github.com/users/henriquecarv3/following{/other_user}",
+      "gists_url": "https://api.github.com/users/henriquecarv3/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/henriquecarv3/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/henriquecarv3/subscriptions",
+      "organizations_url": "https://api.github.com/users/henriquecarv3/orgs",
+      "repos_url": "https://api.github.com/users/henriquecarv3/repos",
+      "events_url": "https://api.github.com/users/henriquecarv3/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/henriquecarv3/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "d765703740ef77f3b993366f256a121357ab07c3",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/d765703740ef77f3b993366f256a121357ab07c3",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/d765703740ef77f3b993366f256a121357ab07c3"
+      },
+      {
+        "sha": "b87c7097ba616d881eaa8fb2dff1fa01bf9b8351",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/b87c7097ba616d881eaa8fb2dff1fa01bf9b8351",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/b87c7097ba616d881eaa8fb2dff1fa01bf9b8351"
+      }
+    ]
+  }
+]

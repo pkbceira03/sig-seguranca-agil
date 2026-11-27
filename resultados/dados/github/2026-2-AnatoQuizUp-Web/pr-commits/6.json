@@ -1,0 +1,166 @@
+[
+  {
+    "sha": "6bf29d249d986a5835cdacd6a3115d8b0308dea1",
+    "node_id": "C_kwDOUnPV-NoAKDZiZjI5ZDI0OWQ5ODZhNTgzNWNkYWNkNmEzMTE1ZDhiMDMwOGRlYTE",
+    "commit": {
+      "author": {
+        "name": "Carlos Eduardo",
+        "email": "desousapazc@gmail.com",
+        "date": "2026-09-27T20:08:48Z"
+      },
+      "committer": {
+        "name": "Carlos Eduardo",
+        "email": "desousapazc@gmail.com",
+        "date": "2026-09-27T20:08:48Z"
+      },
+      "message": "test(loja): alinha contrato de uso\n\nCo-authored-by: Caio Habibe <caiofhc02@gmail.com>",
+      "tree": {
+        "sha": "6fcaccd50a71425b63859c33259cfe5a7daf761f",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/6fcaccd50a71425b63859c33259cfe5a7daf761f"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/6bf29d249d986a5835cdacd6a3115d8b0308dea1",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/6bf29d249d986a5835cdacd6a3115d8b0308dea1",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/6bf29d249d986a5835cdacd6a3115d8b0308dea1",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/6bf29d249d986a5835cdacd6a3115d8b0308dea1/comments",
+    "author": {
+      "login": "dudupaz",
+      "id": 122990784,
+      "node_id": "U_kgDOB1SwwA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/122990784?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/dudupaz",
+      "html_url": "https://github.com/dudupaz",
+      "followers_url": "https://api.github.com/users/dudupaz/followers",
+      "following_url": "https://api.github.com/users/dudupaz/following{/other_user}",
+      "gists_url": "https://api.github.com/users/dudupaz/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/dudupaz/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/dudupaz/subscriptions",
+      "organizations_url": "https://api.github.com/users/dudupaz/orgs",
+      "repos_url": "https://api.github.com/users/dudupaz/repos",
+      "events_url": "https://api.github.com/users/dudupaz/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/dudupaz/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "dudupaz",
+      "id": 122990784,
+      "node_id": "U_kgDOB1SwwA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/122990784?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/dudupaz",
+      "html_url": "https://github.com/dudupaz",
+      "followers_url": "https://api.github.com/users/dudupaz/followers",
+      "following_url": "https://api.github.com/users/dudupaz/following{/other_user}",
+      "gists_url": "https://api.github.com/users/dudupaz/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/dudupaz/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/dudupaz/subscriptions",
+      "organizations_url": "https://api.github.com/users/dudupaz/orgs",
+      "repos_url": "https://api.github.com/users/dudupaz/repos",
+      "events_url": "https://api.github.com/users/dudupaz/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/dudupaz/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "b2243197ca1f684d2a6eef18e00183afeee051fc",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/b2243197ca1f684d2a6eef18e00183afeee051fc",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/b2243197ca1f684d2a6eef18e00183afeee051fc"
+      }
+    ]
+  },
+  {
+    "sha": "5f9acc7530ba727ca26f7b4e6194396b86a31cfc",
+    "node_id": "C_kwDOUnPV-NoAKDVmOWFjYzc1MzBiYTcyN2NhMjZmN2I0ZTYxOTQzOTZiODZhMzFjZmM",
+    "commit": {
+      "author": {
+        "name": "CaioHabibe",
+        "email": "caiofhc02@gmail.com",
+        "date": "2026-09-28T00:13:03Z"
+      },
+      "committer": {
+        "name": "CaioHabibe",
+        "email": "caiofhc02@gmail.com",
+        "date": "2026-09-28T00:13:03Z"
+      },
+      "message": "feat(loja): exibe historico de compras e usos",
+      "tree": {
+        "sha": "50df48b88b6aece4e705c79d62587f7bea0a61de",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/50df48b88b6aece4e705c79d62587f7bea0a61de"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/5f9acc7530ba727ca26f7b4e6194396b86a31cfc",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/5f9acc7530ba727ca26f7b4e6194396b86a31cfc",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/5f9acc7530ba727ca26f7b4e6194396b86a31cfc",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/5f9acc7530ba727ca26f7b4e6194396b86a31cfc/comments",
+    "author": {
+      "login": "CaioHabibe",
+      "id": 117680471,
+      "node_id": "U_kgDOBwOpVw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117680471?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CaioHabibe",
+      "html_url": "https://github.com/CaioHabibe",
+      "followers_url": "https://api.github.com/users/CaioHabibe/followers",
+      "following_url": "https://api.github.com/users/CaioHabibe/following{/other_user}",
+      "gists_url": "https://api.github.com/users/CaioHabibe/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/CaioHabibe/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/CaioHabibe/subscriptions",
+      "organizations_url": "https://api.github.com/users/CaioHabibe/orgs",
+      "repos_url": "https://api.github.com/users/CaioHabibe/repos",
+      "events_url": "https://api.github.com/users/CaioHabibe/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/CaioHabibe/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "CaioHabibe",
+      "id": 117680471,
+      "node_id": "U_kgDOBwOpVw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117680471?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CaioHabibe",
+      "html_url": "https://github.com/CaioHabibe",
+      "followers_url": "https://api.github.com/users/CaioHabibe/followers",
+      "following_url": "https://api.github.com/users/CaioHabibe/following{/other_user}",
+      "gists_url": "https://api.github.com/users/CaioHabibe/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/CaioHabibe/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/CaioHabibe/subscriptions",
+      "organizations_url": "https://api.github.com/users/CaioHabibe/orgs",
+      "repos_url": "https://api.github.com/users/CaioHabibe/repos",
+      "events_url": "https://api.github.com/users/CaioHabibe/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/CaioHabibe/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "6bf29d249d986a5835cdacd6a3115d8b0308dea1",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/6bf29d249d986a5835cdacd6a3115d8b0308dea1",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/6bf29d249d986a5835cdacd6a3115d8b0308dea1"
+      }
+    ]
+  }
+]

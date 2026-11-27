@@ -1,0 +1,295 @@
+[
+  {
+    "sha": "de0543de305f41723fcaff450651ea132c0629f6",
+    "node_id": "C_kwDOUnPV-NoAKGRlMDU0M2RlMzA1ZjQxNzIzZmNhZmY0NTA2NTFlYTEzMmMwNjI5ZjY",
+    "commit": {
+      "author": {
+        "name": "Carlos Eduardo",
+        "email": "desousapazc@gmail.com",
+        "date": "2026-10-16T20:47:29Z"
+      },
+      "committer": {
+        "name": "Carlos Eduardo",
+        "email": "desousapazc@gmail.com",
+        "date": "2026-10-16T20:47:29Z"
+      },
+      "message": "feat(ui): adiciona link de personalização de avatar ao menu de navegação\n\nCo-authored-by: Leticiats02@gmail.com",
+      "tree": {
+        "sha": "3a3d448a8ec6608ce105c2882f1dbaa8d5598eb7",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/3a3d448a8ec6608ce105c2882f1dbaa8d5598eb7"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/de0543de305f41723fcaff450651ea132c0629f6",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/de0543de305f41723fcaff450651ea132c0629f6",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/de0543de305f41723fcaff450651ea132c0629f6",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/de0543de305f41723fcaff450651ea132c0629f6/comments",
+    "author": {
+      "login": "dudupaz",
+      "id": 122990784,
+      "node_id": "U_kgDOB1SwwA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/122990784?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/dudupaz",
+      "html_url": "https://github.com/dudupaz",
+      "followers_url": "https://api.github.com/users/dudupaz/followers",
+      "following_url": "https://api.github.com/users/dudupaz/following{/other_user}",
+      "gists_url": "https://api.github.com/users/dudupaz/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/dudupaz/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/dudupaz/subscriptions",
+      "organizations_url": "https://api.github.com/users/dudupaz/orgs",
+      "repos_url": "https://api.github.com/users/dudupaz/repos",
+      "events_url": "https://api.github.com/users/dudupaz/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/dudupaz/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "dudupaz",
+      "id": 122990784,
+      "node_id": "U_kgDOB1SwwA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/122990784?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/dudupaz",
+      "html_url": "https://github.com/dudupaz",
+      "followers_url": "https://api.github.com/users/dudupaz/followers",
+      "following_url": "https://api.github.com/users/dudupaz/following{/other_user}",
+      "gists_url": "https://api.github.com/users/dudupaz/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/dudupaz/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/dudupaz/subscriptions",
+      "organizations_url": "https://api.github.com/users/dudupaz/orgs",
+      "repos_url": "https://api.github.com/users/dudupaz/repos",
+      "events_url": "https://api.github.com/users/dudupaz/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/dudupaz/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "8d9b152823eeda8d4c68c4ca8ab89c9f8d74852f",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/8d9b152823eeda8d4c68c4ca8ab89c9f8d74852f",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/8d9b152823eeda8d4c68c4ca8ab89c9f8d74852f"
+      }
+    ]
+  },
+  {
+    "sha": "39f235d6aeb97403956a91cd4fc5f9cbdc49e169",
+    "node_id": "C_kwDOUnPV-NoAKDM5ZjIzNWQ2YWViOTc0MDM5NTZhOTFjZDRmYzVmOWNiZGM0OWUxNjk",
+    "commit": {
+      "author": {
+        "name": "Leticia Torres Soares Martins",
+        "email": "86434947+leticiatmartins@users.noreply.github.com",
+        "date": "2026-10-19T14:06:13Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-10-19T14:06:13Z"
+      },
+      "message": "fix(ci): usa seed compilada do Quiz Service no DAST",
+      "tree": {
+        "sha": "0892f9755a8be6892c2df5010b269a46a14f4b75",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/0892f9755a8be6892c2df5010b269a46a14f4b75"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/39f235d6aeb97403956a91cd4fc5f9cbdc49e169",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq1iPWCRC1aQ7uu5UhlAAA6UcQAKAPuB/YDubmDCFLHiDC3xK5\nYhk2hWE9hYmytqnEsT+uHmsszR606a08oLbopKGCgpxEDo89yAaCr6Rm1OtRLlAM\nIHd3/cQtlSB90/OC+9nIMYqjrqOCQsoR7ctjJqyq0PtK/QtNxPFkglhM7o4YYOvt\nPfitDPUD1ezYM/wcN43VPJo4HFI2PSMFxPnaMhJvbJHxO1HIx3oB9rZzvImYC7Xo\nQRhyTymtpNhE1ZoMez9nth6LJpsSZLN4kQ0vS9f2LLB3m9mS3i95FaEGDnrl/gbm\nari9QL54E/rCKZPBS38aiXr/ubMJBXzhD5w0YnD+p93dfTQ6pUVUgT3HFAT9SG+w\nK04GS6BwzVgLAS7PDlxhbQ/F9RtMnQ3y7N35FBCzahpWcRjSjteflP8EIxOVkTHJ\nscX/MgPt9os9I97BKjIJSav26G/Ec/jS/dVlWX/HQyRM0ffHoXTK71tCMTDQI7qZ\nVuBSITlTUpRQs3EznhDzJQ8dpIt3mzC5Py0ODmsqjrIfWxvgGHRONLTGPs8/N6hj\ncfjkt967lSYty2PTiWYSt8F2k2JVr7TXuiOkPIvZ5QxNtlcdDBu4eCkMQqXyz3Pq\nHGV90wCypn62OSp2J4j6kGg3LnsXy45b6Vw7vd5Xefb5cGFmwEkodTlq+ygCpYgK\n0C9788r/HCBas0TsHoV+\n=jUyi\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 0892f9755a8be6892c2df5010b269a46a14f4b75\nparent de0543de305f41723fcaff450651ea132c0629f6\nauthor Leticia Torres Soares Martins <86434947+leticiatmartins@users.noreply.github.com> 1792418773 -0300\ncommitter GitHub <noreply@github.com> 1792418773 -0300\n\nfix(ci): usa seed compilada do Quiz Service no DAST",
+        "verified_at": "2026-10-19T14:06:15Z"
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/39f235d6aeb97403956a91cd4fc5f9cbdc49e169",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/39f235d6aeb97403956a91cd4fc5f9cbdc49e169",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/39f235d6aeb97403956a91cd4fc5f9cbdc49e169/comments",
+    "author": {
+      "login": "leticiatmartins",
+      "id": 86434947,
+      "node_id": "MDQ6VXNlcjg2NDM0OTQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/86434947?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/leticiatmartins",
+      "html_url": "https://github.com/leticiatmartins",
+      "followers_url": "https://api.github.com/users/leticiatmartins/followers",
+      "following_url": "https://api.github.com/users/leticiatmartins/following{/other_user}",
+      "gists_url": "https://api.github.com/users/leticiatmartins/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/leticiatmartins/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/leticiatmartins/subscriptions",
+      "organizations_url": "https://api.github.com/users/leticiatmartins/orgs",
+      "repos_url": "https://api.github.com/users/leticiatmartins/repos",
+      "events_url": "https://api.github.com/users/leticiatmartins/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/leticiatmartins/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "de0543de305f41723fcaff450651ea132c0629f6",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/de0543de305f41723fcaff450651ea132c0629f6",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/de0543de305f41723fcaff450651ea132c0629f6"
+      }
+    ]
+  },
+  {
+    "sha": "99ad2d50a14c14e9257ca14212e8d2e6159ab068",
+    "node_id": "C_kwDOUnPV-NoAKDk5YWQyZDUwYTE0YzE0ZTkyNTdjYTE0MjEyZThkMmU2MTU5YWIwNjg",
+    "commit": {
+      "author": {
+        "name": "Leticia Torres Soares Martins",
+        "email": "86434947+leticiatmartins@users.noreply.github.com",
+        "date": "2026-10-20T22:00:38Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-10-20T22:00:38Z"
+      },
+      "message": "Merge branch 'main' into feature/92-visibilidade-personalizar-avatar",
+      "tree": {
+        "sha": "5dc886ba3ec21c3c2531d731d52423834ac90ba8",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/5dc886ba3ec21c3c2531d731d52423834ac90ba8"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/99ad2d50a14c14e9257ca14212e8d2e6159ab068",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq1+SGCRC1aQ7uu5UhlAAA2BsQAJUqsmADrlfhTLfYQoYCQZf8\n2OKkTjg32xNn7hePSdrM4xcjRp3J66dNj4jR2AIsJQRsNuEYriH+K4rX/KmL9GRs\nGijWLsAw2U/H3B1etPh4T0wsTGqkvbCOTKJXpOF0rxzhFqNNj/IO3udHUe50h06W\nQvW/txE32xNZV/Zky+b7u+Qbi7mX7JVgr+XXHxlSNDiDFx1fIyJgbZf9Nmr6EXbB\nYsboC+nOxxFp6AV6Yl54lruPDg1RvcbsUC8enyHMEf2MAKhOy9DWDYKoCzen62b6\nvhKK3rE2Fz/W5xdHUenMUVzgdjccOyF/kNQIzKzxxhKBj5+thnSh/MCAdEsyJcCT\nu5FlytoOx4zJntUrjZvY4ZKtx1gRcYJDFBTpKTIJ6n2jr5TWjjesMgSGTcewUAlF\nA/QK0KWjWOs3X75QJQ0RZlwGkUhgw39U4Lg2KVdKXKCw/GVKXjVBK+5e92onsntS\n44XlDeUcIZubo99sOaMT/Ofaum0fkqFqDcHcg7Cl+uoabf9/IaBPDrtrhn5zT0l+\n4edrmpdEKTDtrCLkv5tVFcsYtQDgAWKuKb77lif5ie7guG2NpiFqZ3DrzfAAynnt\nFNnsIM9GHt6Iu6TNW2tTvBp4ORwDYThHbHRITCsBiVaVfIF4XiAzPtFn/BKyGMMB\nPoXrxlV78gx98JzJv2Dw\n=fXIe\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 5dc886ba3ec21c3c2531d731d52423834ac90ba8\nparent 39f235d6aeb97403956a91cd4fc5f9cbdc49e169\nparent 341aa5ec618c8c15d3506d156e75b996fe95d1d5\nauthor Leticia Torres Soares Martins <86434947+leticiatmartins@users.noreply.github.com> 1792533638 -0300\ncommitter GitHub <noreply@github.com> 1792533638 -0300\n\nMerge branch 'main' into feature/92-visibilidade-personalizar-avatar",
+        "verified_at": "2026-10-20T22:00:38Z"
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/99ad2d50a14c14e9257ca14212e8d2e6159ab068",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/99ad2d50a14c14e9257ca14212e8d2e6159ab068",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/99ad2d50a14c14e9257ca14212e8d2e6159ab068/comments",
+    "author": {
+      "login": "leticiatmartins",
+      "id": 86434947,
+      "node_id": "MDQ6VXNlcjg2NDM0OTQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/86434947?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/leticiatmartins",
+      "html_url": "https://github.com/leticiatmartins",
+      "followers_url": "https://api.github.com/users/leticiatmartins/followers",
+      "following_url": "https://api.github.com/users/leticiatmartins/following{/other_user}",
+      "gists_url": "https://api.github.com/users/leticiatmartins/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/leticiatmartins/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/leticiatmartins/subscriptions",
+      "organizations_url": "https://api.github.com/users/leticiatmartins/orgs",
+      "repos_url": "https://api.github.com/users/leticiatmartins/repos",
+      "events_url": "https://api.github.com/users/leticiatmartins/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/leticiatmartins/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "39f235d6aeb97403956a91cd4fc5f9cbdc49e169",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/39f235d6aeb97403956a91cd4fc5f9cbdc49e169",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/39f235d6aeb97403956a91cd4fc5f9cbdc49e169"
+      },
+      {
+        "sha": "341aa5ec618c8c15d3506d156e75b996fe95d1d5",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/341aa5ec618c8c15d3506d156e75b996fe95d1d5",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/341aa5ec618c8c15d3506d156e75b996fe95d1d5"
+      }
+    ]
+  },
+  {
+    "sha": "06a06172ce978284c3ec3487b7145777e7ba9d38",
+    "node_id": "C_kwDOUnPV-NoAKDA2YTA2MTcyY2U5NzgyODRjM2VjMzQ4N2I3MTQ1Nzc3ZTdiYTlkMzg",
+    "commit": {
+      "author": {
+        "name": "Leticia Torres Soares Martins",
+        "email": "leticia@Leticias-MacBook-Pro.local",
+        "date": "2026-10-21T14:49:36Z"
+      },
+      "committer": {
+        "name": "Leticia Torres Soares Martins",
+        "email": "leticia@Leticias-MacBook-Pro.local",
+        "date": "2026-10-21T14:49:36Z"
+      },
+      "message": "fix(deps): atualiza dependencias com vulnerabilidades altas",
+      "tree": {
+        "sha": "2bfa342a4aa7414412198327ea813fb9e0fbb70d",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/trees/2bfa342a4aa7414412198327ea813fb9e0fbb70d"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/git/commits/06a06172ce978284c3ec3487b7145777e7ba9d38",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/06a06172ce978284c3ec3487b7145777e7ba9d38",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/06a06172ce978284c3ec3487b7145777e7ba9d38",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/06a06172ce978284c3ec3487b7145777e7ba9d38/comments",
+    "author": null,
+    "committer": null,
+    "parents": [
+      {
+        "sha": "99ad2d50a14c14e9257ca14212e8d2e6159ab068",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-Web/commits/99ad2d50a14c14e9257ca14212e8d2e6159ab068",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-Web/commit/99ad2d50a14c14e9257ca14212e8d2e6159ab068"
+      }
+    ]
+  }
+]

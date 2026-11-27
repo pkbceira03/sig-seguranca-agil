@@ -1,0 +1,166 @@
+[
+  {
+    "sha": "e54edc69de509739e427e997b618b2529432bbba",
+    "node_id": "C_kwDOUnP0bdoAKGU1NGVkYzY5ZGU1MDk3MzllNDI3ZTk5N2I2MThiMjUyOTQzMmJiYmE",
+    "commit": {
+      "author": {
+        "name": "pkbceira03",
+        "email": "cabeceira2003@gmail.com",
+        "date": "2026-09-24T18:56:03Z"
+      },
+      "committer": {
+        "name": "pkbceira03",
+        "email": "cabeceira2003@gmail.com",
+        "date": "2026-09-24T18:56:03Z"
+      },
+      "message": "feat: adiciona pipeline de segurança",
+      "tree": {
+        "sha": "e3136b537666f807b74bebd928b84d1ce2fb98b0",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/git/trees/e3136b537666f807b74bebd928b84d1ce2fb98b0"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/git/commits/e54edc69de509739e427e997b618b2529432bbba",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commits/e54edc69de509739e427e997b618b2529432bbba",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commit/e54edc69de509739e427e997b618b2529432bbba",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commits/e54edc69de509739e427e997b618b2529432bbba/comments",
+    "author": {
+      "login": "pkbceira03",
+      "id": 109092210,
+      "node_id": "U_kgDOBoCdcg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/109092210?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/pkbceira03",
+      "html_url": "https://github.com/pkbceira03",
+      "followers_url": "https://api.github.com/users/pkbceira03/followers",
+      "following_url": "https://api.github.com/users/pkbceira03/following{/other_user}",
+      "gists_url": "https://api.github.com/users/pkbceira03/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/pkbceira03/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/pkbceira03/subscriptions",
+      "organizations_url": "https://api.github.com/users/pkbceira03/orgs",
+      "repos_url": "https://api.github.com/users/pkbceira03/repos",
+      "events_url": "https://api.github.com/users/pkbceira03/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/pkbceira03/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "pkbceira03",
+      "id": 109092210,
+      "node_id": "U_kgDOBoCdcg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/109092210?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/pkbceira03",
+      "html_url": "https://github.com/pkbceira03",
+      "followers_url": "https://api.github.com/users/pkbceira03/followers",
+      "following_url": "https://api.github.com/users/pkbceira03/following{/other_user}",
+      "gists_url": "https://api.github.com/users/pkbceira03/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/pkbceira03/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/pkbceira03/subscriptions",
+      "organizations_url": "https://api.github.com/users/pkbceira03/orgs",
+      "repos_url": "https://api.github.com/users/pkbceira03/repos",
+      "events_url": "https://api.github.com/users/pkbceira03/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/pkbceira03/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "a51ec8a4e2720297e0523950dc5b48ee35dae31b",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commits/a51ec8a4e2720297e0523950dc5b48ee35dae31b",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commit/a51ec8a4e2720297e0523950dc5b48ee35dae31b"
+      }
+    ]
+  },
+  {
+    "sha": "57532a9d6dd265057e80906115a1af0df47d4888",
+    "node_id": "C_kwDOUnP0bdoAKDU3NTMyYTlkNmRkMjY1MDU3ZTgwOTA2MTE1YTFhZjBkZjQ3ZDQ4ODg",
+    "commit": {
+      "author": {
+        "name": "pkbceira03",
+        "email": "cabeceira2003@gmail.com",
+        "date": "2026-09-24T19:26:21Z"
+      },
+      "committer": {
+        "name": "pkbceira03",
+        "email": "cabeceira2003@gmail.com",
+        "date": "2026-09-24T20:09:29Z"
+      },
+      "message": "fix: corrige pipeline",
+      "tree": {
+        "sha": "32ba97e24d4db8394ff3a082667d0a8abbf6c303",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/git/trees/32ba97e24d4db8394ff3a082667d0a8abbf6c303"
+      },
+      "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/git/commits/57532a9d6dd265057e80906115a1af0df47d4888",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commits/57532a9d6dd265057e80906115a1af0df47d4888",
+    "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commit/57532a9d6dd265057e80906115a1af0df47d4888",
+    "comments_url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commits/57532a9d6dd265057e80906115a1af0df47d4888/comments",
+    "author": {
+      "login": "pkbceira03",
+      "id": 109092210,
+      "node_id": "U_kgDOBoCdcg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/109092210?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/pkbceira03",
+      "html_url": "https://github.com/pkbceira03",
+      "followers_url": "https://api.github.com/users/pkbceira03/followers",
+      "following_url": "https://api.github.com/users/pkbceira03/following{/other_user}",
+      "gists_url": "https://api.github.com/users/pkbceira03/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/pkbceira03/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/pkbceira03/subscriptions",
+      "organizations_url": "https://api.github.com/users/pkbceira03/orgs",
+      "repos_url": "https://api.github.com/users/pkbceira03/repos",
+      "events_url": "https://api.github.com/users/pkbceira03/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/pkbceira03/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "pkbceira03",
+      "id": 109092210,
+      "node_id": "U_kgDOBoCdcg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/109092210?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/pkbceira03",
+      "html_url": "https://github.com/pkbceira03",
+      "followers_url": "https://api.github.com/users/pkbceira03/followers",
+      "following_url": "https://api.github.com/users/pkbceira03/following{/other_user}",
+      "gists_url": "https://api.github.com/users/pkbceira03/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/pkbceira03/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/pkbceira03/subscriptions",
+      "organizations_url": "https://api.github.com/users/pkbceira03/orgs",
+      "repos_url": "https://api.github.com/users/pkbceira03/repos",
+      "events_url": "https://api.github.com/users/pkbceira03/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/pkbceira03/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "e54edc69de509739e427e997b618b2529432bbba",
+        "url": "https://api.github.com/repos/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commits/e54edc69de509739e427e997b618b2529432bbba",
+        "html_url": "https://github.com/fga-eps-mds/2026-2-AnatoQuizUp-BFF/commit/e54edc69de509739e427e997b618b2529432bbba"
+      }
+    ]
+  }
+]
